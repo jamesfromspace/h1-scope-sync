@@ -1,0 +1,364 @@
+*ubereats.com
+1.1.1.1 Resolver
+1474700 (Steam app id)
+3CX Live chat WordPress plugin
+3CX Phone System
+831287358355275877
+961114489414094898
+<locale>.trip.com
+<Your own 1Password account> —> Latest stable, beta, or nightly Browser Extension (Chrome, Brave, Firefox, Edge, and Safari)
+<Your own 1Password account> —> Latest stable, beta, or nightly Command Line Interface (CLI)
+@privy-io controlled namespace dependencies
+[Unico] Liveness Bypass
+Acronis Cyber Infrastructure
+AI Gateway
+All Assets (other than Blinkit)
+All Evergreen Assets (Excluding staging)
+AMP Real URL
+Anchor
+Android & iOS App for Instacart Shoppers
+Android & iOS App for REI Customers
+Android App
+Any host/web property verified to be owned by Twilio et al.
+Any other Epic games owned asset not listed in the out of scope section
+Any other Malwarebytes asset
+Any other ThreatDown asset
+Any public (Internet-facing) infrastructure owned and operated by Palantir.
+Any public cloud (e.g. Amazon AWS, Microsoft Azure) resource or infrastructure operated and managed by Palantir.
+Any public cloud resource or infrastructure operated and managed by REI.
+API Shield
+Area 1
+Atlas Charts
+Atlas Data Federation
+Atlas IAM
+Atlas Payments/Billing
+Authentication & ATO
+Beeper
+Bot Management
+Box Drive
+Box Tools
+Braintree SDK
+Brave websites
+Browser Isolation
+BrowserGuard (Firefox/Chrome/Safari browser extension)
+Burp Suite DAST
+C100447517
+C103149579
+Capital One Shopping Browser Extension
+Capture the Flag
+CDNJS
+channelstore.roku.com/details/48061/vhx
+China Network
+Citrix End Point Analysis (EPA) client for Linux
+Citrix End Point Analysis (EPA) client for Windows
+Citrix Secure Access client for iOS
+Citrix Secure Access client for Linux
+Citrix Secure Access client for Windows
+Claude Code
+Claude Desktop Extensions and Claude.ai MCP servers
+Claude in Chrome
+Cloudflare Access
+Cloudflare Analytics
+Cloudflare Cache
+Cloudflare CASB
+Cloudflare D1
+Cloudflare DNS
+Cloudflare Durable Objects
+Cloudflare Pages
+Cloudflare R2
+Cloudflare Tunnel
+Cloudflare Workers CI
+Cloudflare Zaraz
+Cloudflare Zero Trust/Cloudflare One
+Cluster-To-Cluster sync
+Coda Chrome Extension
+ColorOS
+com.affirm.internal.hackerone
+Compass
+Content Authorization Targets
+Copilot
+Copilot Chat on dotcom
+Copilot Coding Agent
+Copilot for Business
+Copilot Spaces
+Core Assets
+Corporate Assets
+Crowdsignal
+CrowdStrike public infrastructure
+Crypto
+Crypto infrastructure for cold and hot wallets
+Customer Connected Domain
+Customer Portal
+Data Loss Prevention (DLP)
+Data Protection Program
+Databricks Free Edition
+Dependabot
+Deposit/Withdraw
+Devices
+Dia Assistant
+DRM (Digital Rights Management) System
+e-Commerce
+Elastic Clients
+Elastic Credentials
+Elastic Package Registry
+Elastic Synthetics Monitoring
+Enjin Blockchain
+Eno® Browser Extension
+Enterprise Edition Products and Tools
+EpicOnlineServices
+eufyMake Studio(2D UV)
+Faucets
+Figma Atlassian App
+Figma Desktop App
+Figma for Microsoft Teams
+Figma iOS and Android apps
+Figma Slack App
+Figma Weave
+Files.com Mobile App
+FIles.com REST API
+Files.com SDK's
+Firefox Homepage Newtab
+Gateway
+GHE
+GitHub Actions in our Public Repositories
+GitHub CSP
+GitHub Enterprise Cloud
+GitHub Enterprise Cloud with Data Residency (GHEC-DR)
+Github findings
+GitHub for mobile
+GitHub Pages
+GitHub Production Credentials
+Github Repositories or other public artifacts owned by makenotion
+GitHub Spark
+github.com/deriv-com
+GitLab for Jira Cloud
+Global Payouts
+Grammarly Browser Extensions
+gs://faraday-secret
+gs://fdy-production-sdk-uploads
+H5G
+Hilton Franchised Properties
+Hilton Third Party Applications - *.hilton.com
+https://admin.ring.com/*
+https://api.ring.com/*
+https://app.ring.com/*
+https://apps.facebook.com/pearls-peril
+https://apps.facebook.com/pokerheat
+https://apps.facebook.com/vegas_downtown_slots
+https://billing.ring.com/*
+https://chrome.google.com/webstore/detail/coinbase-wallet-extension/hnfanknocfeofbddgcijnmhnfnkdnaad
+https://fw.ring.com/*
+https://hackerone.com/mcp
+https://metamask.github.io/phishing-warning/<vX.Y.Z>
+https://napoleoncasino.be/nl-be/game/plinko-napoleon?demo=false
+https://nw.ring.com/*
+https://oauth.ring.com/*
+https://ring.com/*
+https://storage.googleapis.com/kubernetes-release/
+https://www.amazonpay.in/*
+https://www.npmjs.com/package/@privy-io/cross-app-connect
+https://www.npmjs.com/package/@privy-io/cross-app-provider
+https://www.npmjs.com/package/@privy-io/expo
+https://www.npmjs.com/package/@privy-io/js-sdk-core
+https://www.npmjs.com/package/@privy-io/wagmi
+https://www.twilio.com/docs/libraries
+https://www.twilio.com/en-us/blog/get-started-webrtc
+HubSpot Sales Office 365 add-in
+Hyperdrive
+Images
+Infrastructure & Internal Apps/Services
+Intellectual Property on Public Domains
+iOS App
+Jira
+Jira Projects
+join.whoop.com
+k8s.gcr.io
+Leaked Credentials
+Leaked Employee API Keys
+Leaked/Сompromised Employee accounts
+Livestream software (Producer, Studio)
+Load Balancing
+Localized airbnb sites listed at the link below:
+Low Level Properties and Test environment
+Mac OS Executable
+Magic Firewall
+Magic Transit
+Magic WAN
+mail.hostinger.com/v2
+Main corporate site
+Malwarebytes Privacy (VPN)
+Managed OpenClaw
+Managed Property Assets
+Megaphone
+MetaMask Browser Extension
+MetaMask SDK
+Microsites
+MIUI OS for Xiaomi Phone
+MongoDB Assistant
+MongoDB Atlas
+MongoDB Community Server
+MongoDB Connectors
+MongoDB IntelliJ Plugin
+MongoDB MCP Server
+MongoDB Owned GitHub Repositories
+MongoDB Partner Integrations
+MongoDB Shell
+Mozilla Ad Routing Service
+Munkisrv Open Source Project
+mUSD Stablecoin
+NetScaler AAA
+NetScaler ADC
+NetScaler Gateway
+Non-Core Assets
+Notion Authentication
+Notion Frontend
+Notion Integrations
+Official Clients
+Okta
+OKX Android APK
+OKX iOS APP
+OKX Wallet Chrome Extension
+OKX Wallet Edge Add-ons
+OKX Wallet Safari Extension
+Open Scope
+Open Source - Spectator
+Open Source - Zuul
+Open source tools from Cloudflare
+Organizations
+Other
+Other Acronis Domains
+Other APK Assets
+Other Asset (Campaigns)
+Other Assets
+Other Dyson Assets
+Other Hardware Assets
+Other HubSpot-owned (sub)domains not listed as Out of Scope
+Other non-production infrastructure
+Other related e-commerce services
+Other Semrush Related Asset
+Other Spotify websites
+PayPal SDK
+Podsights
+Primary Assets
+Privilege Escalation
+Product API
+Product Delivery
+Public API
+Recon Data
+Recruitment services
+Relational Migrator
+s3://faraday-secret
+s3://faraday-uploads
+Sandboxes
+Secondary Assets
+Services/Mobile/GenAI
+Shopify Developed Apps
+Shopify Mobile Applications
+Slack Desktop Application
+Smart Contract: Solana - EQYRmLmkE7G7a2WQyojwrXg4SeguypCdnbm3ecncizsd
+Smart Contract: Solana mainnet - xoUSDq85Rjsb6SbUwJyreFgeWQvxdkT7R3c3g7s6p5Y
+Smokescreen Open Source Project
+smtp.sendgrid.net
+Snaps
+Software Supply Chain
+Sonantic
+Spectrum
+SSL/TLS
+Steam Client
+Steam Servers
+Stream
+Stripe Apps
+Stripe Atlas
+Stripe Billing
+Stripe Capital
+Stripe Checkout
+Stripe CLI
+Stripe Climate
+Stripe Connect
+Stripe Dashboard
+Stripe Data Pipeline
+Stripe Elements
+Stripe fiat-to-crypto onramp
+Stripe Financial Connections
+Stripe for Visual Studio Code
+Stripe Identity
+Stripe Invoicing
+Stripe Issuing
+Stripe Open Source
+Stripe Payment Links
+Stripe Payments
+Stripe Projects
+Stripe Radar
+Stripe Revenue Recognition
+Stripe SDKs
+Stripe Sigma
+Stripe Tax
+Stripe Terminal
+Stripe Treasury
+Subdomain takeover
+Subdomain Takeover (SDTO)
+Subdomain Takeover - konghq.com
+Superhuman Go
+Superhuman Mail
+Superhuman Mail Chrome Extension
+Superhuman Mail Desktop App
+Tap to Pay (Android)
+Tap to Pay (iOS)
+Texts
+ThreatDown Browser Phishing Protection
+ThreatDown Device Control
+ThreatDown Endpoint Detection & Response (EDR)
+ThreatDown Endpoint Protection
+ThreatDown Patch Management
+Tier 1
+Tier 1 Assets
+Tier 1 OSS
+Tier 1 Studios
+Tier 2
+Tier 2 Assets
+Tier 2 OSS
+Tier 3
+Tier 3 Assets
+Tier 3 OSS
+Tier A - Core Assets
+Tier B - Non Core (Bitmoji, Playcanvas)
+Tor Browser
+UID
+UniFi Cloud
+v1. kidswebservices.com
+v1staging.kidswebservices.com
+Vectorize
+Vega OS
+VHX Branded Customer Android Apps
+VHX Branded Customer iOS Apps
+VHX Branded Customer Roku Apps
+VPN
+VS Code Plugin
+Waiting Room
+WARP desktop client
+WARP Mobile Apps
+Web3 - Smart Contracts Scope
+WGP Slot Games
+WHOOP 4.0 STRAP
+WHOOP 5.0/MG STRAP
+Wickr Me Android
+Wickr Me iOS
+Wickr Me Linux
+Wickr Me OS X
+Wickr Me Windows
+Wickr Pro Android
+Wickr Pro iOS
+Wickr Pro Linux
+Wickr Pro OS X
+Wickr Pro Windows
+Wickr Pro/Wickr Me (all related technical components) (up to)
+Windows OS Executable
+WooCommerce
+WordPress Plugins & Themes
+WordPress VIP
+Workers
+Workers KV
+WP Cloud
+Wrapped
+X Pixel Helper (Chrome Extension)
+Your Own GitLab Instance

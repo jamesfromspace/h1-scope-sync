@@ -1,0 +1,107 @@
+3CX SBC
+406056744
+Acronis Agent
+Acronis Cloud Manager
+Acronis Cyber Protect
+Acronis DeviceLock DLP
+Acronis Snap Deploy
+Acronis True Image (formerly Acronis Cyber Protect Home Office)
+AdwCleaner
+Arc on Mac
+Arc on Windows
+basecamp-setup.exe
+Basecamp.app
+Beats
+Beats - Auditbeat
+Beats - Filebeat
+Beats - Heartbeat
+Beats - Metricbeat
+Beats - Osquerybeat
+Beats - Packetbeat
+Beats - Winlogbeat
+Brave Browser Desktop
+Burp Collaborator
+Burp Suite Pro/Community
+Database Tools
+Dia Browser
+doppler
+Drivers
+Dynatrace ActiveGate
+Dynatrace MobileAgent
+Dynatrace OneAgent
+Elastic Agent
+Elastic Cloud Enterprise (ECE)
+Elastic Cloud on Kubernetes (ECK)
+Elastic Defend
+Elastic Distributions of OpenTelemetry (EDOT)
+Elastic Enterprise Search
+Elastic Maps Server
+Elasticsearch
+EOS C# SDK
+EpicGamesLauncher.exe
+Exodus Desktop Wallet
+Files.com Command Line Interface (CLI) App
+Files.com Desktop v4 App (previously known as Desktop App)
+Files.com Desktop v6 App
+Files.com On-Premise Agent
+Fleet Server
+FortniteClient-Win64-Shipping.exe
+FortniteLauncher-Win64-Shipping.exe
+FortniteLauncher-Win64-Shipping_BE.exe
+FortniteLauncher-Win64-Shipping_EAC.exe
+FortniteLauncher.exe
+Front for Mac
+Front for Windows
+G Hub
+GitHub CLI
+GitHub Desktop
+Grammarly Desktop for macOS
+Grammarly Desktop for Windows
+grok-build
+hey-mail
+HEY.app
+https://download.krisp.ai/mac
+https://download.krisp.ai/win
+https://salesforce.quip.com/blog/desktop
+HYPR Workforce Access.app
+HyprUnlock.exe
+Insomnia CLI (inso)
+Insomnia Desktop Client
+Kibana
+Kong Gateway Enterprise
+Kong Gateway Plugins (Kong-Supported Only)
+Kong Mesh
+Lens Studio
+Logi Options+ PC/MAC
+Logi Tune PC/MAC
+Logitech MIXLINE
+Logitech Sync
+Logstash
+Mac OS Executable: Download here https://www.larksuite.com/download
+Malwarebytes for Mac
+Malwarebytes for Teams
+Malwarebytes for Windows
+Malwarebytes Remediation for CrowdStrike
+Malwarebytes Support Tool (MBST)
+Malwarebytes ToolSet (MBTS)
+Malwarebytes Windows Firewall Control
+Notion Desktop App
+npm CLI
+Observability - APM Agents
+Observability - APM Server
+Other Acronis executables
+Roblox Client
+Roblox Engine
+Roblox Studio
+Rockstar Games Launcher
+Save to Spotify CLI
+Spotify desktop application (Windows and Mac)
+Streamlabs Desktop Application PC/MAC
+UCRM
+UEFN
+UISP
+UniFi Network Application
+UniFi OS Server
+UNMS
+UnrealEditorFortnite-Win64-Shipping.exe
+Windows OS Executable: Download here https://www.larksuite.com/download

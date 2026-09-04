@@ -1,0 +1,114 @@
+A16k
+A76
+A96
+airFiber
+airMAX
+AmpliFi
+Blink Indoor
+Blink Mini
+Blink Outdoor
+Blink Sync Module 2
+Blink Video Doorbell
+Chime
+Circle Cameras
+Cloudkey
+CounterAct 9.x
+Dyson Connected Products (IoT Hardware)
+Echo Family Devices
+EdgeMAX
+eero Devices
+eufyMake E1
+F 21 Pro
+FindN2
+FindN2Flip
+FindN3
+FindN3Flip
+FindX6
+FindX6Pro
+FindX7
+FindX7Ultra
+FireTV
+GitHub Enterprise Server
+https://us.eufy.com/products/e8213181
+https://us.eufy.com/products/t8410121
+https://us.eufy.com/products/t88511d1
+https://us.eufy.com/products/t88711w1
+Indoor Cam
+K10
+K105G
+K9
+K9Pro
+K9s
+Kindle E-Reader
+Logitech Mice & Keyboards
+Luna
+Mi Band
+Mi Electric Scooter
+Mi Home Webcam
+Mi Laser Projector
+Mi Robot Vacuum
+Mi TV
+Mi TV Box
+Mi/Redmi Phone
+NARZO 80 Lite 4G
+Narzo 80 lite 5G
+NARZO 80 Pro 5G
+NARZO 80x 5G
+Nintendo Switch 2 applications for which Nintendo is the publisher worldwide
+Nintendo Switch 2 Kernel / ARM® TrustZone®
+Nintendo Switch 2 Security controller known as PSC or Platform Security Controller (any component) / Security controller known as TSEC (bootROM only)
+Nintendo Switch 2 System Processes
+Nintendo Switch 2 System Processes allowing piracy
+Nintendo Switch applications for which Nintendo is the publisher worldwide
+Nintendo Switch System
+Peephole Cam
+PlayStation 4
+PlayStation 5
+Point Smart
+Porsche-B
+Presentation Remotes
+realme 15 5G
+realme 15 Pro 5G
+realme 15T
+realme C71
+realme C75 5G
+realme GT6
+realme GT6T
+realme GT7
+realme GT7Pro
+realme GT7T
+realme Note 70
+realme P1 speed
+realme P3 Lite 5G
+realme P4 5G
+realme P4 Pro 5G
+Reno 9 5G
+Reno105G
+Reno10Pro+5G
+Reno10Pro5G
+Reno115G
+Reno11Pro5G
+Reno12
+Reno12Pro
+Reno8Pro5G
+Reno9Pro+5G
+Reno9Pro5G
+Ring Alarm
+Ring Smart Lighting Bridge
+Solarbank 2 E1600 Pro
+Stickup Cam
+Tablets
+UFiber
+Ultimate Ears Speakers
+UniFi
+UniFi Access
+UniFi Connect
+UniFi Gateways (UDM, UXG, USG)
+UniFi LED
+UniFi Protect
+UniFi Switches
+UniFi Talk
+UniFi Wireless Access Points
+USB Unifying and LightSpeed Receivers
+Video Conferencing Products
+Video Doorbell

@@ -1,0 +1,19 @@
+api-gateway.polygon.technology
+api-partner.spotify.com
+api-polygon-tokens.polygon.technology/
+api.segment.io
+api.twilio.com
+Crypto.com Exchange APIs that require an account
+Crypto.com mobile app APIs that require an account
+faucet-api.polygon.technology/
+funding-webhooks.remitly.io
+gasstation.polygon.technology/
+https://bug-bounty-api.k8s.tools-001.d-use-1.braze-dev.com/
+https://bug-bounty-rest.k8s.tools-001.d-use-1.braze-dev.com/
+https://events.1password.com/api/
+https://www.twilio.com/docs/authy/api
+https://www.twilio.com/docs/verify/api
+hub-api-sandbox.remitly.io
+prod.meeshoapi.com
+Twilio APIs
+verified.clearme.com/v1/verification_sessions
