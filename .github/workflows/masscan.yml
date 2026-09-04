@@ -31,9 +31,9 @@ jobs:
         run: |
           sudo python scripts/masscan_scan.py \
             --cidr-file "h1-results/cidr.txt" \
-            --ports "1-1024" \
+            --ports "23,80,443" \
             --rate 100 \
-            --output "h1-results/scan-results.txt"
+            --output "h1-results/masscan-results.txt"
 
       - name: Display results
         run: |
