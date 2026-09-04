@@ -10,9 +10,6 @@ jobs:
   masscan:
     runs-on: ubuntu-latest
 
-    env:
-      TARGET_CIDR: "1.2.3.4/24"
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -33,22 +30,22 @@ jobs:
       - name: Run authorized TCP scan
         run: |
           sudo python scripts/masscan_scan.py \
-            --cidr "${TARGET_CIDR}" \
+            --cidr-file "h1-results/cidr.txt" \
             --ports "1-1024" \
             --rate 100 \
-            --output scan-results.txt
+            --output "h1-results/scan-results.txt"
 
       - name: Display results
         run: |
           echo "=== Masscan results ==="
-          cat scan-results.txt
+          cat h1-results/scan-results.txt
 
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add scan-results.txt
+          git add h1-results/scan-results.txt
 
           if git diff --cached --quiet; then
             echo "No changes to commit."
