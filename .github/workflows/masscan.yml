@@ -1,0 +1,58 @@
+name: Authorized TCP Port Scan
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  masscan:
+    runs-on: ubuntu-latest
+
+    env:
+      TARGET_CIDR: "1.2.3.4/24"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install masscan
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y masscan
+          masscan --version
+
+      - name: Run authorized TCP scan
+        run: |
+          sudo python scripts/masscan_scan.py \
+            --cidr "${TARGET_CIDR}" \
+            --ports "1-1024" \
+            --rate 100 \
+            --output scan-results.txt
+
+      - name: Display results
+        run: |
+          echo "=== Masscan results ==="
+          cat scan-results.txt
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add scan-results.txt
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Update TCP scan results"
+            git push
+          fi
