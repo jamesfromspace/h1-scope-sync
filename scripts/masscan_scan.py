@@ -161,10 +161,10 @@ def run_masscan(
         "--wait",
         str(wait),
         "--open-only",
-        "--quiet",
         "-oL",
         str(raw_path),
     ]
+    
 
     print()
     print("=" * 70)
