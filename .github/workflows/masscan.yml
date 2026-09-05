@@ -12,12 +12,12 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -25,23 +25,60 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y masscan
-          
+
+          echo "Masscan binary:"
+          command -v masscan
+
+          echo "Installed package:"
+          dpkg -s masscan | grep -E '^Version:'
+
+      - name: Verify inputs
+        run: |
+          echo "GitHub workspace:"
+          echo "${GITHUB_WORKSPACE}"
+
+          echo
+          echo "CIDR file:"
+          ls -lah "${GITHUB_WORKSPACE}/h1-results/cidr.txt"
+
+          echo
+          echo "CIDRs:"
+          cat "${GITHUB_WORKSPACE}/h1-results/cidr.txt"
+
+          echo
+          echo "Python script:"
+          ls -lah "${GITHUB_WORKSPACE}/scripts/masscan_scan.py"
 
       - name: Run authorized TCP scan
         run: |
-          sudo python scripts/masscan_scan.py \
-            --cidr-file "h1-results/cidr.txt" \
+          sudo python3 "${GITHUB_WORKSPACE}/scripts/masscan_scan.py" \
+            --cidr-file "${GITHUB_WORKSPACE}/h1-results/cidr.txt" \
             --ports "23,80,443" \
             --rate 100 \
-            --output "h1-results/masscan-results.txt"
+            --wait 2 \
+            --output "${GITHUB_WORKSPACE}/h1-results/scan-results.txt"
 
       - name: Display results
+        if: always()
         run: |
+          echo "=== Results directory ==="
+          ls -lah "${GITHUB_WORKSPACE}/h1-results" || true
+
+          echo
           echo "=== Masscan results ==="
-          cat h1-results/scan-results.txt
+
+          if [ -f "${GITHUB_WORKSPACE}/h1-results/scan-results.txt" ]; then
+            cat "${GITHUB_WORKSPACE}/h1-results/scan-results.txt"
+          else
+            echo "ERROR: scan-results.txt was not created."
+            exit 1
+          fi
 
       - name: Commit results
+        if: success()
         run: |
+          cd "${GITHUB_WORKSPACE}"
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
