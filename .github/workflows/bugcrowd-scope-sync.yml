@@ -1,0 +1,83 @@
+name: Bugcrowd Scope Sync
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    # Daily at 06:30 UTC
+    - cron: "30 6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests
+
+      - name: Sync Bugcrowd scope
+        env:
+          BUGCROWD_API_TOKEN: ${{ secrets.BUGCROWD_API_TOKEN }}
+        run: |
+          python scripts/bugcrowd_scope_sync.py \
+            --output-dir "${GITHUB_WORKSPACE}/bugcrowd-results"
+
+      - name: Display result summary
+        run: |
+          echo "=== Bugcrowd results ==="
+
+          ls -lah "${GITHUB_WORKSPACE}/bugcrowd-results"
+
+          echo
+          echo "Programs:"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          p = Path("bugcrowd-results/programs.json")
+
+          if p.exists():
+              data = json.loads(p.read_text())
+              print(len(data))
+          PY
+
+          echo
+          echo "URLs:"
+          wc -l bugcrowd-results/url.txt || true
+
+          echo "CIDRs:"
+          wc -l bugcrowd-results/cidr.txt || true
+
+          echo "APIs:"
+          wc -l bugcrowd-results/api.txt || true
+
+      - name: Commit Bugcrowd results
+        run: |
+          cd "${GITHUB_WORKSPACE}"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add bugcrowd-results/
+
+          if git diff --cached --quiet; then
+            echo "No Bugcrowd scope changes."
+          else
+            git commit -m "Update Bugcrowd scope"
+            git push
+          fi
