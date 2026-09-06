@@ -53,8 +53,8 @@ jobs:
         run: |
           sudo python3 "${GITHUB_WORKSPACE}/scripts/masscan_scan.py" \
             --cidr-file "${GITHUB_WORKSPACE}/h1-results/cidr.txt" \
-            --ports "80,443,8080,8443,8888,8081,9000,3000,5000,22,23,3389,5900,21,445,3306,5173,6379,27017,1433,25,389" \
-            --rate 10000 \
+            --ports "3000,3001,4000,5000,5001,5601,6006,7001,7002,8000,8008,8009,8081,8181,8280,8443,8888,9000,9090,9200,9443,10000,10443,15672" \
+            --rate 50000 \
             --wait 2 \
             --output "${GITHUB_WORKSPACE}/h1-results/scan-results.txt"
 
