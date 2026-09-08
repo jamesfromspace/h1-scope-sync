@@ -167,7 +167,6 @@ com.clay.ios
 com.creditkarma.mobile
 com.creditkarma.mobile.international
 com.enjin.mobile.wallet
-com.eufylife.EufyHome
 com.frontapp.mobile
 com.goodrx.iphone
 com.grammarly.keyboard
@@ -190,7 +189,6 @@ com.paypal.merchant
 com.quora.app.mobile
 com.ripio.ios
 com.security.BatteryCam
-com.security.care
 com.skypicker.Skypicker
 com.slack.slackmdm
 com.spotify.client

@@ -154,7 +154,6 @@ com.moveit.app.customer
 com.nbaimd.gametime.nba2011
 com.newegg.app
 com.oceanwing.battery.cam
-com.oceanwing.care.cam
 com.oceanwing.FDMPrint
 com.oplus.account
 com.oplus.themestore
