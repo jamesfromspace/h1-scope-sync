@@ -4,6 +4,7 @@ A96
 airFiber
 airMAX
 AmpliFi
+Anker soundcore Work D3200
 Blink Indoor
 Blink Mini
 Blink Outdoor
@@ -40,6 +41,7 @@ K9
 K9Pro
 K9s
 Kindle E-Reader
+Liberty 5 Pro Max D1204
 Logitech Mice & Keyboards
 Luna
 Mi Band

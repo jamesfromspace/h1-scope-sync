@@ -429,6 +429,8 @@
 *.sc-core.net
 *.sc-corp.net
 *.scatec.io
+*.scopely.com
+*.scopely.io
 *.securecircle.com
 *.securegatewayaccess.com
 *.securityservices.io
@@ -490,6 +492,7 @@
 *.superbet.ro
 *.superbet.rs
 *.superhuman.com
+*.swaps.xyz
 *.swiftype.com
 *.teams.cloudflare.com
 *.theelasticast.com
@@ -547,6 +550,7 @@
 *.wellsfargo.com
 *.whatnot.com
 *.withairbnb.com
+*.withbuddies.com
 *.withspotify.com
 *.wolt.com
 *.wooga.com

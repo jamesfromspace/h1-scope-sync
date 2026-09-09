@@ -65,6 +65,7 @@ com.bitstrips.imoji
 com.blinkit.bistro
 com.boozt
 com.booztlet
+com.brave.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -93,6 +94,7 @@ com.fanduel.casino
 com.fanduel.flywheelnativecontainer.picks
 com.fanduel.racing
 com.fanduel.sportsbook
+com.foxnextgames.m3
 com.freshchat.agent.android
 com.freshdesk.helpdesk
 com.freshservice.helpdesk
@@ -177,6 +179,8 @@ com.robinhood.gateway
 com.robinhood.global Android
 com.robinhood.money
 com.romwe
+com.scopely.monopolygo
+com.scopely.startrek
 com.Seriously.BestFiends
 com.Seriously.Phoenix
 com.skypicker.main
@@ -259,6 +263,8 @@ https://play.google.com/store/apps/developer?id=Sky+Betting+and+Gaming+Apps&gl=u
 https://play.google.com/store/search?q=Schweizer+Finanzmuseum&c=apps
 https://www.authy.com/download/
 HubSpot Android Mobile App
+id=com.oceanwing.soundcore
+id=com.zhixin.controller
 in.amazon.mShop.android.business.shopping
 in.amazon.mShop.android.shopping
 io.coda.codaapp

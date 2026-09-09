@@ -152,6 +152,7 @@
 993135524
 ai.x.GrokApp
 Anker
+anker-nebula/id1319092174
 apps.apple.com/us/app/crowdstrike-falcon/id1458815656
 Citrix Secure Access client for macOS
 com.3mosquitos.MercadoLibre
@@ -163,10 +164,12 @@ com.basecamp.bc3-ios
 com.bitstrips.imoji
 com.boozt.app
 com.boozt.booztlet
+com.brave.ios.browser
 com.clay.ios
 com.creditkarma.mobile
 com.creditkarma.mobile.international
 com.enjin.mobile.wallet
+com.foxnextgames.m3
 com.frontapp.mobile
 com.goodrx.iphone
 com.grammarly.keyboard
@@ -240,8 +243,10 @@ https://apps.apple.com/us/app/verily-me/id6448808133
 https://www.authy.com/download/
 HubSpot iOS Mobile App
 Id1406825640
+id1427744264
 id1520720139
 id1534920947
+id1621328561
 id635150066
 id6443932656
 id6472513080
@@ -251,6 +256,7 @@ iOS Box Mobile App
 iOS Playstation App
 Netflix Mobile Application for iOS
 org.toshi.distribution
+soundcore/id1331876603
 Starbucks China iOS
 Starbucks Japan iOS
 SUPERAPP (IOS)
