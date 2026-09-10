@@ -70,6 +70,7 @@ com.bumble.app
 com.bumblebff.app
 com.bykea.pk
 com.bykea.pk.partner
+com.carrentals
 com.cheaptickets
 com.citymapper.app.release
 com.coinbase.android
@@ -123,6 +124,7 @@ com.heytap.store
 com.heytap.themestore
 com.heytap.xgame
 com.hilton.android.hhonors
+com.homeaway.android
 com.hotornot.app
 com.hotwire.hotels
 com.Hyatt

@@ -6,6 +6,7 @@
 *.5nine.com
 *.8x8cloud.net
 *.a.exodus.io
+*.abritel.fr
 *.acronis.com
 *.acronis.work
 *.adaptive-shield.com
@@ -79,6 +80,7 @@
 *.bingoblitz.com
 *.bionic.ai
 *.boardkingsgame.com
+*.bookabach.co.nz
 *.booking.com
 *.boozt.com
 *.booztlet.com
@@ -135,6 +137,7 @@
 *.dropmix.com
 *.duokan.com
 *.e2ro.com
+*.ean.com
 *.earlywarning.com
 *.easy.ac
 *.edition.in
@@ -170,14 +173,22 @@
 *.eu.floqast.app
 *.exodus.com
 *.exodus.io
+*.expedia-aarp.com
+*.expedia.com
+*.expediaagents.com
+*.expediacruises.com
+*.expediagroup.com
 *.expediapartnercentral.com
+*.expediapartnersolutions.com
 *.fallguys.com
 *.fanbox.cc
 *.fanduel.com
 *.fareharbor.com
 *.fareharbor.engineering
 *.fetlife.com
+*.fewo-direkt.de
 *.flickr.com
+*.flights.com
 *.floqast.app
 *.flowsecurity.app
 *.flugladen.de
@@ -238,8 +249,11 @@
 *.hmxwebservices.com
 *.honestdollar.com
 *.hongyuanib.com
+*.hotels.com
 *.hoteltonight-test.com
 *.hoteltonight.com
+*.hotwire.com
+*.hotwirepartnercentral.com
 *.houseoffun.com
 *.hs-sites(-eu1)?.com
 *.hubspotemail.net
@@ -358,6 +372,7 @@
 *.openvela.com
 *.operationstechnology.io
 *.ops.netlify.com
+*.orbitz.com
 *.otherside.xyz
 *.ovo.id
 *.ovofinansial.com
@@ -482,6 +497,7 @@
 *.srvcs.tumblr.com
 *.staging-airtableblocks.com
 *.staging.airtable.com
+*.stayz.com.au
 *.steamstatic.com
 *.streamlabs.com
 *.stripchat.com
@@ -505,6 +521,7 @@
 *.tinder.com
 *.tinderops.net
 *.tinderwebstaging.com
+*.tiqets.com
 *.tktnew.com
 *.toolsforhumanity.com
 *.tospotify.com

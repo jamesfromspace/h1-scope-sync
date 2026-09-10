@@ -2012,7 +2012,9 @@ www.ebookers.fi
 www.evernote.com
 www.expedia-aarp.com
 www.expedia.com
+www.expediacruises.com
 www.expediagroup.com
+www.expediapartnercentral.com
 www.expediataap.com
 www.fareharbor.com
 www.fewo-direkt.de
@@ -2020,7 +2022,6 @@ www.fi.dyson.com
 www.figma.com
 www.files.com
 www.firefox.com
-www.flights.com
 www.forescout.com
 www.funjet.com
 www.geneva-staging.chat
@@ -2036,7 +2037,7 @@ www.hostinger.com
 www.hotels.com
 www.hotelscombined.com
 www.hoteltonight.com
-www.hotwirepartnercentral.com
+www.hotwire.com
 www.hyatt.com
 www.hyattconnect.com
 www.hyattinclusivecollection.com
@@ -2110,6 +2111,7 @@ www.teamfortress.com
 www.temu.com
 www.tgoyemek.com
 www.tink.com
+www.tiqets.com
 www.travel-brilliantly.marriott.com
 www.travelocity.ca
 www.travelocity.com

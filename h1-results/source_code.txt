@@ -35,6 +35,7 @@ https://github.com/DopplerHQ/cli
 https://github.com/ExodusOSS/bytes
 https://github.com/ExodusOSS/crypto
 https://github.com/ExodusOSS/hydra
+https://github.com/gocardless
 https://github.com/innocraft/
 https://github.com/kiwicom/js-iam-middleware
 https://github.com/kiwicom/k8s-vault-operator
