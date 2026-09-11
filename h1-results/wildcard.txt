@@ -502,6 +502,7 @@
 *.streamlabs.com
 *.stripchat.com
 *.stripe.com
+*.super.xyz
 *.superbet.com
 *.superbet.gr
 *.superbet.pl

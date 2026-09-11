@@ -27,7 +27,6 @@ accounts.cloud.com
 accounts.cloud.databricks.com
 accounts.creditkarma.com
 accounts.evernote.com
-accounts.firefox.com
 accounts.insightly.com
 accounts.logi.com
 accounts.pixiv.net
@@ -42,7 +41,6 @@ aces-qa2.wnba.com
 aces.wnba.com
 activities.marriott.com
 adb.nba.com
-addons.allizom.org
 adm.cloud.com
 admin-portal.api-xperience.com
 admin.8x8.com
@@ -226,7 +224,6 @@ assets.spotify.com
 assets.tumblr.com
 auction-service.whatnot.com
 auroratechaward.com
-aus5.mozilla.org
 austin-dev.gleague.nba.com
 austin-qa.gleague.nba.com
 austin.gleague.nba.com
@@ -308,7 +305,6 @@ bpa2.marriott.com
 br.nba.com
 bsp.marriott.com
 buckingfuggy.com
-bugzilla.mozilla.org
 builder.hostinger.com
 business-resources.truecaller.com
 business.kayak.com
@@ -488,8 +484,6 @@ cpp.marriott.com
 cpskyhawks-dev.gleague.nba.com
 cpskyhawks-qa.gleague.nba.com
 cpskyhawks.gleague.nba.com
-crash-reports.allizom.org
-crash-stats.allizom.org
 create.fortnite.com
 create.snapchat.com
 creatormarketplace.tiktok.com
@@ -579,7 +573,6 @@ developer.cybersource.com
 developer.gocardless.com
 developer.gs.com
 developer.konghq.com
-developer.mozilla.org
 developer.playcanvas.com
 developer.plus.authorize.net
 developer.valvesoftware.com
@@ -669,8 +662,6 @@ fintech-aml-kyc-tw.coupang.com
 fire-dev.wnba.com
 fire-qa.wnba.com
 fire.wnba.com
-firefox-ci-tc.services.mozilla.com
-firefox.settings.services.mozilla.com
 fit.nba.com
 flights.booking.com
 flyiin.com
@@ -752,7 +743,6 @@ help.redoxengine.com
 help.steampowered.com
 helpcenter-tw.coupangcorp.com
 helpseller.tw.coupangcorp.com
-hg.mozilla.org
 hilton.com
 hilton.io
 hiltonbusinessonline.com
@@ -1093,7 +1083,6 @@ lakeland-dev.gleague.nba.com
 lakeland-qa.gleague.nba.com
 lakeland.gleague.nba.com
 landing.ryadom.kz
-lando.services.mozilla.com
 lark-frontier.byteoversea.com
 larksuite.com
 launch.playcanvas.com
@@ -1228,7 +1217,6 @@ mercury-dev.wnba.com
 mercury-qa.wnba.com
 mercury-qa2.wnba.com
 mercury.wnba.com
-merino.services.mozilla.com
 messenger.eu-east-1.indriverapp.com
 meta-api.reddit.com
 metahuman.unrealengine.com
@@ -1257,7 +1245,6 @@ moments.marriottbonvoy.com
 money.x.com
 moneybird.com
 moneybirdstorage.com
-monitor.mozilla.org
 moonpay.com
 motorcity.gleague.nba.com
 movie.indrive.com
@@ -1410,7 +1397,6 @@ pdfroster-dev.nba.com
 pdfroster-qa.nba.com
 pdfroster.nba.com
 peopleanalyticsportal.nba.com
-phabricator.allizom.org
 phone-validation.taxi.booking.com
 pigeon.swiftfinancial.com
 plaid.com
@@ -1428,7 +1414,6 @@ playwonderbox.com
 playwonderbox.com.br
 pmtcards.newegg.com
 poe.com
-pontoon.allizom.org
 portal.23andme.com
 portal.arkoselabs.com
 portal.polygon.technology
@@ -1482,7 +1467,6 @@ redditforbusiness.com
 refer.23andme.com
 registry.gitlab.com
 rei.com
-relay.firefox.com
 relay.playcanvas.com
 releasor.payworks.com/
 remilty.net
@@ -1738,7 +1722,6 @@ support.anthropic.com
 support.creditkarma.ca
 support.cs.money
 support.greenhouse.io
-support.mozilla.org
 support.rockstargames.com
 support.steampowered.com
 support.varonis.com
@@ -1748,7 +1731,6 @@ sustentabilidadmercadolibre.com
 swiftcapital.com
 swiftfinancial.com
 sync.logitech.com
-sync.services.mozilla.com
 syndication-dev.nba.com
 syndication-qa.nba.com
 syndication.nba.com
@@ -1863,7 +1845,6 @@ visasgic.api-xperience.com
 voices.nba.com
 volans.tech
 vote.nba.com
-vpn.mozilla.org
 vroid.com
 vth.nba.com
 vttp.nba.com
@@ -2021,7 +2002,6 @@ www.fewo-direkt.de
 www.fi.dyson.com
 www.figma.com
 www.files.com
-www.firefox.com
 www.forescout.com
 www.funjet.com
 www.geneva-staging.chat
@@ -2071,7 +2051,6 @@ www.mercadolibre.com.sv
 www.mercadolivre.com
 www.mercadopago.com.ec
 www.momondo.com
-www.mozilla.org
 www.mrjet.se
 www.mundi.com.br
 www.nba.com

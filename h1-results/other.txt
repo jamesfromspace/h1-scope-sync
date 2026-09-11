@@ -117,7 +117,6 @@ Figma Weave
 Files.com Mobile App
 FIles.com REST API
 Files.com SDK's
-Firefox Homepage Newtab
 Games Tier 1
 Games Tier 2
 Games Tier 3
@@ -176,6 +175,7 @@ Jira
 Jira Projects
 join.whoop.com
 k8s.gcr.io
+Lakebase-Supported extensions
 Leaked Credentials
 Leaked Employee API Keys
 Leaked/Сompromised Employee accounts
@@ -206,9 +206,9 @@ MongoDB MCP Server
 MongoDB Owned GitHub Repositories
 MongoDB Partner Integrations
 MongoDB Shell
-Mozilla Ad Routing Service
 Munkisrv Open Source Project
 mUSD Stablecoin
+Neon-supported extensions
 NetScaler AAA
 NetScaler ADC
 NetScaler Gateway
@@ -245,7 +245,6 @@ Podsights
 Primary Assets
 Privilege Escalation
 Product API
-Product Delivery
 Public API
 Recon Data
 Recruitment services
