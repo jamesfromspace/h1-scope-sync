@@ -38,7 +38,6 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
-Brave websites
 Browser Isolation
 BrowserGuard (Firefox/Chrome/Safari browser extension)
 Burp Suite DAST
@@ -116,7 +115,7 @@ Figma Slack App
 Figma Weave
 Files.com Mobile App
 FIles.com REST API
-Files.com SDK's
+Files.com SDKs and MCP
 Games Tier 1
 Games Tier 2
 Games Tier 3

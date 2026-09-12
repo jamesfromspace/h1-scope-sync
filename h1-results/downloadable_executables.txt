@@ -19,7 +19,6 @@ Beats - Metricbeat
 Beats - Osquerybeat
 Beats - Packetbeat
 Beats - Winlogbeat
-Brave Browser Desktop
 Burp Collaborator
 Burp Suite Pro/Community
 Database Tools
@@ -41,7 +40,6 @@ EOS C# SDK
 EpicGamesLauncher.exe
 Exodus Desktop Wallet
 Files.com Command Line Interface (CLI) App
-Files.com Desktop v4 App (previously known as Desktop App)
 Files.com Desktop v6 App
 Files.com On-Premise Agent
 Fleet Server
