@@ -796,6 +796,7 @@ http://nexus.live.ucs.on.epicgames.com/
 http://open.oppomobile.com
 http://payments.hostinger.com
 http://secure-iphone-xml.booking.com/json/
+http://super.xyz
 http://testnet.bybit.eu
 http://tsock.us1.twilio.com
 http://twilio.com/blog

@@ -19,6 +19,7 @@ Beats - Metricbeat
 Beats - Osquerybeat
 Beats - Packetbeat
 Beats - Winlogbeat
+Brave Browser Desktop
 Burp Collaborator
 Burp Suite Pro/Community
 Database Tools
