@@ -18,9 +18,6 @@ https://github.com/Chia-Network/chiapos
 https://github.com/Chia-Network/chiavdf
 https://github.com/Chia-Network/clvm_rs
 https://github.com/circlefin/aptos-cctp
-https://github.com/circlefin/arc-node
-https://github.com/circlefin/arc-remote-signer
-https://github.com/circlefin/malachite
 https://github.com/circlefin/stablecoin-aptos
 https://github.com/circlefin/stablecoin-starknet
 https://github.com/circlefin/stablecoin-sui

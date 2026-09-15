@@ -1534,8 +1534,6 @@ rockstarnorth.com
 roominglist.hyatt.com
 router.geneva-staging.com
 row.pro
-rpc.drpc.testnet.arc.network
-rpc.testnet.arc.network
 rs-open-api.tw.coupang.com
 rs.visa.com
 rt.playcanvas.com

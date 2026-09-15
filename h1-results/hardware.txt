@@ -18,6 +18,7 @@ Dyson Connected Products (IoT Hardware)
 Echo Family Devices
 EdgeMAX
 eero Devices
+Enterprise Audio/Video
 eufyMake E1
 F 21 Pro
 FindN2
@@ -111,6 +112,7 @@ UniFi Protect
 UniFi Switches
 UniFi Talk
 UniFi Wireless Access Points
+UniFi-Play
 USB Unifying and LightSpeed Receivers
 Video Conferencing Products
 Video Doorbell

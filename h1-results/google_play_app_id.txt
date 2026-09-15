@@ -92,7 +92,6 @@ com.exness.android.pa
 com.expedia.bookings
 com.fanduel.android.self
 com.fanduel.casino
-com.fanduel.flywheelnativecontainer.picks
 com.fanduel.racing
 com.fanduel.sportsbook
 com.foxnextgames.m3
