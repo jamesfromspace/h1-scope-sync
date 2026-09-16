@@ -193,6 +193,7 @@ Malwarebytes Privacy (VPN)
 Managed OpenClaw
 Managed Property Assets
 Megaphone
+Merchant Portal
 MetaMask Browser Extension
 MetaMask SDK
 Microsites

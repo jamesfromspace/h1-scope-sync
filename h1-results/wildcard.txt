@@ -58,6 +58,7 @@
 *.api.playstation.com
 *.apigatewayc.marriott.com
 *.apigwc.marriott.com
+*.arc.io
 *.artifactory.marriott.com
 *.artstation.com
 *.atairbnb.com
@@ -278,6 +279,9 @@
 *.khealth-test.com
 *.kibana.wtf
 *.kiwi.com
+*.klarna.com
+*.klarna.net
+*.klarnacdn.net
 *.krisp.ai
 *.lastminute.co.nz
 *.lastminute.com.au
@@ -401,6 +405,7 @@
 *.preempt.com
 *.preemptsecurity.com
 *.prelert.com
+*.pricerunner.com
 *.primarycareondemand.mayoclinic.org
 *.prod.cloud.netflix.com
 *.prod.dradis.netflix.com

@@ -1217,6 +1217,7 @@ metahuman.unrealengine.com
 metamask.io
 metasearch-api.booking.com
 metrics.int.remitly.com
+metrocompetitions.com
 meu1.badoo.com
 mexicogames.nba.com
 mgmt-sensors.iris.acceptance.forescoutcloud.net
@@ -1534,6 +1535,8 @@ rockstarnorth.com
 roominglist.hyatt.com
 router.geneva-staging.com
 row.pro
+rpc.drpc.testnet.arc.network
+rpc.testnet.arc.network
 rs-open-api.tw.coupang.com
 rs.visa.com
 rt.playcanvas.com
@@ -2190,6 +2193,7 @@ xtramile.grabpay.com
 yelptop100.com
 you.23andme.com
 your-assigned-subdomain.files.com
+your-assigned-subdomain.hosted-by-files.com
 your-store.myshopify.com
 yourcompany.udemy.com
 yourdomain.freshcaller.com

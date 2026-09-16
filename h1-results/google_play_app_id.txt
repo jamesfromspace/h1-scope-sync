@@ -241,6 +241,7 @@ com.zhiliao.musically.livewallpaper
 com.zhiliaoapp.musically
 com.zzkko
 company.thebrowser.arc
+d-you Wallet Android Test
 dif.tech.plata
 fi.reworks.redecor
 fi.spankki
@@ -270,6 +271,7 @@ in.amazon.mShop.android.business.shopping
 in.amazon.mShop.android.shopping
 io.coda.codaapp
 io.metamask
+Klarna Android App (com.myklarnamobile)
 lol.onevone
 net.bitstamp.app
 net.supertreat.solitaire

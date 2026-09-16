@@ -256,6 +256,7 @@ io.coda
 io.metamask.Metamask
 iOS Box Mobile App
 iOS Playstation App
+Klarna iOS App (com.klarna.app)
 Netflix Mobile Application for iOS
 org.toshi.distribution
 soundcore/id1331876603
