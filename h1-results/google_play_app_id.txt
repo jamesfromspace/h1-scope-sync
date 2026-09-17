@@ -136,7 +136,6 @@ com.jellybtn.cashkingmobile
 com.kayak.android
 com.konylabs.capitalone
 com.linkedin.android
-com.livestream.livestream
 com.localqueen
 com.logitech.circle
 com.logitech.logue

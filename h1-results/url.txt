@@ -593,7 +593,6 @@ docs.gitlab.com
 docs.redoxengine.com
 docs.superhuman.com
 docuflow.stg.inspectorio.com
-donations.livestream.com
 doppler.team
 download.krisp.ai
 downloads.varonis.com
@@ -2021,7 +2020,6 @@ www.koho.ca
 www.lastminute.co.nz
 www.lastminute.com.au
 www.linkedin.com
-www.livestream.com
 www.loanbuilder.com
 www.logicool.co.jp
 www.logitech.com

@@ -179,7 +179,6 @@ Lakebase-Supported extensions
 Leaked Credentials
 Leaked Employee API Keys
 Leaked/Сompromised Employee accounts
-Livestream software (Producer, Studio)
 Load Balancing
 Localized airbnb sites listed at the link below:
 Low Level Properties and Test environment

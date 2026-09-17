@@ -287,7 +287,6 @@
 *.lastminute.com.au
 *.lemonsqueezy.com
 *.link.co
-*.livestream.com
 *.logstash.net
 *.logstash.wtf
 *.luckydays.ca
@@ -359,7 +358,6 @@
 *.napoleondice.be
 *.napoleongames.be
 *.napoleonsports.be
-*.new.livestream.com
 *.nextcapital.com
 *.nflxext.com
 *.nflximg.net
@@ -559,7 +557,6 @@
 *.varonis.io
 *.vayama.com
 *.venmo.com
-*.vennhypotheken.nl
 *.vhx.tv
 *.vimeo.com
 *.vine.co
