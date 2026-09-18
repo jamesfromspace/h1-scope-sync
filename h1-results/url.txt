@@ -141,11 +141,13 @@ api.netlify.com
 api.ort-one-pingone.com
 api.paybox.sh
 api.privy.io
+api.pro.faraday.ai
 api.prod.whoop.com
 api.razorpay.com
 api.reddit.com
 api.remitly.io
 api.robinhood.com
+api.row.pro
 api.ryadom.kz
 api.sendgrid.com
 api.slack.com
@@ -311,7 +313,6 @@ business.snapchat.com
 business.tiktok.com
 business.truecaller.com
 businesshelp.snapchat.com
-buy.faraday.ai
 buy.moonpay.com
 by.visa.com
 bykea.com
@@ -1176,6 +1177,7 @@ mcdalerts-perf.nba.com
 mcdalerts-qa.nba.com
 mcdalerts-uat.nba.com
 mcdalerts.nba.com
+mcp.faraday.ai
 mcp.staging.airtable.com
 mcp.stripe.com
 mds.marriott.com
@@ -1430,6 +1432,7 @@ presentationtracking.netflix.com
 press.priceline.com
 priceline.com
 priority.eu-east-1.indriverapp.com
+pro.faraday.ai
 prod-mipaasiaasservices.marriott.com
 prod.ros.rockstargames.com
 production.plaid.com

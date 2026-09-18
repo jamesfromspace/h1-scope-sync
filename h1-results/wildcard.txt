@@ -181,6 +181,8 @@
 *.expediagroup.com
 *.expediapartnercentral.com
 *.expediapartnersolutions.com
+*.expediataap.com
+*.expediataaprewards.com
 *.fallguys.com
 *.fanbox.cc
 *.fanduel.com

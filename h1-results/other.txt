@@ -34,6 +34,7 @@ Atlas IAM
 Atlas Payments/Billing
 Authentication & ATO
 Beeper
+BigQuery
 Bot Management
 Box Drive
 Box Tools
