@@ -39,7 +39,6 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
-Brave websites
 Browser Isolation
 BrowserGuard (Firefox/Chrome/Safari browser extension)
 Burp Suite DAST
@@ -139,7 +138,7 @@ Global Payouts
 Grammarly Browser Extensions
 gs://faraday-secret
 gs://fdy-production-sdk-uploads
-H5G
+H5G/Agency
 Hilton Franchised Properties
 Hilton Third Party Applications - *.hilton.com
 https://admin.ring.com/*
@@ -187,7 +186,7 @@ Mac OS Executable
 Magic Firewall
 Magic Transit
 Magic WAN
-mail.hostinger.com/v2
+mail.hostinger.com
 Main corporate site
 Malwarebytes Privacy (VPN)
 Managed OpenClaw

@@ -608,6 +608,7 @@ ebctest.cybersource.com
 ebsext.oft.hyatt.com
 ec2-redirect-west.nba.com
 ec2redirect-west.nba.com
+ecommerce.hostinger.com
 edgeapi.slack.com
 editionhotels.com
 education.github.com
@@ -754,6 +755,7 @@ horizonchase.com
 horizonchase.com.br
 horizonchaseturbo.com
 horizons.hostinger.com
+hostinger.com
 hotel-deals.marriott.com
 hotel-development.marriott.com
 hotornot.com
@@ -2008,7 +2010,6 @@ www.goodrx.com
 www.gr.dyson.com
 www.greenhouse.io
 www.hackerone.com
-www.hostinger.com
 www.hotels.com
 www.hotelscombined.com
 www.hoteltonight.com

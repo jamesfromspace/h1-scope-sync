@@ -65,7 +65,6 @@ com.bitstrips.imoji
 com.blinkit.bistro
 com.boozt
 com.booztlet
-com.brave.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
