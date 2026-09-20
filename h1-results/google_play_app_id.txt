@@ -94,11 +94,6 @@ com.fanduel.casino
 com.fanduel.racing
 com.fanduel.sportsbook
 com.foxnextgames.m3
-com.freshchat.agent.android
-com.freshdesk.helpdesk
-com.freshservice.helpdesk
-com.freshservice.helpdesk.intune
-com.freshworks.freshcaller
 com.frontapp.mobile
 com.goodrx
 com.grab.merchant
