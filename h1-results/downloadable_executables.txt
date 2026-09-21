@@ -11,14 +11,6 @@ Arc on Mac
 Arc on Windows
 basecamp-setup.exe
 Basecamp.app
-Beats
-Beats - Auditbeat
-Beats - Filebeat
-Beats - Heartbeat
-Beats - Metricbeat
-Beats - Osquerybeat
-Beats - Packetbeat
-Beats - Winlogbeat
 Burp Collaborator
 Burp Suite Pro/Community
 Database Tools
@@ -28,21 +20,12 @@ Drivers
 Dynatrace ActiveGate
 Dynatrace MobileAgent
 Dynatrace OneAgent
-Elastic Agent
-Elastic Cloud Enterprise (ECE)
-Elastic Cloud on Kubernetes (ECK)
-Elastic Defend
-Elastic Distributions of OpenTelemetry (EDOT)
-Elastic Enterprise Search
-Elastic Maps Server
-Elasticsearch
 EOS C# SDK
 EpicGamesLauncher.exe
 Exodus Desktop Wallet
 Files.com Command Line Interface (CLI) App
 Files.com Desktop v6 App
 Files.com On-Premise Agent
-Fleet Server
 FortniteClient-Win64-Shipping.exe
 FortniteLauncher-Win64-Shipping.exe
 FortniteLauncher-Win64-Shipping_BE.exe
@@ -65,7 +48,6 @@ HYPR Workforce Access.app
 HyprUnlock.exe
 Insomnia CLI (inso)
 Insomnia Desktop Client
-Kibana
 Kong Gateway Enterprise
 Kong Gateway Plugins (Kong-Supported Only)
 Kong Mesh
@@ -74,7 +56,6 @@ Logi Options+ PC/MAC
 Logi Tune PC/MAC
 Logitech MIXLINE
 Logitech Sync
-Logstash
 Mac OS Executable: Download here https://www.larksuite.com/download
 Malwarebytes for Mac
 Malwarebytes for Teams
@@ -85,8 +66,6 @@ Malwarebytes ToolSet (MBTS)
 Malwarebytes Windows Firewall Control
 Notion Desktop App
 npm CLI
-Observability - APM Agents
-Observability - APM Server
 Other Acronis executables
 Roblox Client
 Roblox Engine

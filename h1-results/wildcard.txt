@@ -515,7 +515,6 @@
 *.superbet.rs
 *.superhuman.com
 *.swaps.xyz
-*.swiftype.com
 *.teams.cloudflare.com
 *.theelasticast.com
 *.threatdown.com
@@ -567,7 +566,6 @@
 *.vpn.hackerone.net
 *.vrbo.com
 *.wali.com
-*.wavecell.com
 *.wealthsimple.com
 *.wellsfargo.com
 *.whatnot.com

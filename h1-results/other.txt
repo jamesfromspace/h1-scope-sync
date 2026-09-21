@@ -57,6 +57,7 @@ Citrix Secure Access client for Windows
 Claude Code
 Claude Desktop Extensions and Claude.ai MCP servers
 Claude in Chrome
+Cloud & 3rd-Party Services (First-Party Misconfigurations)
 Cloudflare Access
 Cloudflare Analytics
 Cloudflare Cache
@@ -98,10 +99,7 @@ Devices
 Dia Assistant
 DRM (Digital Rights Management) System
 e-Commerce
-Elastic Clients
 Elastic Credentials
-Elastic Package Registry
-Elastic Synthetics Monitoring
 Enjin Blockchain
 Eno® Browser Extension
 Enterprise Edition Products and Tools

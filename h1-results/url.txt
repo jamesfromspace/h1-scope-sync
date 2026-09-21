@@ -398,7 +398,6 @@ cleveland.gleague.nba.com
 clicks.koho.ca
 client-api.arkoselabs.com
 cloud.app.box.com
-cloud.elastic.co
 cloud.forescout.com
 cloud.malwarebytes.com
 cloud.threatdown.com
