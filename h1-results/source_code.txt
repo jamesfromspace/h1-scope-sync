@@ -10,6 +10,7 @@ GlotPress
 Gutenberg
 https://github.com/backstage/backstage
 https://github.com/base/*
+https://github.com/brave/*, https://github.com/brave-intl/*
 https://github.com/Chia-Network/chia-blockchain
 https://github.com/Chia-Network/chia-blockchain-gui
 https://github.com/Chia-Network/chia_rs
@@ -113,6 +114,7 @@ https://github.com/smartcontractkit/chainlink
 https://github.com/smartcontractkit/external-adapters-js/
 https://github.com/sveltejs/svelte
 https://github.com/tronprotocol/java-tron
+https://github.com/vercel
 https://github.com/vercel-labs/agent-skills
 https://github.com/vercel-labs/skills
 https://github.com/vercel/ai

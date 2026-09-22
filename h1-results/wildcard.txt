@@ -558,6 +558,8 @@
 *.varonis.io
 *.vayama.com
 *.venmo.com
+*.vercel.com
+*.vercel.live
 *.vhx.tv
 *.vimeo.com
 *.vine.co

@@ -1809,6 +1809,8 @@ usa.visa.com
 user-profile-staging.8x8.com
 user-profile.8x8.com
 usercontent.koho.ca
+v0.app
+v0.dev
 vacation.marriott.com
 vacations.travelimpressions.com
 vacations.united.com
@@ -1818,6 +1820,8 @@ valkyries-qa.wnba.com
 valkyries.wnba.com
 vasdemos.visa.com
 vault2.faraday.ai
+vercel.app
+vercel.com
 verified.clearme.com
 verify.arkoselabs.com
 vfo01.vodafone.om
