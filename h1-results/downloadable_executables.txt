@@ -15,7 +15,8 @@ Brave Browser Desktop
 Burp Collaborator
 Burp Suite Pro/Community
 Database Tools
-Dia Browser
+Dia on MacOS
+Dia on Windows
 doppler
 Drivers
 Dynatrace ActiveGate

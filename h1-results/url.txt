@@ -39,6 +39,7 @@ aces-dev.wnba.com
 aces-qa.wnba.com
 aces-qa2.wnba.com
 aces.wnba.com
+activate.3cx.com
 activities.marriott.com
 adb.nba.com
 adm.cloud.com
@@ -595,6 +596,7 @@ docs.superhuman.com
 docuflow.stg.inspectorio.com
 doppler.team
 download.krisp.ai
+downloads-global.3cx.com
 downloads.varonis.com
 dream-dev.wnba.com
 dream-qa.wnba.com
@@ -1141,6 +1143,7 @@ magisto.com,www.magisto.com
 mail.notion.so
 mail.superhuman.com
 mailpoet.com
+mailproxy.3cx.com
 maine-dev.gleague.nba.com
 maine-qa.gleague.nba.com
 maine.gleague.nba.com
@@ -1504,6 +1507,7 @@ remitlywallet.com
 remitresearch.com
 reno-dev.gleague.nba.com
 reno.gleague.nba.com
+repo.3cx.com
 report-html-sight.stg.inspectorio.com
 res.blueskytours.globalbookingsolutions.com
 res.funjet.com
@@ -1540,6 +1544,7 @@ router.geneva-staging.com
 row.pro
 rpc.drpc.testnet.arc.network
 rpc.testnet.arc.network
+rps.3cx.com
 rs-open-api.tw.coupang.com
 rs.visa.com
 rt.playcanvas.com
@@ -1888,6 +1893,7 @@ wings.wnba.com
 wisconsin-dev.gleague.nba.com
 wisconsin-qa.gleague.nba.com
 wisconsin.gleague.nba.com
+wmr.3cx.net
 wnbabroadcastmanuals.nba.com
 wolt.com
 wonderboxapi.com
