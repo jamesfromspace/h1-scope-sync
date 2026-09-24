@@ -3,9 +3,11 @@ Android SDK
 bbPress Core
 BuddyPress Core
 Core Backstage source code
+Create Block Theme
 github.com/anthropics
 github.com/binary-com
 github.com/kubernetes-csi
+github.com/wordpress
 GlotPress
 Gutenberg
 https://github.com/backstage/backstage
@@ -156,7 +158,10 @@ iOS SDK
 Jetpack
 Official WordPress plugins
 Open Source - Atlas
+Playground
+Secure Custom Fields
 Spotify SDKs
+SQLite Database Integration
 Web Playback SDK
 WordPress Core
 WP-CLI

@@ -530,7 +530,7 @@
 *.tktnew.com
 *.toolsforhumanity.com
 *.tospotify.com
-*.trac.wordpress.org, *.svn.wordpress.org, *.git.wordpress.org, github.com/WordPress
+*.trac.wordpress.org, *.svn.wordpress.org, *.git.wordpress.org
 *.trainpal.com,*.mytrainpal.com
 *.travelocity.ca
 *.travelocity.com
