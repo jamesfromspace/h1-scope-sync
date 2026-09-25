@@ -225,6 +225,7 @@ https://apps.apple.com/in/app/myntra-fashion-shopping-app/id907394059
 https://apps.apple.com/mx/app/debix/id1581440132
 https://apps.apple.com/mx/app/schweizer-finanzmuseum/id1225222871
 https://apps.apple.com/mx/app/six-id/id1620496931
+https://apps.apple.com/no/app/royal-arena/id1181913144
 https://apps.apple.com/no/app/world-app-worldcoin-wallet/id1560859847
 https://apps.apple.com/sg/app/syfe-stay-invested/id1497156434
 https://apps.apple.com/us/app/3cx/id992045982
@@ -236,6 +237,7 @@ https://apps.apple.com/us/app/exodus-crypto-bitcoin-wallet/id1414384820
 https://apps.apple.com/us/app/hhc-24-7/id6741442288
 https://apps.apple.com/us/app/pulse-for-booking-com-partners/id992795726
 https://apps.apple.com/us/app/quip-docs-chat-sheets/id647922896
+https://apps.apple.com/us/app/ticketmaster-buy-sell-tickets/id500003565
 https://apps.apple.com/us/app/verily-me/id6448808133
 https://www.authy.com/download/
 HubSpot iOS Mobile App

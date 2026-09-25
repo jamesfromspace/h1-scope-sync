@@ -77,7 +77,6 @@ Coda Chrome Extension
 ColorOS
 com.affirm.internal.hackerone
 Compass
-Confidence Domains
 Content Authorization Targets
 Copilot
 Copilot Chat on dotcom

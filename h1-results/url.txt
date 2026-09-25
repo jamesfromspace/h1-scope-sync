@@ -83,7 +83,6 @@ anthropic.atlassian.com
 ap-s.cloud.com
 apcgateway.marriott.com
 api-eu.floqast.app
-api-sandbox.gocardless.com
 api-staging.airtable.com
 api-uat-bugbounty.nonprod.syfe.com
 api-wallet.web3auth.io
@@ -189,6 +188,7 @@ app.interseller.io
 app.koho.ca
 app.krisp.ai
 app.larksuite.com
+app.livenation.com
 app.moderntreasury.com
 app.mona.co
 app.moonpay.com
@@ -205,6 +205,13 @@ app.snapchat.com
 app.starbucks.com
 app.stg.inspectorio.com
 app.taxjar.com
+app.ticketmaster.ca
+app.ticketmaster.co.uk
+app.ticketmaster.com
+app.ticketmaster.com.au
+app.ticketmaster.com.mx
+app.ticketmaster.eu
+app.ticketmaster.ie
 app.whoop.com
 app3.rewire.to
 applause1.magisto.com
@@ -426,7 +433,6 @@ compete.playstation.com
 competitive.fortnite.com
 concierge.clearme.com
 confluence.hyattdev.com
-connect-sandbox.gocardless.com
 connect.secure.wellsfargo.com
 console.anthropic.com
 console.circle.com
@@ -518,6 +524,7 @@ cweb-slot5-ott-dev.nba.com
 cweb-slot6-ott-dev.nba.com
 cweb-slot6-preview-ott-dev.nba.com
 dash.cloudflare.com
+dashboard.algolia.com
 dashboard.doppler.com
 dashboard.mergify.com
 dashboard.plaid.com
@@ -567,7 +574,6 @@ developer.authorize.net
 developer.crypto.com
 developer.currencycloud.com
 developer.cybersource.com
-developer.gocardless.com
 developer.gs.com
 developer.konghq.com
 developer.playcanvas.com
@@ -670,6 +676,7 @@ fortwayne-qa.gleague.nba.com
 fortwayne.gleague.nba.com
 forum.playcanvas.com
 fp-sg.tiktokv.com
+frontgatetickets.com
 fulfillment.23andme.com
 furycloud.io
 furydocs.io
@@ -906,6 +913,8 @@ https://fn-commerce-live.eeef.live.use1a.on.epicgames.com/api/fn-commerce/
 https://fngw-svc-ds-livefn.ol.epicgames.net/api/magpie
 https://fngw-svc-gc-livefn.ol.epicgames.net/api/magpie
 https://fx-qa.np.bolsasymercados.es/
+https://gatewaydsapprd.marriott.com/v1/
+https://gatewaydsapprd.marriott.com/v2/
 https://gcsm.oppoit.com/
 https://geocode-beta.bykea.net
 https://github.com/circlefin/stellar-cctp
@@ -936,6 +945,7 @@ https://sdk-h1.unico.io/createprocess
 https://secure-iphone-xml.booking.com/json/
 https://secure-test.six-swiss-exchange.com/
 https://segment.com/docs/connections/sources/
+https://signup.ticketmaster.com/bugbountytest
 https://solutions.visaacceptance.com/subscription
 https://superbet.pl
 https://superbet.ro
@@ -1101,6 +1111,8 @@ links.portswigger.net
 list-v2--netlify-plugins.netlify.app
 live-backstage.tiktok.com
 live-service.whatnot.com
+livenation.com
+livenation.me
 ljc-test.tw.coupang.com
 ljc.tw.coupang.com
 loanbuilder.com
@@ -1148,7 +1160,6 @@ maine-dev.gleague.nba.com
 maine-qa.gleague.nba.com
 maine.gleague.nba.com
 manage-dev.nba.com
-manage-sandbox.gocardless.com
 manage-teams-dev.nba.com
 manage-teams-qa.nba.com
 manage-teams-uat.nba.com
@@ -1321,9 +1332,7 @@ npmjs.org
 nummus.robinhood.com
 nycbasketball.nba.com
 oasisprod.marriott.com
-oauth-sandbox.gocardless.com
 oauth.deriv.com
-ob.gocardless.com
 obs-sensors.iris.acceptance.forescoutcloud.net
 obs-sensors.iris.production.forescoutcloud.net
 ocijlbex1prd.marriott.com
@@ -1373,7 +1382,6 @@ passport.larksuite.com
 passwordchallenge.marriott.com
 pastela.app
 pay-admin.exodus.io
-pay-sandbox.gocardless.com
 pay.8x8.com
 pay.exodus.io
 pay.ibex.exchange
@@ -1381,7 +1389,6 @@ pay.tokopediax.com
 pay.tw.coupang.com
 pay.wallet.tg
 paybridge.booking.com
-payer-details-sandbox.gocardless.com
 payment.pixiv.net
 payment.tw.coupang.com
 paymentcomponent.booking.com
@@ -1768,6 +1775,12 @@ texas-qa.gleague.nba.com
 texas.gleague.nba.com
 thebrowser.company
 thisiswhyweplay.nba.com
+ticketmaster.ca
+ticketmaster.co.uk
+ticketmaster.com
+ticketmaster.com.br
+ticketmaster.com.mx
+ticketmaster.de
 tickets.crypto.com
 tiktok.com
 tomoe.bykea.net
@@ -1921,6 +1934,7 @@ www.23andme.org
 www.4njbets.com
 www.abritel.fr
 www.airbnb.com
+www.algolia.com
 www.amazon.*
 www.analvids.com
 www.applevacations.com
@@ -2014,7 +2028,6 @@ www.geneva-staging.chat
 www.geneva-staging.com
 www.getaroom.com
 www.giving.marriott.com
-www.gocardless.com
 www.goodrx.com
 www.gr.dyson.com
 www.greenhouse.io
@@ -2032,7 +2045,9 @@ www.kiwi.com
 www.koho.ca
 www.lastminute.co.nz
 www.lastminute.com.au
+www.lineup.com.mx
 www.linkedin.com
+www.livenation.co.uk
 www.loanbuilder.com
 www.logicool.co.jp
 www.logitech.com
@@ -2059,6 +2074,7 @@ www.mrjet.se
 www.mundi.com.br
 www.nba.com
 www.netflix.com
+www.onthewaterfrontfestival.com
 www.orbitz.com
 www.pangleglobal.com
 www.paypal-*.com
@@ -2074,6 +2090,7 @@ www.quip.com
 www.redoxengine.com
 www.ritzcarlton.com
 www.rockstargames.com
+www.royalarena.dk
 www.s-pankki.fi
 www.sa.dyson.com
 www.semrush.com

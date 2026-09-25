@@ -237,6 +237,7 @@ com.zzkko
 company.thebrowser.arc
 d-you Wallet Android Test
 dif.tech.plata
+dk.royalarena.app
 fi.reworks.redecor
 fi.spankki
 fm.anchor.android
