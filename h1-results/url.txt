@@ -1081,7 +1081,6 @@ kartaview.org
 kayak.ai
 kidswebservices.com
 kit.snapchat.com
-kmc.kaltura.com
 knox.beta.blendlabs.com
 konghq.com
 krisp.ai
@@ -1201,7 +1200,6 @@ media.indrive.com
 media.remitly.io
 mediaavail.nba.com
 mediaday.nba.com
-mediaspace.kaltura.com
 meechum.netflix.com
 meesho.io
 meetings.hyatt.com
