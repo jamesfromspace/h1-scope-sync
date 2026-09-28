@@ -1375,6 +1375,7 @@ partner-webhook.remitly.io
 partner.steamgames.com
 partner.steampowered.com
 partner.swiftfinancial.com
+partner.temu.com
 partner.tiktokshop.com
 partners.shopify.com
 partners.tw.coupang.com
