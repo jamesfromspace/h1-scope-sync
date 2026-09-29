@@ -12,6 +12,7 @@ GlotPress
 Gutenberg
 https://github.com/backstage/backstage
 https://github.com/base/*
+https://github.com/brave/*, https://github.com/brave-intl/*
 https://github.com/Chia-Network/chia-blockchain
 https://github.com/Chia-Network/chia-blockchain-gui
 https://github.com/Chia-Network/chia_rs

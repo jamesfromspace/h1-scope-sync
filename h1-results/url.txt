@@ -767,6 +767,7 @@ hostinger.com
 hotel-deals.marriott.com
 hotel-development.marriott.com
 hotornot.com
+hotshoppeservices.com
 hpanel.hostinger.com
 http1mustdie.com
 http://--your-own-1password-account--.1password.com
@@ -807,6 +808,8 @@ http://open.oppomobile.com
 http://payments.hostinger.com
 http://secure-iphone-xml.booking.com/json/
 http://super.xyz
+http://t.me/wallet
+http://t.me/walt
 http://testnet.bybit.eu
 http://tsock.us1.twilio.com
 http://twilio.com/blog
@@ -1874,6 +1877,7 @@ walletbot.me
 wallets.api.playstation.com
 wallettg.com
 wallettg.net
+walt.io
 watch-ng.nba.com
 watch.global.nba.com
 watchdocs.indriverapp.com
