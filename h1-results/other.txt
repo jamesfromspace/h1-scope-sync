@@ -31,6 +31,7 @@ Area 1
 Atlas Charts
 Atlas Data Federation
 Atlas IAM
+Atlas Infinite
 Atlas Payments/Billing
 Authentication & ATO
 Beeper
@@ -198,6 +199,8 @@ Microsites
 MIUI OS for Xiaomi Phone
 MongoDB Assistant
 MongoDB Atlas
+MongoDB Atlas Agent Engine
+MongoDB Atlas Agent Engine CLI and First Party Libraries
 MongoDB Community Server
 MongoDB Connectors
 MongoDB IntelliJ Plugin

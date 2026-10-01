@@ -8,7 +8,6 @@
 4njbets.com
 4njbets.us.betfair.com
 a5s.hackerone-ext-content.com
-ab-platform-api.eu-east-1.indriverapp.com
 ab2b0c50cdc7b445391f99d4957850c5-cd4ccfdb37dfafad.elb.us-east-1.amazonaws.com
 abercrombie.com
 ablink.info.remitly.com
@@ -312,13 +311,11 @@ br.nba.com
 bsp.marriott.com
 buckingfuggy.com
 builder.hostinger.com
-business-resources.truecaller.com
 business.kayak.com
 business.linkedin.com
 business.reddithelp.com
 business.snapchat.com
 business.tiktok.com
-business.truecaller.com
 businesshelp.snapchat.com
 buy.moonpay.com
 by.visa.com
@@ -523,7 +520,6 @@ cweb-slot5-ott-dev.nba.com
 cweb-slot6-ott-dev.nba.com
 cweb-slot6-preview-ott-dev.nba.com
 dash.cloudflare.com
-dashboard.algolia.com
 dashboard.doppler.com
 dashboard.mergify.com
 dashboard.plaid.com
@@ -657,7 +653,6 @@ fhir.redoxengine.com
 fiat-p.a.exodus.io
 fiat-prod-fallback.a.exodus.io
 fiat.a.exodus.io
-file-storage-front.eu-east-1.indriverapp.com
 file.larksuite.com
 fileupload-video.tw.coupang.com
 fileupload.tw.coupang.com
@@ -850,7 +845,6 @@ https://c.realme.com/global/
 https://c.realme.com/id/
 https://c.realme.com/in/
 https://c.realme.com/ru/
-https://cas-cf.euce1.indriverapp.com/api/passkey
 https://cloud.oppo.com/
 https://communities.epicgames.com
 https://community.oppo.com/
@@ -969,6 +963,7 @@ https://www.coinspot.com.au/v2/api
 https://www.coloros.com/
 https://www.creditkarma.com/reviews/
 https://www.creditkarma.com/savings
+https://www.currencycloud.com/
 https://www.flipkart.com
 https://www.myntra.com
 https://www.myvisacardportal.com/enbd/en_ae/landing/
@@ -1229,7 +1224,6 @@ mercury-dev.wnba.com
 mercury-qa.wnba.com
 mercury-qa2.wnba.com
 mercury.wnba.com
-messenger.eu-east-1.indriverapp.com
 meta-api.reddit.com
 metahuman.unrealengine.com
 metamask.io
@@ -1312,7 +1306,6 @@ nbavideo.nba.com
 neoket.net
 netlify-cdp-loader.netlify.app
 netlify-rum.netlify.app
-new-order.eu-east-1.indriverapp.com
 new.reddit.com
 new.www.vaxvacationaccess.com
 news.remitly.com
@@ -1445,12 +1438,10 @@ presence.geneva-staging.com
 presentationtracking.netflix.com
 press.priceline.com
 priceline.com
-priority.eu-east-1.indriverapp.com
 pro.faraday.ai
 prod-mipaasiaasservices.marriott.com
 prod.ros.rockstargames.com
 production.plaid.com
-profile-api.eu-east-1.indriverapp.com
 profile-photos-us-east-2.hackerone-user-content.com
 profile-photos.hackerone-user-content.com
 profile.playstation.com
@@ -1798,7 +1789,6 @@ travelagents.marriott.com/
 travelcash.money
 traveler.marriott.com
 trs.nba.com
-truck-api.eu-east-1.indriverapp.com
 trust.23andme.com
 try.discourse.org
 tucarro.com
@@ -1866,6 +1856,7 @@ visasgic.api-xperience.com
 voices.nba.com
 volans.tech
 vote.nba.com
+voyageai.com
 vroid.com
 vth.nba.com
 vttp.nba.com
@@ -1879,7 +1870,6 @@ wallettg.net
 walt.io
 watch-ng.nba.com
 watch.global.nba.com
-watchdocs.indriverapp.com
 web-edge.clearme.com
 web.crypto.com
 web.geneva-staging.com
@@ -1888,7 +1878,6 @@ web.koho.ca
 web.np.playstation.com
 web.ryadom.kz
 web.snapchat.com
-web.truecaller.com
 web3.moonpay.com
 webhooks.booking.com
 wechat.api.marriott.com
@@ -1938,7 +1927,6 @@ www.23andme.org
 www.4njbets.com
 www.abritel.fr
 www.airbnb.com
-www.algolia.com
 www.amazon.*
 www.analvids.com
 www.applevacations.com
@@ -1968,7 +1956,6 @@ www.counter-strike.net
 www.creditkarma.ca
 www.crowdstrike.com
 www.crowdstrike.org
-www.currencycloud.com
 www.cybersource.com
 www.ddfcontent.com
 www.dolap.com
@@ -2125,7 +2112,6 @@ www.trialpay.com
 www.triseptapi.com
 www.triseptdemo.com
 www.triseptsolutions.com
-www.truecaller.com
 www.tumblr.com
 www.tw.coupang.com
 www.udemy.com

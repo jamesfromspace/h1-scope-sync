@@ -152,7 +152,6 @@ https://www.npmjs.com/package/@exodus/keychain
 https://www.npmjs.com/package/@exodus/safe-string
 https://www.npmjs.com/package/@exodus/sentry-client
 https://www.npmjs.com/package/@privy-io/react-auth
-https://www.zabbix.com/download_sources
 iOS SDK
 Jetpack
 Official WordPress plugins
