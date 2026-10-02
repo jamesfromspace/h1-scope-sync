@@ -13,7 +13,6 @@
 Acronis Cyber Infrastructure
 AI Gateway
 All Assets (other than Blinkit)
-All Evergreen Assets (Excluding staging)
 AMP Real URL
 Anchor
 Android & iOS App for Instacart Shoppers
@@ -107,6 +106,7 @@ Eno® Browser Extension
 Enterprise Edition Products and Tools
 EpicOnlineServices
 eufyMake Studio(2D UV)
+Evergreen
 Faucets
 Figma Atlassian App
 Figma Desktop App
@@ -201,12 +201,12 @@ MongoDB Assistant
 MongoDB Atlas
 MongoDB Atlas Agent Engine
 MongoDB Atlas Agent Engine CLI and First Party Libraries
-MongoDB Community Server
 MongoDB Connectors
 MongoDB IntelliJ Plugin
 MongoDB MCP Server
 MongoDB Owned GitHub Repositories
 MongoDB Partner Integrations
+MongoDB Server
 MongoDB Shell
 Munkisrv Open Source Project
 mUSD Stablecoin
@@ -354,6 +354,7 @@ Wickr Pro OS X
 Wickr Pro Windows
 Wickr Pro/Wickr Me (all related technical components) (up to)
 Windows OS Executable
+Wonder
 WooCommerce
 WordPress Plugins & Themes
 WordPress VIP
