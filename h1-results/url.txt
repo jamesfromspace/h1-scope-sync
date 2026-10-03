@@ -177,7 +177,6 @@ app-insiders.marriott.com
 app.basecamp.com
 app.box.com
 app.circle.com
-app.demand.cybersource.com
 app.deriv.com
 app.faraday.ai
 app.files.com
@@ -430,6 +429,8 @@ claude.ai
 clay.earth
 clearme.atlassian.net
 clearme.com
+cleveland-dev.gleague.nba.com
+cleveland-qa.gleague.nba.com
 cleveland.gleague.nba.com
 clicks.koho.ca
 client-api.arkoselabs.com
@@ -444,6 +445,9 @@ cmf-cf.euce1.indriverapp.com
 co-gw-scf.sa.apse1.aws.indriverapp.com
 co-in-cf.mena.meso1.aws.indriverapp.com
 co-in-gw-scf.sa.apse1.aws.indriverapp.com
+coachellavalley-dev.gleague.nba.com
+coachellavalley-qa.gleague.nba.com
+coachellavalley.gleague.nba.com
 coalition-dev.nba.com
 coalition-qa.nba.com
 coban.pixiv.net
@@ -1004,7 +1008,6 @@ https://secure-iphone-xml.booking.com/json/
 https://secure-test.six-swiss-exchange.com/
 https://segment.com/docs/connections/sources/
 https://signup.ticketmaster.com/bugbountytest
-https://solutions.visaacceptance.com/subscription
 https://superbet.pl
 https://superbet.ro
 https://superbet.rs
@@ -1099,7 +1102,6 @@ iframe.moonx-dev.com
 ignite-dev.gleague.nba.com
 ignite-qa.gleague.nba.com
 ignite.gleague.nba.com
-images.demand.cybersource.com
 in-gw-scf.sa.apse1.aws.indriverapp.com
 inc-gw-scf.sa.apse1.aws.indriverapp.com
 inclusion-dev.nba.com
@@ -1109,7 +1111,6 @@ indiaontrack.nba.com
 indicative-pricing.taxi.booking.com
 indrive.com
 influencers.tw.coupang.com
-info.authorize.net
 ingest.clairvoyance.indrive.tech
 innersloth.kidswebservices.com
 insights.deribit.com
@@ -1171,6 +1172,9 @@ kyc.a.exodus.io
 lakeland-dev.gleague.nba.com
 lakeland-qa.gleague.nba.com
 lakeland.gleague.nba.com
+laketown-dev.gleague.nba.com
+laketown-qa.gleague.nba.com
+laketown.gleague.nba.com
 landing.ryadom.kz
 lark-frontier.byteoversea.com
 larksuite.com
@@ -1441,8 +1445,6 @@ one.dash.cloudflare.com
 oneview.threatdown.com
 online.s-pankki.fi
 ontario.gleague.nba.com
-onum-labs.com
-onum.com
 open.airbnb.com
 open.larksuite.com
 openapi.starbucks.com
@@ -1454,6 +1456,8 @@ origenbanking.com
 origencard.com
 origendebit.com
 origenfinance.com
+osceola-qa.gleague.nba.com
+osceola.gleague.nba.com
 outlook.insightly.com
 owa.marriott.com
 oymyakon.indriver.io
@@ -1672,6 +1676,7 @@ sandbox.braintreegateway.com
 sandbox.developer.plus.authorize.net
 sandbox.secure.checkout.visa.com
 sandbox.securegateway.com
+sandiego.gleague.nba.com
 santacruz-dev.gleague.nba.com
 santacruz-qa.gleague.nba.com
 santacruz.gleague.nba.com
@@ -1938,6 +1943,8 @@ vacations.universalstudioshollywood.com
 valkyries-dev.wnba.com
 valkyries-qa.wnba.com
 valkyries.wnba.com
+valley-qa.gleague.nba.com
+valley.gleague.nba.com
 vasdemos.visa.com
 vault2.faraday.ai
 vercel.app
