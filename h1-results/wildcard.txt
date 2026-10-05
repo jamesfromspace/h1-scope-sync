@@ -267,7 +267,6 @@
 *.indrive.com
 *.indriver.com
 *.indriverapp.com
-*.infra-prod.nsvcs.net
 *.insider.in
 *.insight.io
 *.instacart.com
@@ -369,10 +368,8 @@
 *.oktukids.com
 *.okx.com
 *.oncatapult.com
-*.onegraph.com
 *.openvela.com
 *.operationstechnology.io
-*.ops.netlify.com
 *.orbitz.com
 *.otherside.xyz
 *.ovo.id
@@ -458,8 +455,6 @@
 *.seoquake.com
 *.serious.li
 *.seriously.com
-*.services-prod.nsvcs.net
-*.services.netlify.com
 *.shein.com
 *.sheingsp.com
 *.shopify.com

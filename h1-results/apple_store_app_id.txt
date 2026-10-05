@@ -247,7 +247,6 @@ id635150066
 id6443932656
 id6472513080
 io.coda
-io.metamask.Metamask
 iOS Box Mobile App
 iOS Playstation App
 Klarna iOS App (com.klarna.app)

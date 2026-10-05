@@ -150,7 +150,6 @@ https://billing.ring.com/*
 https://chrome.google.com/webstore/detail/coinbase-wallet-extension/hnfanknocfeofbddgcijnmhnfnkdnaad
 https://fw.ring.com/*
 https://hackerone.com/mcp
-https://metamask.github.io/phishing-warning/<vX.Y.Z>
 https://napoleoncasino.be/nl-be/game/plinko-napoleon?demo=false
 https://nw.ring.com/*
 https://oauth.ring.com/*
@@ -192,8 +191,6 @@ Managed OpenClaw
 Managed Property Assets
 Megaphone
 Merchant Portal
-MetaMask Browser Extension
-MetaMask SDK
 Microsites
 MIUI OS for Xiaomi Phone
 MongoDB Assistant
@@ -208,7 +205,6 @@ MongoDB Partner Integrations
 MongoDB Server
 MongoDB Shell
 Munkisrv Open Source Project
-mUSD Stablecoin
 Neon-supported extensions
 NetScaler AAA
 NetScaler ADC
@@ -261,7 +257,6 @@ Smart Contract: Solana - EQYRmLmkE7G7a2WQyojwrXg4SeguypCdnbm3ecncizsd
 Smart Contract: Solana mainnet - xoUSDq85Rjsb6SbUwJyreFgeWQvxdkT7R3c3g7s6p5Y
 Smokescreen Open Source Project
 smtp.sendgrid.net
-Snaps
 Software Supply Chain
 Sonantic
 Spectrum
