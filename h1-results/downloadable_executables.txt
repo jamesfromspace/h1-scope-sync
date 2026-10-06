@@ -11,6 +11,7 @@ Arc on Mac
 Arc on Windows
 basecamp-setup.exe
 Basecamp.app
+Brave Browser Desktop
 Burp Collaborator
 Burp Suite Pro/Community
 Database Tools

@@ -459,6 +459,7 @@ codex.wordpress.org,codex.bbpress.org,codex.buddypress.org
 collections.portswigger.net
 comets-dev.wnba.com
 comets-qa.wnba.com
+comets-uat.wnba.com
 comets.wnba.com
 comic-indies.pixiv.net
 comic.pixiv.net
