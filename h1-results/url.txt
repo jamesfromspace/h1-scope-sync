@@ -569,6 +569,7 @@ cweb-slot5-ott-dev.nba.com
 cweb-slot6-ott-dev.nba.com
 cweb-slot6-preview-ott-dev.nba.com
 dash.cloudflare.com
+dashboard.algolia.com
 dashboard.doppler.com
 dashboard.mergify.com
 dashboard.plaid.com
@@ -2083,6 +2084,7 @@ www.23andme.org
 www.4njbets.com
 www.abritel.fr
 www.airbnb.com
+www.algolia.com
 www.amazon.*
 www.analvids.com
 www.applevacations.com

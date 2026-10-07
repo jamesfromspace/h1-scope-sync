@@ -48,8 +48,6 @@ https://download.krisp.ai/win
 https://salesforce.quip.com/blog/desktop
 HYPR Workforce Access.app
 HyprUnlock.exe
-Insomnia CLI (inso)
-Insomnia Desktop Client
 Kong Gateway Enterprise
 Kong Gateway Plugins (Kong-Supported Only)
 Kong Mesh
