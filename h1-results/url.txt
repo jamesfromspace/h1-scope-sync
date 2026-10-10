@@ -315,7 +315,6 @@ bma.bumble.com
 boards.greenhouse.io
 book.applevacations.com
 book.beachbound.com
-book.booktandl.com
 book.cheapcaribbean.com
 booking.applevacations.com
 booking.beachbound.com
