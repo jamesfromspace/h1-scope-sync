@@ -180,7 +180,6 @@ com.hey.app.ios
 com.hypr.one
 com.kayak.travel
 com.luxuryretreats.ios
-com.malwarebytes.Malwarebytes
 com.marcus.ios-uk
 com.marcus.ios-us
 com.mercadopago.MercadoPago

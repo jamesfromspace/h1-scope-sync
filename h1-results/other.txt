@@ -20,8 +20,6 @@ Android & iOS App for REI Customers
 Android App
 Any host/web property verified to be owned by Twilio et al.
 Any other Epic games owned asset not listed in the out of scope section
-Any other Malwarebytes asset
-Any other ThreatDown asset
 Any public (Internet-facing) infrastructure owned and operated by Palantir.
 Any public cloud (e.g. Amazon AWS, Microsoft Azure) resource or infrastructure operated and managed by Palantir.
 Any public cloud resource or infrastructure operated and managed by REI.
@@ -40,7 +38,6 @@ Box Drive
 Box Tools
 Braintree SDK
 Browser Isolation
-BrowserGuard (Firefox/Chrome/Safari browser extension)
 Burp Suite DAST
 C100447517
 C103149579
@@ -186,7 +183,6 @@ Magic Transit
 Magic WAN
 mail.hostinger.com
 Main corporate site
-Malwarebytes Privacy (VPN)
 Managed OpenClaw
 Managed Property Assets
 Megaphone
@@ -302,11 +298,6 @@ Superhuman Mail Desktop App
 Tap to Pay (Android)
 Tap to Pay (iOS)
 Texts
-ThreatDown Browser Phishing Protection
-ThreatDown Device Control
-ThreatDown Endpoint Detection & Response (EDR)
-ThreatDown Endpoint Protection
-ThreatDown Patch Management
 Tier 1
 Tier 1 Assets
 Tier 1 Studios

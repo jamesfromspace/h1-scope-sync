@@ -6,7 +6,6 @@ Acronis Cyber Protect
 Acronis DeviceLock DLP
 Acronis Snap Deploy
 Acronis True Image (formerly Acronis Cyber Protect Home Office)
-AdwCleaner
 Arc on Mac
 Arc on Windows
 basecamp-setup.exe
@@ -56,13 +55,6 @@ Logi Tune PC/MAC
 Logitech MIXLINE
 Logitech Sync
 Mac OS Executable: Download here https://www.larksuite.com/download
-Malwarebytes for Mac
-Malwarebytes for Teams
-Malwarebytes for Windows
-Malwarebytes Remediation for CrowdStrike
-Malwarebytes Support Tool (MBST)
-Malwarebytes ToolSet (MBTS)
-Malwarebytes Windows Firewall Control
 Notion Desktop App
 npm CLI
 Other Acronis executables

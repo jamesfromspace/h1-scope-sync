@@ -273,7 +273,6 @@ Netflix Mobile Application for Android
 notion.id
 om.vodafone.mva
 org.hartfordhealthcare.hhc247
-org.malwarebytes.antimalware
 org.toshi
 ovo.id
 play.google.com/store/apps/details?id=com.crowdstrike.falconmobile

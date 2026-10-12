@@ -110,7 +110,6 @@
 *.cheaptickets.com
 *.cheaptickets.nl
 *.citrixworkspacesapi.net
-*.cloud.malwarebytes.com
 *.cloud.vimeo.com
 *.cloudflare.com
 *.cloudflarepartners.com
@@ -123,7 +122,6 @@
 *.crypto.com
 *.csconnect.org
 *.cubicmotion.com
-*.cyrus-security.com
 *.dancecentral.com
 *.dcfgateway.marriott.com
 *.deribit.com
@@ -296,11 +294,8 @@
 *.lyst.com
 *.lystit.com
 *.magisto.com
-*.malwarebytes.com
 *.marcus.co.uk
 *.marcus.com
-*.mb-cosmos.com
-*.mbamupdates.com
 *.mediatonic.co.uk
 *.mercadolibre.cl
 *.mercadolibre.com
@@ -349,8 +344,6 @@
 *.msgsvc.io
 *.muscache.com
 *.musta.ch
-*.mwb-threatintel.com
-*.mwbsys.com
 *.myinsights.io
 *.myteksi.com
 *.myteksi.net
@@ -511,7 +504,6 @@
 *.swaps.xyz
 *.teams.cloudflare.com
 *.theelasticast.com
-*.threatdown.com
 *.ticketnew.com
 *.tiktok.com
 *.tiktokcdn.com

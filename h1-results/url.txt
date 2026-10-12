@@ -431,8 +431,6 @@ clicks.koho.ca
 client-api.arkoselabs.com
 cloud.app.box.com
 cloud.forescout.com
-cloud.malwarebytes.com
-cloud.threatdown.com
 cloudflareworkers.com
 cm-cf.euce1.indriverapp.com
 cmapi.tw.coupang.com
@@ -1002,7 +1000,6 @@ https://napoleondice.be
 https://napoleongames.be
 https://napoleonsports.be
 https://nominatim.bykea.net
-https://oneview.threatdownstage.com
 https://pay.payzippy.com
 https://payments.myntra.com
 https://play.google.com/store/apps/details?id=com.flipkart.android
@@ -1362,7 +1359,6 @@ my.account.sony.com
 my.clearme.com
 my.exness.com
 my.loanbuilder.com
-my.malwarebytes.com
 my.plaid.com
 my.playstation.com
 my.pressable.com
@@ -1449,7 +1445,6 @@ onboarding.cloud.com
 onboarding.greenhouse.io
 one.airbnb.com
 one.dash.cloudflare.com
-oneview.threatdown.com
 online.s-pankki.fi
 ontario.gleague.nba.com
 open.airbnb.com
@@ -2202,7 +2197,6 @@ www.logicool.co.jp
 www.logitech.com
 www.logitech.com.cn
 www.logitechg.com
-www.malwarebytes.com
 www.marriott.com
 www.meesho.com
 www.members.marriott.com
