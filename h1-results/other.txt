@@ -292,7 +292,6 @@ Subdomain takeover
 Subdomain Takeover (SDTO)
 Subdomain Takeover - konghq.com
 Superhuman Go
-Superhuman Mail
 Superhuman Mail Chrome Extension
 Superhuman Mail Desktop App
 Tap to Pay (Android)
