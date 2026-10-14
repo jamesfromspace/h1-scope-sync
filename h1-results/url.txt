@@ -1,5 +1,6 @@
 *uat.marriott.com
 10x.redoxengine.com
+1console.twilio.com
 1w.cash
 1w.run
 1win.com
@@ -41,7 +42,6 @@ aces-qa.wnba.com
 aces-qa2.wnba.com
 aces.wnba.com
 activate.3cx.com
-activities.marriott.com
 adb.nba.com
 adm.cloud.com
 admin-portal.api-xperience.com
@@ -118,7 +118,6 @@ api.excalls.mobi
 api.faraday.ai
 api.fi.dyson.com
 api.figma.com
-api.foliofn.com
 api.geneva-staging.com
 api.github.com
 api.grabpay.com
@@ -305,6 +304,7 @@ blog.cs.money
 blog.indrive.com
 blog.playcanvas.com
 blog.remitly.com
+blog.twilio.com
 blog.unico.io
 blox.link
 bluecoats-qa.gleague.nba.com
@@ -339,7 +339,6 @@ bykea.com
 ca-gw-cf.latam-mx.usea1.aws.indriverapp.com
 ca.account.sony.com
 cache.judge.me
-cache.marriott.com
 caldav.larksuite.com
 calendar.notion.so
 callbacks.airbnb.com
@@ -358,7 +357,6 @@ cardpayments.remitly.io
 cards.remitly.io
 careers.booking.com
 careers.indrive.com
-careers.marriott.com
 careers.remitly.com
 careers.tiktok.com
 careers.ui.com
@@ -429,6 +427,7 @@ cleveland-qa.gleague.nba.com
 cleveland.gleague.nba.com
 clicks.koho.ca
 client-api.arkoselabs.com
+client.dev
 cloud.app.box.com
 cloud.forescout.com
 cloudflareworkers.com
@@ -470,10 +469,12 @@ coms.ryadom.kz
 concierge.clearme.com
 confluence.hyattdev.com
 connect.secure.wellsfargo.com
+connectedapps.dev
 console.anthropic.com
 console.circle.com
 console.ort-one-pingone.com
 console.tink.com
+console.twilio.com
 console.x.ai
 console.x.com
 contact-dev.nba.com
@@ -585,7 +586,6 @@ datapod-2-ingest.acceptance.forescoutcloud.net
 datapod-2-query.acceptance.forescoutcloud.net
 daw-cf.euce1.indriverapp.com
 dcfgateway*.marriott.com
-dcfgatewaytst1.marriott.com
 dco.tw.coupang.com
 de.forescout.cloud
 debug.clairvoyance.indrive.tech
@@ -665,7 +665,6 @@ ecommerce.hostinger.com
 edgeapi.slack.com
 editionhotels.com
 education.github.com
-efast.marriott.com
 effecthouse.tiktok.com
 eidhelp.marriott.com
 elm.nba.com
@@ -748,9 +747,6 @@ gateway.geneva-staging.chat
 gateway.geneva-staging.com
 gateway.reddit.com
 gateway.superhuman.com
-gatewaydsapdev2.marriott.com
-gatewaydsaptst1.marriott.com
-gatewaydsaptst2.marriott.com
 gatoradetrainingcenter.nba.com
 geneva-staging.chat
 geofilters.snapchat.com
@@ -758,7 +754,6 @@ getorigen.com
 getsurenow.com
 gift.starbucks.co.jp
 gifts.grab.com
-gifts.marriott.com
 gist.github.com
 github.com
 gitlab.com
@@ -809,6 +804,7 @@ help.marriott.com
 help.netflix.com
 help.redoxengine.com
 help.steampowered.com
+help.twilio.com
 helpcenter-tw.coupangcorp.com
 helpseller.tw.coupangcorp.com
 hilton.com
@@ -827,8 +823,6 @@ horizonchase.com.br
 horizonchaseturbo.com
 horizons.hostinger.com
 hostinger.com
-hotel-deals.marriott.com
-hotel-development.marriott.com
 hotornot.com
 hotshoppeservices.com
 hpanel.hostinger.com
@@ -861,7 +855,6 @@ http://datapod-1-druid-query.production.forescoutcloud.net/v3/query/overlappingz
 http://datapod-1-druid-query.production.forescoutcloud.net/v3/query/zonetozone
 http://github.com/cloudflare
 http://greenchannel.payoneer.com.cn/gcportal
-http://help.twilio.com
 http://ibt-test.six-group.com
 http://logstash-props.devicecloud.production.forescoutcloud.net/api/v1/properties
 http://mgmtpod-1.production.forescoutcloud.net/oauth/token
@@ -874,8 +867,6 @@ http://super.xyz
 http://t.me/wallet
 http://t.me/walt
 http://testnet.bybit.eu
-http://tsock.us1.twilio.com
-http://twilio.com/blog
 http://urc-auth-uefn.live.ucs.on.epicgames.com/
 http://urc-uefn.live.ucs.on.epicgames.com
 http://verified.clearme.com/dashboard
@@ -888,7 +879,6 @@ http://www.bybit.com/trade/tradfi/
 http://www.byreal.io
 http://www.kiwi.com/stories
 http://www.rei.com/learn/expert-advice
-http://www.shopmarriott.com
 https://*.hackerone-ext-content.com
 https://*.hackerone-user-content.com/
 https://1win.com/betting
@@ -1009,8 +999,9 @@ https://safe.heytap.com/
 https://sdk-h1.unico.io/createprocess
 https://secure-iphone-xml.booking.com/json/
 https://secure-test.six-swiss-exchange.com/
-https://segment.com/docs/connections/sources/
 https://signup.ticketmaster.com/bugbountytest
+https://stytch.com/blog
+https://stytch.com/dashboard
 https://superbet.pl
 https://superbet.ro
 https://superbet.rs
@@ -1043,7 +1034,6 @@ https://www.opposhop.cn/
 https://www.opposhop.cn/m/
 https://www.priceline.com/pwd/v0/pcln-graphql/
 https://www.sdx.com/
-https://www.twilio.com/login?g=%2fconsole%3f&t=2b1c98334b25c1a785ef15b6556396290e3c704a9b57fc40687cbccd79c46a8c
 https://www.visa.com.az/az_az/account/registration
 https://www.visa.com.ua/
 https://www.whosampled.com/
@@ -1100,7 +1090,6 @@ idp-cf.euce1.indriverapp.com
 idp-gw-cf.latam-mx.usea1.aws.indriverapp.com
 idp-scf.euce1.indriverapp.com
 idpay-uat.unico.io
-ifast.marriott.com
 iframe.arkoselabs.com
 iframe.moonx-dev.com
 ignite-dev.gleague.nba.com
@@ -1139,6 +1128,7 @@ iris-testing-us-east-1-nlb-4df4bbde6f6e2bbb.elb.us-east-1.amazonaws.com
 is-cf.euce1.indriverapp.com
 isa-cf.euce1.indriverapp.com
 isa-gw-cf.euce1.indriverapp.com
+isagent.dev
 ispdesign.ui.com
 issuer.idpay-uat.unico.io
 itv7.itv.com
@@ -1146,7 +1136,6 @@ jlml-wf.indrive.com
 jlml.indrive.com
 job.ryadom.kz
 jobs.kiwi.com
-jobs.marriott.com
 join.marriott.com
 joinmarriottbonvoy.com
 joinrewards.marriott.com
@@ -1263,7 +1252,6 @@ marketing.fareharbor.com
 marketing.na1.insightly.com
 marketplace.tw.coupangcorp.com
 marquee.gs.com
-marriottfranchisetransactions.marriott.com
 marrtool.com
 matomo.cloud
 matrix.redditspace.com
@@ -1330,7 +1318,6 @@ mgmtpod-1-dashboard.production.forescoutcloud.net
 mgmtpod-1.production.forescoutcloud.net
 mgs.marriott.com
 minerva.robinhood.com
-mipartnerprivileges.marriott.com
 mobile.clearme.com
 mobile.s-pankki.fi
 mobileapi.insightly.com
@@ -1339,7 +1326,6 @@ mobileapi.na1.insightly.com
 mobileapp.hyatt.com
 mod.reddit.com
 modefestival.com
-moments.marriott.com
 moments.marriottbonvoy.com
 money.x.com
 moneybird.com
@@ -1428,7 +1414,6 @@ npmjs.com
 npmjs.org
 nummus.robinhood.com
 nycbasketball.nba.com
-oasisprod.marriott.com
 oauth.deriv.com
 obs-sensors.iris.acceptance.forescoutcloud.net
 obs-sensors.iris.production.forescoutcloud.net
@@ -1567,7 +1552,6 @@ ps-cf.euce1.indriverapp.com
 ps-gw-cf.euce1.indriverapp.com
 ps5.np.playstation.net
 pscp.tv
-psp.marriott.com
 ptiw.nba.com
 public.hyatt.com
 publicsafety.ring.com
@@ -1762,6 +1746,7 @@ slackatwork.com
 slackb.com
 smarttrader.deriv.com
 smetrics.marriott.com
+smtp.sendgrid.net
 smtp2go.com
 sn-api-gw-scf.sa.apse1.aws.indriverapp.com
 snappublisher.snapchat.com
@@ -1929,6 +1914,7 @@ trs.nba.com
 trust.23andme.com
 trv-cf.euce1.indriverapp.com
 try.discourse.org
+tsock.us1.twilio.com
 tucarro.com
 tucarro.com.co
 tue.wnba.com
@@ -1937,6 +1923,7 @@ turing.exodus.io
 tw.coupang.com
 tw.coupangcorp.com
 tw.coupangls.com
+twilio.com
 twinmotion.unrealengine.com
 txd-cf.cis.euce1.aws.indriverapp.com
 txf-cf.cis.euce1.aws.indriverapp.com
@@ -2231,7 +2218,6 @@ www.practicalmoneyskills.org
 www.priceline.com
 www.quip.com
 www.redoxengine.com
-www.ritzcarlton.com
 www.rockstargames.com
 www.royalarena.dk
 www.s-pankki.fi

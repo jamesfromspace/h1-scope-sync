@@ -56,6 +56,7 @@ com.anker.charging
 com.application.zomato
 com.application.zomato.district
 com.audible.application
+com.authy.authy
 com.badoo.mobile
 com.badoo.twa
 com.basecamp.bc3
@@ -65,6 +66,7 @@ com.bitstrips.imoji
 com.blinkit.bistro
 com.boozt
 com.booztlet
+com.brave.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -239,6 +241,7 @@ dk.royalarena.app
 fi.reworks.redecor
 fi.spankki
 fm.anchor.android
+https://play.google.com/store/apps/datasafety?id=com.expediapartnercentral&hl=en
 https://play.google.com/store/apps/details?id=com.booking&hl=en
 https://play.google.com/store/apps/details?id=com.booking.hotelmanager&hl=en
 https://play.google.com/store/apps/details?id=com.bybit.app&hl=en
@@ -255,7 +258,6 @@ https://play.google.com/store/apps/dev?id=5503565801970655430&gl=gb
 https://play.google.com/store/apps/dev?id=8912907283039023448&gl=GB
 https://play.google.com/store/apps/dev?id=9151483005769461618&gl=GB
 https://play.google.com/store/apps/developer?id=Sky+Betting+and+Gaming+Apps&gl=uk
-https://www.authy.com/download/
 HubSpot Android Mobile App
 id=com.oceanwing.soundcore
 id=com.zhixin.controller

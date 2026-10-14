@@ -161,10 +161,12 @@ com.airbnb.app
 com.anchorfminc.Anchor
 com.anker.AnkerMake
 com.atebits.Tweetie2
+com.authy
 com.basecamp.bc3-ios
 com.bitstrips.imoji
 com.boozt.app
 com.boozt.booztlet
+com.brave.ios.browser
 com.clay.ios
 com.creditkarma.mobile
 com.creditkarma.mobile.international
@@ -218,6 +220,7 @@ GS Select iOS app
 https://apps.apple.com/app/chia-signer/id6504493785
 https://apps.apple.com/app/id1635031432
 https://apps.apple.com/ch/app/debix/id1581440132?l=en-GB
+https://apps.apple.com/in/app/expedia-group-partner-central/id987675995
 https://apps.apple.com/in/app/myntra-fashion-shopping-app/id907394059
 https://apps.apple.com/mx/app/debix/id1581440132
 https://apps.apple.com/mx/app/six-id/id1620496931
@@ -235,7 +238,6 @@ https://apps.apple.com/us/app/pulse-for-booking-com-partners/id992795726
 https://apps.apple.com/us/app/quip-docs-chat-sheets/id647922896
 https://apps.apple.com/us/app/ticketmaster-buy-sell-tickets/id500003565
 https://apps.apple.com/us/app/verily-me/id6448808133
-https://www.authy.com/download/
 HubSpot iOS Mobile App
 Id1406825640
 id1427744264
