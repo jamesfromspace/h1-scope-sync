@@ -4,6 +4,8 @@
 1w.cash
 1w.run
 1win.com
+1wintoken.com
+1wtoken.com
 23andmeresearchinstitute.org
 3d.cs.money
 4njbets.com
@@ -146,7 +148,6 @@ api.remitly.io
 api.robinhood.com
 api.row.pro
 api.ryadom.kz
-api.sendgrid.com
 api.slack.com
 api.smtp2go.com
 api.sorare.com

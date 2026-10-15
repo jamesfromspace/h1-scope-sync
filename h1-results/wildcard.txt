@@ -172,6 +172,7 @@
 *.exodus.com
 *.exodus.io
 *.expedia-aarp.com
+*.expedia.biz
 *.expedia.com
 *.expediaagents.com
 *.expediacruises.com
