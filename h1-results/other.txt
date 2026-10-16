@@ -10,6 +10,7 @@
 <Your own 1Password account> —> Latest stable, beta, or nightly Command Line Interface (CLI)
 @privy-io controlled namespace dependencies
 [Unico] Liveness Bypass
+Account restrictions and control bypasses - campaign
 Acronis Cyber Infrastructure
 AI Gateway
 All Assets (other than Blinkit)
