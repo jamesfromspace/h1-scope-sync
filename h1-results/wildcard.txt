@@ -427,7 +427,6 @@
 *.runnr.in
 *.say.rocks
 *.saytechnologies.com
-*.sba.marriott.com
 *.sbgcdn.com
 *.sbgcore.com
 *.sbgorigin.com
