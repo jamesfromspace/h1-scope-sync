@@ -59,8 +59,6 @@ com.audible.application
 com.authy.authy
 com.badoo.mobile
 com.badoo.twa
-com.basecamp.bc3
-com.basecamp.hey
 com.bigblueparrot.pokerfriends
 com.bitstrips.imoji
 com.blinkit.bistro

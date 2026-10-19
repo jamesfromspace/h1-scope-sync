@@ -84,6 +84,7 @@ ap-s.cloud.com
 apcgateway.marriott.com
 api-eu.floqast.app
 api-gw-scf.sa.apse1.aws.indriverapp.com
+api-sandbox.gocardless.com
 api-staging.airtable.com
 api-uat-bugbounty.nonprod.syfe.com
 api.23andme.com
@@ -170,7 +171,6 @@ api2.grofers.com
 apigw.foliofn.com
 apix.vodafone.om
 app-insiders.marriott.com
-app.basecamp.com
 app.box.com
 app.circle.com
 app.deriv.com
@@ -468,6 +468,7 @@ competitive.fortnite.com
 coms.ryadom.kz
 concierge.clearme.com
 confluence.hyattdev.com
+connect-sandbox.gocardless.com
 connect.secure.wellsfargo.com
 connectedapps.dev
 console.anthropic.com
@@ -642,6 +643,7 @@ dl.boxcloud.com
 doaction.org
 docs.anthropic.com
 docs.gitlab.com
+docs.gocardless.com
 docs.redoxengine.com
 docs.superhuman.com
 docuflow.stg.inspectorio.com
@@ -1170,7 +1172,6 @@ landing.ryadom.kz
 lark-frontier.byteoversea.com
 larksuite.com
 launch.playcanvas.com
-launchpad.37signals.com
 lawmanager.marriott.com
 liberty-dev.wnba.com
 liberty-qa.wnba.com
@@ -1239,6 +1240,7 @@ maine-dev.gleague.nba.com
 maine-qa.gleague.nba.com
 maine.gleague.nba.com
 manage-dev.nba.com
+manage-sandbox.gocardless.com
 manage-teams-dev.nba.com
 manage-teams-qa.nba.com
 manage-teams-uat.nba.com
@@ -1414,7 +1416,9 @@ npmjs.com
 npmjs.org
 nummus.robinhood.com
 nycbasketball.nba.com
+oauth-sandbox.gocardless.com
 oauth.deriv.com
+ob.gocardless.com
 obs-sensors.iris.acceptance.forescoutcloud.net
 obs-sensors.iris.production.forescoutcloud.net
 ocijlbex1prd.marriott.com
@@ -1467,6 +1471,7 @@ passwordchallenge.marriott.com
 pastela.app
 pata.wnba.com
 pay-admin.exodus.io
+pay-sandbox.gocardless.com
 pay.8x8.com
 pay.exodus.io
 pay.ibex.exchange
@@ -1474,6 +1479,7 @@ pay.tokopediax.com
 pay.tw.coupang.com
 pay.wallet.tg
 paybridge.booking.com
+payer-details-sandbox.gocardless.com
 payment.pixiv.net
 payment.tw.coupang.com
 paymentcomponent.booking.com
@@ -2046,7 +2052,6 @@ wordpress.com
 wordpressfoundation.org
 work-staging.8x8.com
 work.8x8.com
-world.hey.com
 world.hyatt.com
 world.org
 worldcoin.org
@@ -2157,6 +2162,7 @@ www.geneva-staging.chat
 www.geneva-staging.com
 www.getaroom.com
 www.giving.marriott.com
+www.gocardless.com
 www.goodrx.com
 www.gr.dyson.com
 www.greenhouse.io

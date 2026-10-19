@@ -8,8 +8,6 @@ Acronis Snap Deploy
 Acronis True Image (formerly Acronis Cyber Protect Home Office)
 Arc on Mac
 Arc on Windows
-basecamp-setup.exe
-Basecamp.app
 Burp Collaborator
 Burp Suite Pro/Community
 Database Tools
@@ -39,8 +37,6 @@ GitHub Desktop
 Grammarly Desktop for macOS
 Grammarly Desktop for Windows
 grok-build
-hey-mail
-HEY.app
 https://download.krisp.ai/mac
 https://download.krisp.ai/win
 https://salesforce.quip.com/blog/desktop
