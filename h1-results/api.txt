@@ -46,6 +46,7 @@ oauth.twilio.com
 platform.segmentapis.com
 preview.twilio.com
 pricing.twilio.com
+prime.plata.co
 prod.meeshoapi.com
 profile.segment.com
 proxy.twilio.com

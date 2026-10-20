@@ -59,11 +59,14 @@ com.audible.application
 com.authy.authy
 com.badoo.mobile
 com.badoo.twa
+com.basecamp.bc3
+com.basecamp.hey
 com.bigblueparrot.pokerfriends
 com.bitstrips.imoji
 com.blinkit.bistro
 com.boozt
 com.booztlet
+com.brave.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk

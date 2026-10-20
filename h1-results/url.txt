@@ -171,6 +171,7 @@ api2.grofers.com
 apigw.foliofn.com
 apix.vodafone.om
 app-insiders.marriott.com
+app.basecamp.com
 app.box.com
 app.circle.com
 app.deriv.com
@@ -1172,6 +1173,7 @@ landing.ryadom.kz
 lark-frontier.byteoversea.com
 larksuite.com
 launch.playcanvas.com
+launchpad.37signals.com
 lawmanager.marriott.com
 liberty-dev.wnba.com
 liberty-qa.wnba.com
@@ -1495,6 +1497,7 @@ pc-gw-scf.sa.apse1.aws.indriverapp.com
 pdfroster-dev.nba.com
 pdfroster-qa.nba.com
 pdfroster.nba.com
+people.plata.team
 peopleanalyticsportal.nba.com
 pf-gw-cf.euce1.indriverapp.com
 pf-gw-scf.euce1.indriverapp.com
@@ -1503,6 +1506,7 @@ pigeon.swiftfinancial.com
 plaid.com
 planet.wordpress.org
 plannerrequest.hyatt.com
+plata.co
 platform.8x8.com
 platform.8x8pilot.com
 platform.enjin.io
@@ -2052,6 +2056,7 @@ wordpress.com
 wordpressfoundation.org
 work-staging.8x8.com
 work.8x8.com
+world.hey.com
 world.hyatt.com
 world.org
 worldcoin.org
