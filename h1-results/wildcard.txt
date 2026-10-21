@@ -130,6 +130,7 @@
 *.derivws.com
 *.dev.remitly.com
 *.devicelock.com
+*.dflow.net
 *.dibz.co.uk
 *.district.in
 *.dropmix.com

@@ -128,6 +128,7 @@ https://github.com/slackhq/nebula
 https://github.com/smartcontractkit/chainlink
 https://github.com/smartcontractkit/external-adapters-js/
 https://github.com/stytchauth
+https://github.com/sveltejs/kit
 https://github.com/sveltejs/svelte
 https://github.com/tronprotocol/java-tron
 https://github.com/vercel
