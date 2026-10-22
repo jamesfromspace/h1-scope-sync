@@ -19,8 +19,6 @@
 *.airstarfinance.net
 *.aleenote.cn
 *.aleenote.com
-*.algolia.net
-*.algolianet.com
 *.amazon.ae
 *.amazon.ca
 *.amazon.cl
@@ -175,8 +173,6 @@
 *.expedia-aarp.com
 *.expedia.biz
 *.expedia.com
-*.expediaagents.com
-*.expediacruises.com
 *.expediagroup.com
 *.expediapartnercentral.com
 *.expediapartnersolutions.com
