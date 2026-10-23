@@ -234,7 +234,6 @@ com.youdagames.monopolypoker
 com.zhiliao.musically.livewallpaper
 com.zhiliaoapp.musically
 com.zzkko
-company.thebrowser.arc
 d-you Wallet Android Test
 dif.tech.plata
 dk.royalarena.app

@@ -220,7 +220,6 @@ aqtooling.com
 aquiris.com.br
 aquiris.studio
 aquiristech.com
-arc.net
 arrive-server.shopifycloud.com
 arsentomsky.indrive.com
 askpeopleteam.visa.com
@@ -932,6 +931,7 @@ https://disclosure-test.six-exchange-regulation.com/
 https://drp.myoppo.com/
 https://e-global.heytap.com/marketing/login
 https://e.oppo.com/
+https://ebc2test.cybersource.com/settings
 https://ebctest.cybersource.com/bin
 https://ebctest.cybersource.com/boarding/v1/registrations
 https://ebctest.cybersource.com/boarding/v1/templates
@@ -1211,6 +1211,7 @@ login-qa.nba.com
 login-qa.wnba.com
 login-uat.nba.com
 login-uat.wnba.com
+login.databricks.com
 login.exodus.com
 login.insightly.com
 login.koho.ca
@@ -1948,6 +1949,7 @@ uat-bugbounty.nonprod.syfe.com
 uber.com
 uber.marriott.com
 uc.8x8pilot.com
+ui-assets.cloud.databricks.com
 uisp.com
 uk.forescout.cloud
 unico.io

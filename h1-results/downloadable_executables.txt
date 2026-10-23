@@ -6,8 +6,6 @@ Acronis Cyber Protect
 Acronis DeviceLock DLP
 Acronis Snap Deploy
 Acronis True Image (formerly Acronis Cyber Protect Home Office)
-Arc on Mac
-Arc on Windows
 basecamp-setup.exe
 Basecamp.app
 Brave Browser Desktop
