@@ -29,12 +29,10 @@ github.com/stytchauth/stytch-rust
 github.com/stytchauth/terraform-provider-stytch
 github.com/twilio
 github.com/twilio-labs
-github.com/wordpress
 GlotPress
 Gutenberg
 https://github.com/backstage/backstage
 https://github.com/base/*
-https://github.com/brave/*, https://github.com/brave-intl/*
 https://github.com/Chia-Network/chia-blockchain
 https://github.com/Chia-Network/chia-blockchain-gui
 https://github.com/Chia-Network/chia_rs
@@ -172,6 +170,7 @@ iOS SDK
 Jetpack
 Official WordPress plugins
 Open Source - Atlas
+Other github.com/wordpress repos
 Playground
 Secure Custom Fields
 Spotify SDKs
