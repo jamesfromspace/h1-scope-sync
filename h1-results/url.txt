@@ -870,6 +870,7 @@ http://secure-iphone-xml.booking.com/json/
 http://super.xyz
 http://t.me/wallet
 http://t.me/walt
+http://test.payworks.io/uis/mngr/
 http://testnet.bybit.eu
 http://urc-auth-uefn.live.ucs.on.epicgames.com/
 http://urc-uefn.live.ucs.on.epicgames.com
