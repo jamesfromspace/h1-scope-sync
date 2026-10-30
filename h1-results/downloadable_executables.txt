@@ -71,4 +71,5 @@ UniFi Network Application
 UniFi OS Server
 UNMS
 UnrealEditorFortnite-Win64-Shipping.exe
+WiFiman
 Windows OS Executable: Download here https://www.larksuite.com/download

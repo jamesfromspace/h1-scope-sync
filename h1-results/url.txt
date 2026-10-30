@@ -2,7 +2,9 @@
 1console.twilio.com
 1w.cash
 1w.run
+1win-partners.com
 1win.com
+1win.io
 1wintoken.com
 1wtoken.com
 23andmeresearchinstitute.org
@@ -732,6 +734,7 @@ fortnite.com
 fortwayne-dev.gleague.nba.com
 fortwayne-qa.gleague.nba.com
 fortwayne.gleague.nba.com
+forum.1win.io
 forum.playcanvas.com
 fp-cf.global.aws.indriverapp.com
 fp-sg.tiktokv.com
