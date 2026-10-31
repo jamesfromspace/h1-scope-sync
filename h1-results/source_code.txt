@@ -3,7 +3,6 @@ Android SDK
 bbPress Core
 BuddyPress Core
 Core Backstage source code
-Create Block Theme
 github.com/anthropics
 github.com/binary-com
 github.com/kubernetes-csi
@@ -33,6 +32,7 @@ GlotPress
 Gutenberg
 https://github.com/backstage/backstage
 https://github.com/base/*
+https://github.com/better-auth/better-auth
 https://github.com/brave/*, https://github.com/brave-intl/*
 https://github.com/Chia-Network/chia-blockchain
 https://github.com/Chia-Network/chia-blockchain-gui
@@ -126,7 +126,6 @@ https://github.com/Shopify/*
 https://github.com/slackhq/nebula
 https://github.com/smartcontractkit/chainlink
 https://github.com/smartcontractkit/external-adapters-js/
-https://github.com/stytchauth
 https://github.com/sveltejs/kit
 https://github.com/sveltejs/svelte
 https://github.com/tronprotocol/java-tron
@@ -171,7 +170,6 @@ iOS SDK
 Jetpack
 Official WordPress plugins
 Open Source - Atlas
-Other github.com/wordpress repos
 Playground
 Secure Custom Fields
 Spotify SDKs
