@@ -8,7 +8,6 @@ Acronis Snap Deploy
 Acronis True Image (formerly Acronis Cyber Protect Home Office)
 basecamp-setup.exe
 Basecamp.app
-Brave Browser Desktop
 Burp Collaborator
 Burp Suite Pro/Community
 Database Tools
