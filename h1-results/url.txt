@@ -623,7 +623,6 @@ developer.crypto.com
 developer.currencycloud.com
 developer.cybersource.com
 developer.gs.com
-developer.konghq.com
 developer.playcanvas.com
 developer.plus.authorize.net
 developer.valvesoftware.com
@@ -842,7 +841,6 @@ http://api.na1.insightly.com/v3.1/
 http://auth.ripio.com
 http://backend-api.devicecloud.production.forescoutcloud.net/api/v1/settings
 http://bumba.global
-http://cloud.konghq.com
 http://collaboration.rei.com
 http://datapod-1-druid-ingest.production.forescoutcloud.net/v1/upload
 http://datapod-1-druid-query.production.forescoutcloud.net/v1/polling
@@ -904,7 +902,6 @@ https://aoa-ws.earlywarning.com/aoainquiryservice/services/aoainquiryservice
 https://api-core.deriv.com
 https://api.bykea.net
 https://api.myntra.com
-https://app.insomnia.rest/
 https://app.wisdomtreeconnect.com
 https://app.wisdomtreeconnect.com/api/
 https://app.wisdomtreeconnect.com/o/token/
@@ -1168,7 +1165,6 @@ kayak.ai
 kidswebservices.com
 kit.snapchat.com
 knox.beta.blendlabs.com
-konghq.com
 krisp.ai
 kronor.io
 kubernetes-csi.github.io
@@ -2086,7 +2082,6 @@ www-qa.wnba.com
 www-uat.nba.com
 www.23andme.org
 www.4njbets.com
-www.abritel.fr
 www.airbnb.com
 www.amazon.*
 www.analvids.com
@@ -2100,15 +2095,12 @@ www.bitstamp.net
 www.bitstrips.com
 www.blueskytours.com
 www.bolsasymercados.es
-www.bookabach.co.nz
 www.bookingholdings.com
 www.bumble.com
-www.carrentals.com
 www.cart.starbucks.co.jp/
 www.certos.com
 www.cheapcaribbean.com
 www.cheapflights.com
-www.cheaptickets.com
 www.checkfelix.com
 www.clearme.com
 www.coinspot.com.au
@@ -2160,16 +2152,8 @@ www.dyson.se
 www.dyson.tw
 www.dyson.vn
 www.dysoncanada.ca
-www.ebookers.com
-www.ebookers.fi
 www.evernote.com
-www.expedia-aarp.com
-www.expedia.com
-www.expediagroup.com
-www.expediapartnercentral.com
-www.expediataap.com
 www.fareharbor.com
-www.fewo-direkt.de
 www.fi.dyson.com
 www.figma.com
 www.files.com
@@ -2184,10 +2168,8 @@ www.goodrx.com
 www.gr.dyson.com
 www.greenhouse.io
 www.hackerone.com
-www.hotels.com
 www.hotelscombined.com
 www.hoteltonight.com
-www.hotwire.com
 www.hyatt.com
 www.hyattconnect.com
 www.hyattinclusivecollection.com
@@ -2196,8 +2178,6 @@ www.juntasllegamos.indrive.com
 www.kayak.com
 www.kiwi.com
 www.koho.ca
-www.lastminute.co.nz
-www.lastminute.com.au
 www.lineup.com.mx
 www.linkedin.com
 www.livenation.co.uk
@@ -2222,12 +2202,10 @@ www.mercadolibre.com.sv
 www.mercadolivre.com
 www.mercadopago.com.ec
 www.momondo.com
-www.mrjet.se
 www.mundi.com.br
 www.nba.com
 www.netflix.com
 www.onthewaterfrontfestival.com
-www.orbitz.com
 www.pangleglobal.com
 www.paypal-*.com
 www.pixiv.net
@@ -2253,7 +2231,6 @@ www.starbucks.co.jp
 www.starbucks.com
 www.starbucks.com.cn/
 www.starbucksreserve.com
-www.stayz.com.au
 www.swiftcapital.com
 www.swiftfinancial.com
 www.swoodoo.com
@@ -2262,10 +2239,7 @@ www.teamfortress.com
 www.temu.com
 www.tgoyemek.com
 www.tink.com
-www.tiqets.com
 www.travel-brilliantly.marriott.com
-www.travelocity.ca
-www.travelocity.com
 www.trendyol-milla.com
 www.trendyol.com
 www.trialpay.com
@@ -2349,12 +2323,10 @@ www.visaitalia.com
 www.visakorea.com
 www.visasoutheasteurope.com
 www.vodafone.om
-www.vrbo.com
 www.wearehackerone.com
 www.whatismode.com
 www.whatnot.com
 www.wnba.com
-www.wotif.com
 www.wynnvacations.com
 www.xnxx.com
 www.xnxx.gold

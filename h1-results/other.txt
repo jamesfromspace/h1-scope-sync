@@ -38,6 +38,7 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
+Brave websites
 Browser Isolation
 Burp Suite DAST
 C100447517
@@ -119,7 +120,6 @@ Games Tier 2
 Games Tier 3
 Gateway
 GHE
-GitHub Actions in our Public Repositories
 GitHub CSP
 GitHub Enterprise Cloud
 GitHub Enterprise Cloud with Data Residency (GHEC-DR)
@@ -289,7 +289,6 @@ Stripe Terminal
 Stripe Treasury
 Subdomain takeover
 Subdomain Takeover (SDTO)
-Subdomain Takeover - konghq.com
 Superhuman Go
 Superhuman Mail Chrome Extension
 Superhuman Mail Desktop App

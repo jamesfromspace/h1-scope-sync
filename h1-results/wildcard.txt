@@ -3,7 +3,6 @@
 *.5nine.com
 *.8x8cloud.net
 *.a.exodus.io
-*.abritel.fr
 *.acronis.com
 *.acronis.work
 *.adaptive-shield.com
@@ -78,7 +77,6 @@
 *.bingoblitz.com
 *.bionic.ai
 *.boardkingsgame.com
-*.bookabach.co.nz
 *.booking.com
 *.boozt.com
 *.booztlet.com
@@ -101,11 +99,9 @@
 *.capitalone.com
 *.capitalonegslbex.com
 *.capitaloneshopping.com
-*.carrentals.com
 *.cb.dev
 *.cbhq.net
 *.chalet.8x8.com
-*.cheaptickets.com
 *.cheaptickets.nl
 *.citrixworkspacesapi.net
 *.cloud.vimeo.com
@@ -134,7 +130,6 @@
 *.dropmix.com
 *.duokan.com
 *.e2ro.com
-*.ean.com
 *.earlywarning.com
 *.easy.ac
 *.edition.in
@@ -170,23 +165,13 @@
 *.eu.floqast.app
 *.exodus.com
 *.exodus.io
-*.expedia-aarp.com
-*.expedia.biz
-*.expedia.com
-*.expediagroup.com
-*.expediapartnercentral.com
-*.expediapartnersolutions.com
-*.expediataap.com
-*.expediataaprewards.com
 *.fallguys.com
 *.fanbox.cc
 *.fanduel.com
 *.fareharbor.com
 *.fareharbor.engineering
 *.fetlife.com
-*.fewo-direkt.de
 *.flickr.com
-*.flights.com
 *.floqast.app
 *.flowsecurity.app
 *.flugladen.de
@@ -244,11 +229,8 @@
 *.hmxwebservices.com
 *.honestdollar.com
 *.hongyuanib.com
-*.hotels.com
 *.hoteltonight-test.com
 *.hoteltonight.com
-*.hotwire.com
-*.hotwirepartnercentral.com
 *.houseoffun.com
 *.hs-sites(-eu1)?.com
 *.hubspotemail.net
@@ -276,8 +258,6 @@
 *.klarna.net
 *.klarnacdn.net
 *.krisp.ai
-*.lastminute.co.nz
-*.lastminute.com.au
 *.lemonsqueezy.com
 *.link.co
 *.logstash.net
@@ -360,7 +340,6 @@
 *.oncatapult.com
 *.openvela.com
 *.operationstechnology.io
-*.orbitz.com
 *.otherside.xyz
 *.ovo.id
 *.ovofinansial.com
@@ -483,7 +462,6 @@
 *.srvcs.tumblr.com
 *.staging-airtableblocks.com
 *.staging.airtable.com
-*.stayz.com.au
 *.steamstatic.com
 *.streamlabs.com
 *.stripchat.com
@@ -506,14 +484,11 @@
 *.tinder.com
 *.tinderops.net
 *.tinderwebstaging.com
-*.tiqets.com
 *.tktnew.com
 *.toolsforhumanity.com
 *.tospotify.com
 *.trac.wordpress.org, *.svn.wordpress.org, *.git.wordpress.org
 *.trainpal.com,*.mytrainpal.com
-*.travelocity.ca
-*.travelocity.com
 *.travix.com
 *.travix.io
 *.trip.biz
@@ -546,7 +521,6 @@
 *.visamiddleeast.com
 *.vliegwinkel.nl
 *.vpn.hackerone.net
-*.vrbo.com
 *.wali.com
 *.wealthsimple.com
 *.wellsfargo.com
@@ -562,7 +536,6 @@
 *.worldcoin-distributors.com
 *.worldcoin.dev
 *.worldcoin.org
-*.wotif.com
 *.x.ai
 *.x.com
 *.xiangkankeji.cn
@@ -605,7 +578,6 @@ http://*.grofer.io
 http://*.grofers.com
 http://*.newegg.ca
 http://*.newegg.com
-https://*.api.konghq.com
 https://*.blinkforhome.com/*
 https://*.chalet.8x8.com/ws/v1
 https://*.creditkarma.ca
@@ -629,7 +601,6 @@ https://ort-admin.pingone.com/*
 https://ort-authenticator.pingone.com/*
 https://ort-desktop.pingone.com/*
 https://raptor*.bykea.net
-https://us.identity.konghq.com/*
 primevideo.com/*
 static*.twilio.com
 support*.earlywarning.com

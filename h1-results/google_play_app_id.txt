@@ -66,12 +66,11 @@ com.bitstrips.imoji
 com.blinkit.bistro
 com.boozt
 com.booztlet
+com.brave.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
 com.bykea.pk.partner
-com.carrentals
-com.cheaptickets
 com.citymapper.app.release
 com.coinbase.android
 com.coinspot.app
@@ -83,13 +82,11 @@ com.dd.doordash
 com.deribit
 com.dolap.android
 com.dyson.mobile.android
-com.ebookers
 com.eero.android
 com.einnovation.temu
 com.enjin.mobile.wallet
 com.evernote
 com.exness.android.pa
-com.expedia.bookings
 com.fanduel.android.self
 com.fanduel.casino
 com.fanduel.racing
@@ -107,7 +104,6 @@ com.grofers.customerapp
 com.gs.mobile.gsnow
 com.gs.pfmg.wellness
 com.gs.pwmdigital.external.android
-com.hcom.android
 com.heytap.browser
 com.heytap.cloud
 com.heytap.health.international
@@ -117,9 +113,7 @@ com.heytap.store
 com.heytap.themestore
 com.heytap.xgame
 com.hilton.android.hhonors
-com.homeaway.android
 com.hotornot.app
-com.hotwire.hotels
 com.Hyatt
 com.hypr.one
 com.imdbtv.livingroom
@@ -156,7 +150,6 @@ com.oplus.themestore
 com.oppo.market
 com.oppo.quicksearchbox
 com.oppo.store
-com.orbitz
 com.pacificinteractive.HouseOfFun
 com.paypal.android.p2pmobile
 com.paypal.merchant.client
@@ -195,7 +188,6 @@ com.syfe
 com.tiktok.tv
 com.tiktokshop.seller
 com.tinder
-com.travelocity.android
 com.trendyol.go
 com.trendyol.milla.android
 com.trip.android
@@ -211,7 +203,6 @@ com.valvesoftware.Steam
 com.venmo
 com.vimeo.android.videoapp
 com.vimeocreate.videoeditor.moviemaker
-com.vrbo.android
 com.wealthsimple
 com.wealthsimple.predict
 com.wellsfargo.ceomobile
@@ -222,7 +213,6 @@ com.wikibuy.prod.main
 com.wolt.android
 com.wolt.courierapp
 com.wooga.pearlsperil
-com.wotif.android
 com.xoom.android.app
 com.yahoo.mobile.client.android.flickr
 com.yelp.android
@@ -238,7 +228,6 @@ dk.royalarena.app
 fi.reworks.redecor
 fi.spankki
 fm.anchor.android
-https://play.google.com/store/apps/datasafety?id=com.expediapartnercentral&hl=en
 https://play.google.com/store/apps/details?id=com.booking&hl=en
 https://play.google.com/store/apps/details?id=com.booking.hotelmanager&hl=en
 https://play.google.com/store/apps/details?id=com.bybit.app&hl=en
