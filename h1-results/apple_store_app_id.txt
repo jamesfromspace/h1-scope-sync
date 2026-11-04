@@ -204,6 +204,11 @@ doordash.DoorDashConsumer
 Exness Investor
 Exness Trade: Online Trading
 exodus-movement.exodus
+Freshcaller-iOS-App
+Freshchat-iOS-App
+Freshdesk-iOS-App
+Freshservice-Intune-iOS-App
+Freshservice-iOS-App
 GS Select iOS app
 https://apps.apple.com/app/chia-signer/id6504493785
 https://apps.apple.com/app/id1635031432

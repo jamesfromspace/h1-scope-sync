@@ -170,7 +170,6 @@ Jira Projects
 join.whoop.com
 k8s.gcr.io
 Lakebase-Supported extensions
-Leaked Credentials
 Leaked Employee API Keys
 Leaked/Сompromised Employee accounts
 Load Balancing
