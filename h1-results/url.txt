@@ -70,6 +70,7 @@ agents.hostinger.com
 aguacaliente-dev.gleague.nba.com
 aguacaliente-qa.gleague.nba.com
 aguacaliente.gleague.nba.com
+ai-builder.hostinger.com
 ai.portswigger.net
 ak-static-dev.nba.com
 akismet.com
@@ -149,6 +150,7 @@ api.pro.faraday.ai
 api.prod.whoop.com
 api.razorpay.com
 api.reddit.com
+api.remitly.com
 api.remitly.io
 api.robinhood.com
 api.row.pro
@@ -291,7 +293,6 @@ bf-gw-cf.latam-pe.saea1.aws.indriverapp.com
 bid-cf.africa.afso1.aws.indriverapp.com
 bid-gw-cf.africa.afso1.aws.indriverapp.com
 bid-gw-scf.sa.apse1.aws.indriverapp.com
-bigcommerce-adapter.judge.me
 billingsupport.chaturbate.com
 bilt.marriott.com
 biolibre.ar
@@ -673,6 +674,7 @@ education.github.com
 effecthouse.tiktok.com
 eidhelp.marriott.com
 elm.nba.com
+emails.judge.me
 embed.tumblr.com
 embed.vhx.tv
 enroll.clearme.com
@@ -719,6 +721,7 @@ fiat.a.exodus.io
 fic-cf.euce1.indriverapp.com
 file-storage-front.aws.indriverapp.com
 file.larksuite.com
+files.stripe.com
 fileupload-video.tw.coupang.com
 fileupload.tw.coupang.com
 fintech-aml-kyc-tw.coupang.com
@@ -1842,6 +1845,8 @@ streaming-api.iris.production.forescoutcloud.net
 streaming-gw.iris.production.forescoutcloud.net
 streaming.iris.acceptance.forescoutcloud.net
 streaming.iris.production.forescoutcloud.net
+stripe.com
+stripe.dev
 style.23andme.org
 sun-dev.wnba.com
 sun-qa.wnba.com
@@ -2061,7 +2066,6 @@ wnbabroadcastmanuals.nba.com
 wolt.com
 wonderboxapi.com
 wonderboxdev.com
-woocommerce-adapter.judge.me
 wordpress.com
 wordpressfoundation.org
 work-staging.8x8.com
