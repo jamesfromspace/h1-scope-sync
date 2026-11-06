@@ -83,6 +83,7 @@ amp-nba-stage.nba.com
 amp-nba.nba.com
 amp.reddit.com
 analytics.krisp.ai
+anduril.com
 anfcorp.com
 anthropic.atlassian.com
 aoa-ws-fis.earlywarning.com
@@ -1022,6 +1023,10 @@ https://superbet.rs
 https://telemetry-polling.devicecloud.acceptance.forescoutcloud.net/v1/package
 https://telemetry-polling.devicecloud.acceptance.forescoutcloud.net/v1/polling
 https://telemetry-polling.devicecloud.acceptance.forescoutcloud.net/v1/upload
+https://testnet.bybit.com/en/earn/rwa/
+https://testnet.bybit.com/en/trade/odds/
+https://testnet.bybit.com/en/trade/option/usdt/spcx
+https://testnet.bybit.com/en/trade/usdt/btcusdt
 https://u.oppomobile.com/
 https://uiscoop.payzippy.com
 https://usa.visa.com/gateway/api
@@ -1032,6 +1037,8 @@ https://webrtc.8x8.com/
 https://www.agoda.com/account/agodacash
 https://www.agoda.com/account/cashback
 https://www.agoda.com/book/
+https://www.bybit.com/en/ai-bot/home
+https://www.bybit.com/en/stocks
 https://www.coinspot.com.au/v2/api
 https://www.coloros.com/
 https://www.creditkarma.com/reviews/
