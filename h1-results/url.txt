@@ -912,6 +912,7 @@ https://app.wisdomtreeconnect.com/o/token/
 https://apps.apple.com/in/app/flipkart-online-shopping-app/id742044692
 https://bridge.ripio.com/
 https://bug-bounty-dashboard.k8s.tools-001.d-use-1.braze-dev.com/
+https://bug-bounty-mcp.k8s.tools-001.d-use-1.braze-dev.com/mcp
 https://c.realme.com/eg/
 https://c.realme.com/global/
 https://c.realme.com/id/
@@ -1066,7 +1067,6 @@ hub.yoti.com
 hubspot.net
 huddle.nba.com
 hungrygowhere.com
-hyatt.com
 hybrid-analysis.com
 hypermint.com
 ic3-cf.euce1.indriverapp.com
