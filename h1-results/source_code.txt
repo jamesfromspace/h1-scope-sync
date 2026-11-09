@@ -6,10 +6,10 @@ Core Backstage source code
 github.com/anthropics
 github.com/binary-com
 github.com/kubernetes-csi
+github.com/oasisprotocol/explorer
 github.com/segmentio
 github.com/sendgrid
 github.com/stytchauth/is-agent
-github.com/stytchauth/samlshield
 github.com/stytchauth/stytch-android
 github.com/stytchauth/stytch-browser
 github.com/stytchauth/stytch-dotnet
@@ -33,6 +33,7 @@ Gutenberg
 https://github.com/backstage/backstage
 https://github.com/base/*
 https://github.com/better-auth/better-auth
+https://github.com/brave/*, https://github.com/brave-intl/*
 https://github.com/Chia-Network/chia-blockchain
 https://github.com/Chia-Network/chia-blockchain-gui
 https://github.com/Chia-Network/chia_rs
@@ -114,6 +115,12 @@ https://github.com/moonpay
 https://github.com/nitrojs/nitro
 https://github.com/nodejs/node
 https://github.com/nuxt/nuxt
+https://github.com/oasisprotocol/curve25519-voi
+https://github.com/oasisprotocol/deoxysii
+https://github.com/oasisprotocol/deoxysii-rust
+https://github.com/oasisprotocol/oasis-core
+https://github.com/oasisprotocol/oasis-sdk
+https://github.com/oasisprotocol/oasis-wallet-web
 https://github.com/okx/go-wallet-sdk
 https://github.com/omacom/omarchy
 https://github.com/plaid/plaid-link-android

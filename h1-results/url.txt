@@ -862,8 +862,10 @@ http://datapod-1-druid-query.production.forescoutcloud.net/v2/services
 http://datapod-1-druid-query.production.forescoutcloud.net/v3/matrixoverview
 http://datapod-1-druid-query.production.forescoutcloud.net/v3/query/overlappingzones
 http://datapod-1-druid-query.production.forescoutcloud.net/v3/query/zonetozone
+http://emerald.oasis.dev
 http://github.com/cloudflare
 http://greenchannel.payoneer.com.cn/gcportal
+http://grpc.oasis.dev
 http://ibt-test.six-group.com
 http://logstash-props.devicecloud.production.forescoutcloud.net/api/v1/properties
 http://mgmtpod-1.production.forescoutcloud.net/oauth/token
@@ -871,6 +873,8 @@ http://myvisainfinite.com/suntrust/en_us/home.html
 http://nexus.live.ucs.on.epicgames.com/
 http://open.oppomobile.com
 http://payments.hostinger.com
+http://rosetta.oasis.dev/api/mainnet
+http://sapphire.oasis.io
 http://secure-iphone-xml.booking.com/json/
 http://super.xyz
 http://t.me/wallet
@@ -1829,6 +1833,7 @@ stats.gleague.nba.com
 stats.nba.com
 stats.wnba.com
 status.larksuite.com
+status.oasis.io
 steamcommunity.com
 stockton-dev.gleague.nba.com
 stockton-qa.gleague.nba.com
@@ -2025,6 +2030,7 @@ vroid.com
 vth.nba.com
 vttp.nba.com
 vwcm.visa.com
+wallet.oasis.io
 wallet.tg
 walletbot.me
 wallets.api.playstation.com
