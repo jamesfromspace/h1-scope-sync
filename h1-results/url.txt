@@ -22,7 +22,6 @@ academy-outbound-ads.tiktok.com
 access-sandbox.remitly.com
 access.remitly.com
 accommodations.booking.com
-account-sprint.dynatracelabs.com
 account.acronis.com
 account.booking.com
 account.box.com
@@ -1042,7 +1041,6 @@ https://webrtc.8x8.com/
 https://www.agoda.com/account/agodacash
 https://www.agoda.com/account/cashback
 https://www.agoda.com/book/
-https://www.bybit.com/en/ai-bot/home
 https://www.bybit.com/en/stocks
 https://www.coinspot.com.au/v2/api
 https://www.coloros.com/
@@ -1382,7 +1380,6 @@ my.tw.coupang.com
 my.varonis.com
 my.visa.fr
 myaccount-cn.payoneer.com
-myaccount-hardening.dynatracelabs.com
 myaccount.payoneer.com
 myanmar.visa.com
 myself.tw.coupang.com
@@ -1804,7 +1801,6 @@ spectacles.com
 splunk-phantom-nlb.marriott.com
 ssn-lb-cf.africa.afso1.aws.indriverapp.com
 ssn-lb-scf.sa.apse1.aws.indriverapp.com
-sso-sprint.dynatracelabs.com
 sso.8x8.com
 sso.8x8pilot.com
 sso.marriott.com

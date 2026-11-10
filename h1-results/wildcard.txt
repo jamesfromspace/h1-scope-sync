@@ -259,8 +259,6 @@
 *.link.co
 *.logstash.net
 *.logstash.wtf
-*.luckydays.ca
-*.luckydays.com
 *.luxuryretreats.com
 *.lyst.co
 *.lyst.com
@@ -450,12 +448,9 @@
 *.sonyentertainmentnetwork.com
 *.soundon.global
 *.spiketrap.io
-*.spinaway.com
 *.sportinglife.com
 *.spotify.com
 *.spotify.net
-*.sprint.apps.dynatracelabs.com
-*.sprint.dynatracelabs.com
 *.srvcs.tumblr.com
 *.staging-airtableblocks.com
 *.staging.airtable.com

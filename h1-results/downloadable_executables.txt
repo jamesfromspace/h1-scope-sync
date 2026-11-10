@@ -16,9 +16,6 @@ Dia on MacOS
 Dia on Windows
 doppler
 Drivers
-Dynatrace ActiveGate
-Dynatrace MobileAgent
-Dynatrace OneAgent
 EOS C# SDK
 EpicGamesLauncher.exe
 Exodus Desktop Wallet
