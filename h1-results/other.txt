@@ -14,6 +14,7 @@ Account restrictions and control bypasses - campaign
 Acronis Cyber Infrastructure
 AI Gateway
 All Assets (other than Blinkit)
+All Other BitMEX Assets
 AMP Real URL
 Anchor
 Android & iOS App for Instacart Shoppers
@@ -31,7 +32,6 @@ Atlas Data Federation
 Atlas IAM
 Atlas Infinite
 Atlas Payments/Billing
-Authentication & ATO
 Beeper
 BigQuery
 Bot Management
@@ -246,8 +246,10 @@ s3://faraday-secret
 Sandboxes
 Secondary Assets
 Services/Mobile/GenAI
+Shop Minis
 Shopify Developed Apps
 Shopify Mobile Applications
+Sidekick
 Slack Desktop Application
 Smart Contract: Solana - EQYRmLmkE7G7a2WQyojwrXg4SeguypCdnbm3ecncizsd
 Smart Contract: Solana mainnet - xoUSDq85Rjsb6SbUwJyreFgeWQvxdkT7R3c3g7s6p5Y

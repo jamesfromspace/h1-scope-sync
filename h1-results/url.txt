@@ -812,6 +812,7 @@ hc2tooling.com
 help.marriott.com
 help.netflix.com
 help.redoxengine.com
+help.shop.app
 help.steampowered.com
 help.twilio.com
 helpcenter-tw.coupangcorp.com
@@ -1203,7 +1204,6 @@ licensemgmt.varonis.com
 lineemup-dev.wnba.com
 lineemup.wnba.com
 link.tw.coupang.com
-linkpop.com
 links.geneva-staging.chat
 links.geneva-staging.com
 links.portswigger.net
@@ -1744,6 +1744,7 @@ share.doppler.com
 share.portswigger.net
 shop-id.tokopedia.com
 shop.app
+shop.com
 shop.dyson.co.za
 shop.dyson.tw
 shop.judge.me
@@ -1913,6 +1914,7 @@ test.payworks.io
 testapi.redoxengine.com
 testapp.redoxengine.com
 testbank.xs2a.com
+testnet.bitmex.com
 texas-dev.gleague.nba.com
 texas-qa.gleague.nba.com
 texas.gleague.nba.com
@@ -2103,6 +2105,7 @@ www.arkoselabs.com
 www.astrogaming.com
 www.authorize.net
 www.beachbound.com
+www.bitmex.com
 www.bitmoji.com
 www.bitstamp.net
 www.bitstrips.com

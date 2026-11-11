@@ -73,6 +73,7 @@
 *.betviewapi.com
 *.bingoblitz.com
 *.bionic.ai
+*.bitmex.com
 *.boardkingsgame.com
 *.booking.com
 *.boozt.com
@@ -266,6 +267,7 @@
 *.magisto.com
 *.marcus.co.uk
 *.marcus.com
+*.maxbet.ro
 *.mediatonic.co.uk
 *.mercadolibre.cl
 *.mercadolibre.com
@@ -425,6 +427,7 @@
 *.shopifycloud.com
 *.shopifycs.com
 *.shopifykloud.com
+*.shopifysvc.com
 *.simpletax.ca
 *.singspacegame.com
 *.sip.*.twilio.com
