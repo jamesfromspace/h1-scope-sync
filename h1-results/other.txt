@@ -38,7 +38,6 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
-Brave websites
 Browser Isolation
 Burp Suite DAST
 C100447517
