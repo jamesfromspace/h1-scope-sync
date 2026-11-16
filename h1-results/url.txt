@@ -483,6 +483,7 @@ console.circle.com
 console.ort-one-pingone.com
 console.tink.com
 console.twilio.com
+console.valmo.in
 console.x.ai
 console.x.com
 contact-dev.nba.com
@@ -794,6 +795,7 @@ green.nba.com
 greensboro-dev.gleague.nba.com
 greensboro-qa.gleague.nba.com
 greensboro.gleague.nba.com
+grocery-supplier.meesho.com
 grok.com
 grokipedia.com
 gt-gw-cf-0.cis.euce1.aws.indriverapp.com
@@ -1375,7 +1377,6 @@ my.loanbuilder.com
 my.plaid.com
 my.playstation.com
 my.pressable.com
-my.sheer.com
 my.snapchat.com
 my.swiftfinancial.com
 my.tw.coupang.com
@@ -2241,7 +2242,6 @@ www.royalarena.dk
 www.s-pankki.fi
 www.sa.dyson.com
 www.semrush.com
-www.sheer.com
 www.six-group.com
 www.soundon.global
 www.starbucks.ca

@@ -16,7 +16,6 @@ Dia on Windows
 doppler
 Drivers
 EOS C# SDK
-EpicGamesLauncher.exe
 Exodus Desktop Wallet
 Files.com Command Line Interface (CLI) App
 Files.com Desktop v6 App

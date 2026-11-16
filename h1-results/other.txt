@@ -73,6 +73,7 @@ Cluster-To-Cluster sync
 Coda Chrome Extension
 ColorOS
 com.affirm.internal.hackerone
+com.valmo.rider
 Compass
 Content Authorization Targets
 Copilot
@@ -101,6 +102,7 @@ Elastic Credentials
 Enjin Blockchain
 Eno® Browser Extension
 Enterprise Edition Products and Tools
+EpicGamesLauncher v2
 EpicOnlineServices
 eufyMake Studio(2D UV)
 Evergreen

@@ -201,6 +201,7 @@ com.ubnt.easyunifi
 com.ubnt.umobile
 com.urbanclap.provider
 com.urbanclap.urbanclap
+com.valmo.ops
 com.valmo.valmo
 com.valvesoftware.Steam
 com.venmo
