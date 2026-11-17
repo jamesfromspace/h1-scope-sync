@@ -841,7 +841,6 @@ hotornot.com
 hotshoppeservices.com
 hpanel.hostinger.com
 http1mustdie.com
-http://--your-own-1password-account--.1password.com
 http://api.insightly.com/v3.1/
 http://api.koho.ca/1.0
 http://api.koho.ca/partner
