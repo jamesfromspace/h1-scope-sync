@@ -8,8 +8,6 @@ Android Playstation App
 ca.koho
 Citrix Secure Access client for Android
 co.mona.android
-com.abercrombie.abercrombie
-com.abercrombie.hollister
 com.acronis.abc
 com.acronis.acronistrueimage
 com.affirm.central.audit
@@ -143,7 +141,6 @@ com.mercadoenvios.logistics
 com.mercadolibre
 com.mercadolibre.android.mplay_tv
 com.mercadopago.wallet
-com.moneybird.android
 com.moveit.app.customer
 com.nbaimd.gametime.nba2011
 com.newegg.app
@@ -227,6 +224,10 @@ com.youdagames.monopolypoker
 com.zhiliao.musically.livewallpaper
 com.zhiliaoapp.musically
 com.zzkko
+COUPANG (AOS)
+COUPANG EATS (AOS)
+COUPANG LIVE CREATOR (AOS)
+COUPANG PLAY (AOS)
 d-you Wallet Android Test
 dif.tech.plata
 dk.royalarena.app

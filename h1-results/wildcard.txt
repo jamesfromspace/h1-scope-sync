@@ -18,6 +18,8 @@
 *.airstarfinance.net
 *.aleenote.cn
 *.aleenote.com
+*.algolia.net
+*.algolianet.com
 *.amazon.ae
 *.amazon.ca
 *.amazon.cl
