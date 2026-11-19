@@ -963,6 +963,7 @@ https://drp.myoppo.com/
 https://e-global.heytap.com/marketing/login
 https://e.oppo.com/
 https://ebc2test.cybersource.com/settings
+https://ebctest.cybersource.com/apm
 https://ebctest.cybersource.com/bin
 https://ebctest.cybersource.com/boarding/v1/registrations
 https://ebctest.cybersource.com/boarding/v1/templates
@@ -970,6 +971,7 @@ https://ebctest.cybersource.com/bos
 https://ebctest.cybersource.com/casemanagement
 https://ebctest.cybersource.com/cds/
 https://ebctest.cybersource.com/CGK2
+https://ebctest.cybersource.com/devicemanagement
 https://ebctest.cybersource.com/dmconfigapi
 https://ebctest.cybersource.com/epcapi
 https://ebctest.cybersource.com/identity
@@ -1496,7 +1498,6 @@ ontario.gleague.nba.com
 open.airbnb.com
 open.larksuite.com
 openapi.starbucks.com
-openfinance.unico.io
 opposhop.cn
 ops.wolt.com
 origenapp.com
