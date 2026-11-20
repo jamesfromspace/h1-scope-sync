@@ -141,6 +141,7 @@ com.mercadoenvios.logistics
 com.mercadolibre
 com.mercadolibre.android.mplay_tv
 com.mercadopago.wallet
+com.moneybird.android
 com.moveit.app.customer
 com.nbaimd.gametime.nba2011
 com.newegg.app

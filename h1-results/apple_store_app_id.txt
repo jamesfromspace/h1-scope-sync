@@ -172,6 +172,7 @@ com.marcus.ios-uk
 com.marcus.ios-us
 com.mercadopago.MercadoPago
 com.monaco.mobile
+com.moneybird.Moneybird
 com.nbaimd.gametime.universal
 com.newegg.app
 com.paypal.merchant

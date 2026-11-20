@@ -262,6 +262,7 @@ authentication.wolt.com
 autocomplete.booking.com
 av.indrive.com
 b5s.hackerone-ext-content.com
+backend-sdk.prod.private.unico.run
 backend-sdk.uat.private.unico.run
 backstage.io
 badoo.com
@@ -313,7 +314,6 @@ blog.indrive.com
 blog.playcanvas.com
 blog.remitly.com
 blog.twilio.com
-blog.unico.io
 blox.link
 bluecoats-qa.gleague.nba.com
 bluecoats.gleague.nba.com
@@ -347,6 +347,7 @@ bykea.com
 ca-gw-cf.latam-mx.usea1.aws.indriverapp.com
 ca.account.sony.com
 cache.judge.me
+cadastro.unico.app
 caldav.larksuite.com
 calendar.notion.so
 callbacks.airbnb.com
@@ -900,7 +901,6 @@ http://secure-iphone-xml.booking.com/json/
 http://super.xyz
 http://t.me/wallet
 http://t.me/walt
-http://test.payworks.io/uis/mngr/
 http://testnet.bybit.eu
 http://urc-auth-uefn.live.ucs.on.epicgames.com/
 http://urc-uefn.live.ucs.on.epicgames.com
@@ -1391,6 +1391,8 @@ mod.reddit.com
 modefestival.com
 moments.marriottbonvoy.com
 money.x.com
+moneybird.com
+moneybirdstorage.com
 moonpay.com
 motorcity.gleague.nba.com
 movie.indrive.com
@@ -2295,6 +2297,7 @@ www.rockstargames.com
 www.royalarena.dk
 www.s-pankki.fi
 www.sa.dyson.com
+www.sellingpilot.com
 www.semrush.com
 www.six-group.com
 www.soundon.global
