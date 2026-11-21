@@ -962,6 +962,7 @@ https://disclosure-test.six-exchange-regulation.com/
 https://drp.myoppo.com/
 https://e-global.heytap.com/marketing/login
 https://e.oppo.com/
+https://ebc2test.cybersource.com/currencyconversion
 https://ebc2test.cybersource.com/settings
 https://ebctest.cybersource.com/apm
 https://ebctest.cybersource.com/bin

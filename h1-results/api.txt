@@ -58,3 +58,4 @@ telemetry.stytch.com
 test.stytch.com
 trunking.twilio.com
 verified.clearme.com/v1/verification_sessions
+verify.twilio.com
