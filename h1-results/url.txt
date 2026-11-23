@@ -1211,6 +1211,7 @@ kubernetes-csi.github.io
 kubernetes.io
 kyc-onboarding.booking.com
 kyc.a.exodus.io
+lac-visa-payments-day.visa.com
 lakeland-dev.gleague.nba.com
 lakeland-qa.gleague.nba.com
 lakeland.gleague.nba.com
