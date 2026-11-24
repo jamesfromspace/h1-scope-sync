@@ -57,6 +57,7 @@
 *.artifactory.marriott.com
 *.artstation.com
 *.atairbnb.com
+*.atlantichealthvirtualcare.org
 *.atspotify.com
 *.audible.(TLD)
 *.audicagame.com
@@ -503,6 +504,7 @@
 *.uisp.com
 *.unrealengine.com
 *.unrealtournament.com
+*.uvahealthpcod.org
 *.varonis.com
 *.varonis.io
 *.vayama.com
