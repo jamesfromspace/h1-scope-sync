@@ -39,7 +39,6 @@ accounts.reddit.com
 accounts.shopify.com
 accounts.snapchat.com
 accounts.x.ai
-accountshomolog.acesso.io
 aces-dev.wnba.com
 aces-qa.wnba.com
 aces-qa2.wnba.com
@@ -1112,7 +1111,6 @@ id.superhuman.com
 id.tw.coupang.com
 idc-cf.cis.euce1.aws.indriverapp.com
 idc-gw-cf.cis.euce1.aws.indriverapp.com
-idcash-uat.unico.io
 identi.robinhood.com
 identity-dev.nba.com
 identity-ng.nba.com
@@ -1131,11 +1129,9 @@ identity.clearme.com
 identity.nba.com
 identity.wnba.com
 identity.yoti.com
-identityhomolog.acesso.io
 idp-cf.euce1.indriverapp.com
 idp-gw-cf.latam-mx.usea1.aws.indriverapp.com
 idp-scf.euce1.indriverapp.com
-idpay-uat.unico.io
 iframe.arkoselabs.com
 iframe.moonx-dev.com
 ignite-dev.gleague.nba.com
@@ -1178,7 +1174,6 @@ isa-cf.euce1.indriverapp.com
 isa-gw-cf.euce1.indriverapp.com
 isagent.dev
 ispdesign.ui.com
-issuer.idpay-uat.unico.io
 itv7.itv.com
 jlml-wf.indrive.com
 jlml.indrive.com
@@ -1770,7 +1765,6 @@ secure.newegg.ca
 secure.newegg.com
 secure.plaid.com
 secure.tumblr.com
-secure.unico.io
 secureui.starbucks.com
 sell.moonpay.com
 seller-id.tokopedia.com
@@ -1856,6 +1850,7 @@ sso.marriott.com
 sso.oft.hyatt.com
 sso.ryadom.kz
 staging.airtable.com
+staging.hosted.mender.io
 staging.kidswebservices.com
 staging.magisto.com
 staking-api.polygon.technology
@@ -2018,7 +2013,6 @@ uc.8x8pilot.com
 ui-assets.cloud.databricks.com
 uisp.com
 uk.forescout.cloud
-unico.io
 unifi.ui.com
 university.marriott.com
 updates.forescout.com

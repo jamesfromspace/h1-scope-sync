@@ -497,7 +497,6 @@
 *.twinmotion.com
 *.twitter.com
 *.tyo-masters.co.jp
-*.uat.unico.app
 *.uberinternal.com
 *.ubnt.com
 *.ui.com
