@@ -32,7 +32,6 @@ Gutenberg
 https://github.com/backstage/backstage
 https://github.com/base/*
 https://github.com/better-auth/better-auth
-https://github.com/brave/*, https://github.com/brave-intl/*
 https://github.com/cfengine/core
 https://github.com/Chia-Network/chia-blockchain
 https://github.com/Chia-Network/chia-blockchain-gui
