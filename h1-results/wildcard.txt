@@ -317,7 +317,6 @@
 *.msgsvc.io
 *.muscache.com
 *.musta.ch
-*.myinsights.io
 *.myteksi.com
 *.myteksi.net
 *.napoleoncasino.be
@@ -371,6 +370,7 @@
 *.prod.dradis.netflix.com
 *.prod.ftl.netflix.com
 *.prod.innovexperiments.com
+*.prowly.com
 *.psynet.gg
 *.psyonix.com
 *.qaglobal-liquidity.gs.com
@@ -407,17 +407,13 @@
 *.sbgtest.net
 *.sc-core.net
 *.sc-corp.net
-*.scatec.io
 *.scopely.com
 *.scopely.io
 *.securecircle.com
 *.securegatewayaccess.com
 *.securityservices.io
-*.sellzone.com
 *.semrush.com
 *.semrush.net
-*.seoab.io
-*.seoquake.com
 *.serious.li
 *.seriously.com
 *.shein.com

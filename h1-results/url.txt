@@ -17,7 +17,6 @@ ab-api-gw-scf.global.aws.indriverapp.com
 ab2b0c50cdc7b445391f99d4957850c5-cd4ccfdb37dfafad.elb.us-east-1.amazonaws.com
 ablink.info.remitly.com
 about.gitlab.com
-academy-outbound-ads.tiktok.com
 access-sandbox.remitly.com
 access.remitly.com
 accommodations.booking.com
@@ -63,7 +62,6 @@ aebddc74953f248bc8455665b0f7d47b-78af959a11e5d0c1.elb.us-east-1.amazonaws.com
 affiliate-id.tokopedia.com
 affiliate.meesho.com
 africa.visa.com
-agents.hostinger.com
 aguacaliente-dev.gleague.nba.com
 aguacaliente-qa.gleague.nba.com
 aguacaliente.gleague.nba.com
@@ -670,7 +668,6 @@ docs.redoxengine.com
 docs.superhuman.com
 docuflow.stg.inspectorio.com
 doppler.team
-download.krisp.ai
 downloads-global.3cx.com
 downloads.varonis.com
 dr-gw-cf.euce1.indriverapp.com
@@ -853,7 +850,6 @@ hoopsfortroops.nba.com
 horizonchase.com
 horizonchase.com.br
 horizonchaseturbo.com
-horizons.hostinger.com
 hostinger.com
 hotornot.com
 hotshoppeservices.com
@@ -1945,7 +1941,6 @@ teaminquiry.nba.com
 teammate.indriver.io
 teamofficelist.nba.com
 teamportal.nba.com
-teams.krisp.ai
 teamvideo.nba.com
 teleport.fareharbor.engineering
 template.uat.foodstorm.com
@@ -2016,7 +2011,6 @@ uk.forescout.cloud
 unifi.ui.com
 university.marriott.com
 updates.forescout.com
-upld.krisp.ai
 upload.box.com
 upsell.hyatt.com
 url-checker.indrive.com
