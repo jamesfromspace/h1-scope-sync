@@ -112,6 +112,7 @@
 *.coinbase-corp.com
 *.coinbase.com
 *.consumer.worldcoin.org
+*.corporatetools.com
 *.cp.dyson.com
 *.crowdstrike.com
 *.crypto.com
@@ -161,6 +162,7 @@
 *.eops.nl
 *.epicgames.com
 *.epicgames.dev
+*.epik.com
 *.estccdn.com
 *.eternal.com
 *.eu.floqast.app
@@ -335,6 +337,7 @@
 *.oktukids.com
 *.okx.com
 *.oncatapult.com
+*.onlineaccount.net
 *.openvela.com
 *.operationstechnology.io
 *.otherside.xyz

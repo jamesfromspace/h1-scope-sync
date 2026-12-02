@@ -8,6 +8,8 @@ Android Playstation App
 ca.koho
 Citrix Secure Access client for Android
 co.mona.android
+com.abercrombie.abercrombie
+com.abercrombie.hollister
 com.acronis.abc
 com.acronis.acronistrueimage
 com.affirm.central.audit
@@ -73,6 +75,7 @@ com.coinbase.android
 com.coinspot.app
 com.coloros.video
 com.compass.compass
+com.corporatetools.phoneservice
 com.creditkarma.mobile
 com.creditkarma.mobile.international
 com.dd.doordash
