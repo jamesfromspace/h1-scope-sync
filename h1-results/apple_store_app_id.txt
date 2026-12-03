@@ -146,6 +146,8 @@ Anker
 anker-nebula/id1319092174
 apps.apple.com/us/app/crowdstrike-falcon/id1458815656
 Citrix Secure Access client for macOS
+co.anysphere.cursor
+co.anysphere.sand
 com.3mosquitos.MercadoLibre
 com.airbnb.app
 com.anchorfminc.Anchor

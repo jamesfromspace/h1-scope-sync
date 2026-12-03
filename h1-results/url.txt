@@ -1908,6 +1908,7 @@ southbay-dev.gleague.nba.com
 southbay-qa.gleague.nba.com
 southbay.gleague.nba.com
 spaces.pm
+spacexsi.com
 spark.fareharbor.com
 sparks-dev.wnba.com
 sparks-qa.wnba.com
