@@ -34,7 +34,6 @@ accounts.cloud.databricks.com
 accounts.creditkarma.com
 accounts.epik.com
 accounts.evernote.com
-accounts.insightly.com
 accounts.logi.com
 accounts.northwestregisteredagent.com
 accounts.pixiv.net
@@ -570,7 +569,6 @@ cpskyhawks.gleague.nba.com
 create.fortnite.com
 create.snapchat.com
 creatormarketplace.tiktok.com
-crm.na1.insightly.com
 cruises.priceline.com
 cs.money
 csmessenger.coupang.com
@@ -613,7 +611,6 @@ cweb-slot5-ott-dev.nba.com
 cweb-slot6-ott-dev.nba.com
 cweb-slot6-preview-ott-dev.nba.com
 dash.cloudflare.com
-dashboard.algolia.com
 dashboard.doppler.com
 dashboard.mergify.com
 dashboard.plaid.com
@@ -816,6 +813,7 @@ gateway.geneva-staging.com
 gateway.reddit.com
 gateway.superhuman.com
 gatoradetrainingcenter.nba.com
+gc4x-api-sandbox.gocardless.com
 geneva-staging.chat
 geofilters.snapchat.com
 getorigen.com
@@ -896,10 +894,8 @@ hotornot.com
 hotshoppeservices.com
 hpanel.hostinger.com
 http1mustdie.com
-http://api.insightly.com/v3.1/
 http://api.koho.ca/1.0
 http://api.koho.ca/partner
-http://api.na1.insightly.com/v3.1/
 http://auth.ripio.com
 http://backend-api.devicecloud.production.forescoutcloud.net/api/v1/settings
 http://bumba.global
@@ -1069,6 +1065,7 @@ https://napoleonsports.be
 https://nominatim.bykea.net
 https://pay.payzippy.com
 https://payments.myntra.com
+https://platform.ripio.com/
 https://play.google.com/store/apps/details?id=com.flipkart.android
 https://portal.3cx.com
 https://pt-runner.app.ridewithvia.com
@@ -1303,7 +1300,6 @@ login-uat.wnba.com
 login.coupang.com
 login.databricks.com
 login.exodus.com
-login.insightly.com
 login.koho.ca
 login.nba.com
 login.playcanvas.com
@@ -1354,7 +1350,6 @@ manage.nba.com
 map.snapchat.com
 mark8.syfe.com
 marketing.fareharbor.com
-marketing.na1.insightly.com
 marketplace.tw.coupangcorp.com
 marquee.gs.com
 marrtool.com
@@ -1431,9 +1426,7 @@ minerva.robinhood.com
 mobile-messaging-api.corporatetools.com
 mobile.clearme.com
 mobile.s-pankki.fi
-mobileapi.insightly.com
 mobileapi.lystit.com
-mobileapi.na1.insightly.com
 mobileapp.hyatt.com
 mod.reddit.com
 modefestival.com
@@ -1564,7 +1557,6 @@ origendebit.com
 origenfinance.com
 osceola-qa.gleague.nba.com
 osceola.gleague.nba.com
-outlook.insightly.com
 owa.marriott.com
 oymyakon.indriver.io
 p.coupang.com
@@ -2237,7 +2229,6 @@ www.23andme.org
 www.4njbets.com
 www.agentprocessing.com
 www.airbnb.com
-www.algolia.com
 www.amazon.*
 www.analvids.com
 www.applevacations.com
@@ -2502,6 +2493,7 @@ www.zooplus.de
 x.ai
 x.com
 x.razorpay.com
+xero-sandbox.gocardless.com
 xtramile.grabpay.com
 yelptop100.com
 you.23andme.com

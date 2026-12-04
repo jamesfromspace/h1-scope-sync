@@ -36,6 +36,7 @@ Grammarly Desktop for macOS
 Grammarly Desktop for Windows
 Grok Bot Desktop
 Grok Build Desktop
+grok-build-cli
 hey-mail
 HEY.app
 https://download.krisp.ai/mac

@@ -8,6 +8,7 @@ api.segmentapis.com
 api.sendgrid.com
 api.stytch.com
 api.twilio.com
+app.klarna.com
 assistants.twilio.com
 bulkexports.twilio.com
 content.twilio.com
