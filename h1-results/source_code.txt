@@ -32,8 +32,6 @@ Gutenberg
 https://github.com/backstage/backstage
 https://github.com/base/*
 https://github.com/better-auth/better-auth
-https://github.com/brave/*, https://github.com/brave-intl/*
-https://github.com/cfengine/core
 https://github.com/Chia-Network/chia-blockchain
 https://github.com/Chia-Network/chia-blockchain-gui
 https://github.com/Chia-Network/chia_rs
@@ -111,8 +109,6 @@ https://github.com/matomo-org
 https://github.com/matomo-org/developer-documentation
 https://github.com/matomo-org/matomo
 https://github.com/matomo-org/tracker-proxy
-https://github.com/mendersoftware/mender
-https://github.com/mendersoftware/mender-server
 https://github.com/moonpay
 https://github.com/nitrojs/nitro
 https://github.com/nodejs/node

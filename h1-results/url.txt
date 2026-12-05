@@ -1918,7 +1918,6 @@ sso.ryadom.kz
 stageline-api.corporatetools.com
 stageline.corporatetools.com
 staging.airtable.com
-staging.hosted.mender.io
 staging.kidswebservices.com
 staging.magisto.com
 staking-api.polygon.technology
