@@ -218,7 +218,6 @@
 *.gsselect.com
 *.happening.dev
 *.harmonixmusic.com
-*.hey.com
 *.hhc247.org
 *.highwebmedia.com
 *.hilton.com

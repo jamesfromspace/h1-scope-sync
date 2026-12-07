@@ -188,7 +188,6 @@ api2.grofers.com
 apigw.foliofn.com
 apix.vodafone.om
 app-insiders.marriott.com
-app.basecamp.com
 app.box.com
 app.circle.com
 app.deriv.com
@@ -740,6 +739,7 @@ esupplier.marriott.com
 eu.cloud.com
 eu.remix.com
 eu1.badoo.com
+eudi-hub.gov.de
 ews-fusion.my.site.com
 exness.com
 exnessaffiliates.com
@@ -1259,7 +1259,6 @@ landing.ryadom.kz
 lark-frontier.byteoversea.com
 larksuite.com
 launch.playcanvas.com
-launchpad.37signals.com
 lawmanager.marriott.com
 legal-api.corporatetools.com
 legal-portal.corporatetools.com
@@ -1573,6 +1572,7 @@ partner.steampowered.com
 partner.swiftfinancial.com
 partner.temu.com
 partner.tiktokshop.com
+partner.urbancompany.com
 partners.shopify.com
 partners.tw.coupang.com
 passport.larksuite.com
@@ -2210,7 +2210,6 @@ workflows-frontend-livechat.corporatetools.com
 workflows-livechat.corporatetools.com
 workflows-qa.corporatetools.com
 workflows.corporatetools.com
-world.hey.com
 world.hyatt.com
 world.org
 worldcoin.org

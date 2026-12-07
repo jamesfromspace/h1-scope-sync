@@ -154,10 +154,10 @@ com.anchorfminc.Anchor
 com.anker.AnkerMake
 com.atebits.Tweetie2
 com.authy
-com.basecamp.bc3-ios
 com.bitstrips.imoji
 com.boozt.app
 com.boozt.booztlet
+com.brave.ios.browser
 com.clay.ios
 com.creditkarma.mobile
 com.creditkarma.mobile.international
@@ -168,7 +168,6 @@ com.goodrx.iphone
 com.grammarly.keyboard
 com.gs.gsnow.external
 com.gs.pwmdigital.external
-com.hey.app.ios
 com.hypr.one
 com.kayak.travel
 com.luxuryretreats.ios

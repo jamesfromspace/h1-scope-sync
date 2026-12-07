@@ -36,6 +36,7 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
+Brave websites
 Browser Isolation
 Burp Suite DAST
 C100447517
@@ -192,13 +193,13 @@ MongoDB Atlas
 MongoDB Atlas Agent Engine
 MongoDB Atlas Agent Engine CLI and First Party Libraries
 MongoDB Connectors
-MongoDB IntelliJ Plugin
 MongoDB MCP Server
 MongoDB Owned GitHub Repositories
 MongoDB Partner Integrations
 MongoDB Server
 MongoDB Shell
 Munkisrv Open Source Project
+Native: Urban Company smart appliances (smart locks, RO water purifiers, smart ACs)
 Neon-supported extensions
 NetScaler AAA
 NetScaler ADC
@@ -232,6 +233,7 @@ Other non-production infrastructure
 Other related e-commerce services
 Other Semrush Related Asset
 Other Spotify websites
+Other Urban Company properties and passive findings on non-production hosts
 PayPal SDK
 Podsights
 Primary Assets
