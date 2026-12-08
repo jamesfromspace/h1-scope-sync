@@ -3,6 +3,7 @@ Android SDK
 bbPress Core
 BuddyPress Core
 Core Backstage source code
+github.com
 github.com/anthropics
 github.com/binary-com
 github.com/kubernetes-csi
@@ -129,6 +130,7 @@ https://github.com/sveltejs/kit
 https://github.com/sveltejs/svelte
 https://github.com/tronprotocol/java-tron
 https://github.com/vercel
+https://github.com/vercel-labs/**
 https://github.com/vercel-labs/agent-skills
 https://github.com/vercel-labs/skills
 https://github.com/vercel/ai

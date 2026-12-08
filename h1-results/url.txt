@@ -153,6 +153,7 @@ api.mergify.com
 api.moonpay.com
 api.moonx-dev.com
 api.nba.com
+api.omise.co
 api.ort-one-pingone.com
 api.paybox.sh
 api.privy.io
@@ -188,6 +189,7 @@ api2.grofers.com
 apigw.foliofn.com
 apix.vodafone.om
 app-insiders.marriott.com
+app.basecamp.com
 app.box.com
 app.circle.com
 app.deriv.com
@@ -612,6 +614,7 @@ cweb-slot6-preview-ott-dev.nba.com
 dash.cloudflare.com
 dashboard.doppler.com
 dashboard.mergify.com
+dashboard.omise.co
 dashboard.plaid.com
 dashboard.privy.io
 dashboard.razorpay.com
@@ -1259,6 +1262,7 @@ landing.ryadom.kz
 lark-frontier.byteoversea.com
 larksuite.com
 launch.playcanvas.com
+launchpad.37signals.com
 lawmanager.marriott.com
 legal-api.corporatetools.com
 legal-portal.corporatetools.com
@@ -1533,6 +1537,7 @@ ocijlbex1prd.marriott.com
 official-dev.nba.com
 official-qa.nba.com
 official.nba.com
+offsite.omise.co
 og.com
 oklahomacity-dev.gleague.nba.com
 oklahomacity-qa.gleague.nba.com
@@ -2117,6 +2122,7 @@ valkyries.wnba.com
 valley-qa.gleague.nba.com
 valley.gleague.nba.com
 vasdemos.visa.com
+vault.omise.co
 vault2.faraday.ai
 vercel.app
 vercel.com
@@ -2210,6 +2216,7 @@ workflows-frontend-livechat.corporatetools.com
 workflows-livechat.corporatetools.com
 workflows-qa.corporatetools.com
 workflows.corporatetools.com
+world.hey.com
 world.hyatt.com
 world.org
 worldcoin.org
@@ -2355,8 +2362,10 @@ www.momondo.com
 www.mundi.com.br
 www.nba.com
 www.netflix.com
+www.omise.co
 www.onlineaccount.net
 www.onthewaterfrontfestival.com
+www.opn.ooo
 www.pangleglobal.com
 www.paypal-*.com
 www.pixiv.net

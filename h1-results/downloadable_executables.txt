@@ -6,6 +6,8 @@ Acronis Cyber Protect
 Acronis DeviceLock DLP
 Acronis Snap Deploy
 Acronis True Image (formerly Acronis Cyber Protect Home Office)
+basecamp-setup.exe
+Basecamp.app
 Brave Browser Desktop
 Burp Collaborator
 Burp Suite Pro/Community
@@ -34,6 +36,8 @@ Grammarly Desktop for Windows
 Grok Bot Desktop
 Grok Build Desktop
 grok-build-cli
+hey-mail
+HEY.app
 https://download.krisp.ai/mac
 https://download.krisp.ai/win
 https://salesforce.quip.com/blog/desktop

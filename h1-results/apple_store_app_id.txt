@@ -154,6 +154,7 @@ com.anchorfminc.Anchor
 com.anker.AnkerMake
 com.atebits.Tweetie2
 com.authy
+com.basecamp.bc3-ios
 com.bitstrips.imoji
 com.boozt.app
 com.boozt.booztlet
@@ -168,9 +169,9 @@ com.goodrx.iphone
 com.grammarly.keyboard
 com.gs.gsnow.external
 com.gs.pwmdigital.external
+com.hey.app.ios
 com.hypr.one
 com.kayak.travel
-com.luxuryretreats.ios
 com.marcus.ios-uk
 com.marcus.ios-us
 com.mercadopago.MercadoPago
