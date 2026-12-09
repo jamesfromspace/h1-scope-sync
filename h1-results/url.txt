@@ -247,6 +247,7 @@ assets.tumblr.com
 ath-cf.euce1.indriverapp.com
 ath-gw-cf.euce1.indriverapp.com
 ath-gw-scf.euce1.indriverapp.com
+atmlocatoradmin.visaonline.com
 ats.corporatetools.com
 auction-service.whatnot.com
 auroratechaward.com
@@ -764,6 +765,7 @@ fch-scf.euce1.indriverapp.com
 fe-gw-scf.sa.apse1.aws.indriverapp.com
 feed-web.coupang.com
 feed-web.tw.coupang.com
+feeschedule.visaonline.com
 fetlife.com
 fetlifemail.com
 fever-dev.wnba.com
@@ -1160,10 +1162,6 @@ id.tw.coupang.com
 idc-cf.cis.euce1.aws.indriverapp.com
 idc-gw-cf.cis.euce1.aws.indriverapp.com
 identi.robinhood.com
-identity-dev.nba.com
-identity-ng.nba.com
-identity-ping.nba.com
-identity-qa.nba.com
 identity-server-dev.nba.com
 identity-server-ping-dev.nba.com
 identity-server-ping-qa.nba.com
@@ -1172,10 +1170,7 @@ identity-server-ping.nba.com
 identity-server-qa.nba.com
 identity-server-uat.nba.com
 identity-server.nba.com
-identity-uat.nba.com
 identity.clearme.com
-identity.nba.com
-identity.wnba.com
 identity.yoti.com
 idp-cf.euce1.indriverapp.com
 idp-gw-cf.latam-mx.usea1.aws.indriverapp.com
@@ -1191,6 +1186,7 @@ inc-gw-scf.sa.apse1.aws.indriverapp.com
 inclusion-dev.nba.com
 inclusion-qa.nba.com
 inclusion.nba.com
+indiairf.visaonline.com
 indiaontrack.nba.com
 indicative-pricing.taxi.booking.com
 indrive.com
@@ -2138,6 +2134,7 @@ videorulebook-qa.nba.com
 videorulebook.nba.com
 vimeo.magisto.com
 vimeopro.com
+virpcm.visaonline.com
 visa.co.za
 visa.com.au
 visa.com.jm

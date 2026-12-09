@@ -325,6 +325,7 @@
 *.napoleoncasino.be
 *.napoleondice.be
 *.napoleongames.be
+*.napoleongames.ro
 *.napoleonsports.be
 *.nextcapital.com
 *.nflxext.com
