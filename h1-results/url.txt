@@ -242,6 +242,7 @@ askpeopleteam.visa.com
 assets.airbnb.com
 assets.hyatt.com
 assets.koho.ca
+assets.mudwater.bayc.com
 assets.spotify.com
 assets.tumblr.com
 ath-cf.euce1.indriverapp.com
@@ -1443,6 +1444,8 @@ msg-gw-cf.euce1.indriverapp.com
 msg-gw-scf.euce1.indriverapp.com
 msg.playcanvas.com
 mta-sts.wearehackerone.com
+mudwater.bayc.com
+mudwater.game
 mus1.badoo.com
 my.account.sony.com
 my.clearme.com

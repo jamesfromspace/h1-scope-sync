@@ -53,6 +53,7 @@ Citrix Secure Access client for Linux
 Citrix Secure Access client for Windows
 Claude Code
 Claude Desktop Extensions and Claude.ai MCP servers
+Claude Duet
 Claude in Chrome
 Cloud & 3rd-Party Services (First-Party Misconfigurations)
 Cloudflare Access
@@ -323,6 +324,7 @@ Waiting Room
 WARP desktop client
 WARP Mobile Apps
 Web3 - Smart Contracts Scope
+Website Hosting platform (customer containers, shared database, host servers)
 WGP Slot Games
 WHOOP 4.0 STRAP
 WHOOP 5.0/MG STRAP
