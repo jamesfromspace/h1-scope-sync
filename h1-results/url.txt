@@ -837,6 +837,7 @@ global-api.citymapper.com
 globalstores-dev.nba.com
 globalstores-qa.nba.com
 globalstores.nba.com
+glpp.marriott.com
 gms-prev.nba.com
 gms.nba.com
 gnocchi-www.buffalo-ggn.net
