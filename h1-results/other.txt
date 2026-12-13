@@ -254,7 +254,6 @@ Sidekick
 Slack Desktop Application
 Smart Contract: Solana - EQYRmLmkE7G7a2WQyojwrXg4SeguypCdnbm3ecncizsd
 Smart Contract: Solana mainnet - xoUSDq85Rjsb6SbUwJyreFgeWQvxdkT7R3c3g7s6p5Y
-Smokescreen Open Source Project
 Software Supply Chain
 Sonantic
 Spectrum
@@ -267,7 +266,6 @@ Stripe Atlas
 Stripe Billing
 Stripe Capital
 Stripe Checkout
-Stripe CLI
 Stripe Climate
 Stripe Connect
 Stripe Dashboard
@@ -279,17 +277,18 @@ Stripe for Visual Studio Code
 Stripe Identity
 Stripe Invoicing
 Stripe Issuing
-Stripe Open Source
 Stripe Payment Links
 Stripe Payments
 Stripe Projects
 Stripe Radar
+Stripe Retained Developer Tools
 Stripe Revenue Recognition
 Stripe SDKs
 Stripe Sigma
 Stripe Tax
 Stripe Terminal
 Stripe Treasury
+Stripe-supported Connectors
 Subdomain takeover
 Subdomain Takeover (SDTO)
 Superhuman Go
