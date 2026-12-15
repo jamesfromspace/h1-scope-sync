@@ -94,7 +94,6 @@ apcgateway.marriott.com
 api-authed.epik.com
 api-eu.floqast.app
 api-gw-scf.sa.apse1.aws.indriverapp.com
-api-sandbox.gocardless.com
 api-staging.airtable.com
 api-uat-bugbounty.nonprod.syfe.com
 api.23andme.com
@@ -507,7 +506,6 @@ coms.ryadom.kz
 con-troll.epik.com
 concierge.clearme.com
 confluence.hyattdev.com
-connect-sandbox.gocardless.com
 connect.secure.wellsfargo.com
 connectedapps.dev
 console.anthropic.com
@@ -698,7 +696,6 @@ doaction.org
 docs-userapi.epik.com
 docs.anthropic.com
 docs.gitlab.com
-docs.gocardless.com
 docs.redoxengine.com
 docs.superhuman.com
 docuflow.stg.inspectorio.com
@@ -706,6 +703,7 @@ doppler.team
 downloads-global.3cx.com
 downloads.varonis.com
 dr-gw-cf.euce1.indriverapp.com
+drb-projects.com
 dream-dev.wnba.com
 dream-qa.wnba.com
 dream-qa2.wnba.com
@@ -819,7 +817,6 @@ gateway.geneva-staging.com
 gateway.reddit.com
 gateway.superhuman.com
 gatoradetrainingcenter.nba.com
-gc4x-api-sandbox.gocardless.com
 geneva-staging.chat
 geofilters.snapchat.com
 getorigen.com
@@ -1007,6 +1004,7 @@ https://ebctest.cybersource.com/bos
 https://ebctest.cybersource.com/casemanagement
 https://ebctest.cybersource.com/cds/
 https://ebctest.cybersource.com/CGK2
+https://ebctest.cybersource.com/crm
 https://ebctest.cybersource.com/devicemanagement
 https://ebctest.cybersource.com/dmconfigapi
 https://ebctest.cybersource.com/epcapi
@@ -1340,7 +1338,6 @@ maine-dev.gleague.nba.com
 maine-qa.gleague.nba.com
 maine.gleague.nba.com
 manage-dev.nba.com
-manage-sandbox.gocardless.com
 manage-teams-dev.nba.com
 manage-teams-qa.nba.com
 manage-teams-uat.nba.com
@@ -1505,7 +1502,6 @@ nexotrack.exodus.io
 next.airbnb.com
 nf-cf.latam-mx.usea1.aws.indriverapp.com
 nf-of-cf.euce1.indriverapp.com
-nft.io
 nha-cf.euce1.indriverapp.com
 nha-gw-cf.euce1.indriverapp.com
 nha-gw-scf.euce1.indriverapp.com
@@ -1528,9 +1524,7 @@ npmjs.com
 npmjs.org
 nummus.robinhood.com
 nycbasketball.nba.com
-oauth-sandbox.gocardless.com
 oauth.deriv.com
-ob.gocardless.com
 obs-sensors.iris.acceptance.forescoutcloud.net
 obs-sensors.iris.production.forescoutcloud.net
 ocijlbex1prd.marriott.com
@@ -1586,7 +1580,6 @@ pastela.app
 pata.wnba.com
 patientgpt.pennmedicine.k-test.connect-visit.com
 pay-admin.exodus.io
-pay-sandbox.gocardless.com
 pay.8x8.com
 pay.coupang.com
 pay.exodus.io
@@ -1595,7 +1588,6 @@ pay.tokopediax.com
 pay.tw.coupang.com
 pay.wallet.tg
 paybridge.booking.com
-payer-details-sandbox.gocardless.com
 payment.coupang.com
 payment.coupangpay.com
 payment.pixiv.net
@@ -1626,7 +1618,6 @@ plannerrequest.hyatt.com
 plata.co
 platform.8x8.com
 platform.8x8pilot.com
-platform.enjin.io
 platform.remix.com
 playartifact.com
 playbook.wnba.com
@@ -2321,7 +2312,6 @@ www.geneva-staging.chat
 www.geneva-staging.com
 www.getaroom.com
 www.giving.marriott.com
-www.gocardless.com
 www.goodrx.com
 www.gr.dyson.com
 www.greenhouse.io
@@ -2500,7 +2490,6 @@ www.zooplus.de
 x.ai
 x.com
 x.razorpay.com
-xero-sandbox.gocardless.com
 xtramile.grabpay.com
 yelptop100.com
 you.23andme.com
