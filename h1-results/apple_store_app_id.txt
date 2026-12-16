@@ -112,6 +112,7 @@
 6471528064
 647268330
 6479334468
+6504192460
 654671575
 6560104638
 657777015
@@ -209,11 +210,6 @@ doordash.DoorDashConsumer
 Exness Investor
 Exness Trade: Online Trading
 exodus-movement.exodus
-Freshcaller-iOS-App
-Freshchat-iOS-App
-Freshdesk-iOS-App
-Freshservice-Intune-iOS-App
-Freshservice-iOS-App
 GS Select iOS app
 https://apps.apple.com/app/chia-signer/id6504493785
 https://apps.apple.com/app/id1635031432
@@ -249,6 +245,7 @@ iOS Playstation App
 Klarna iOS App (com.klarna.app)
 Netflix Mobile Application for iOS
 org.toshi.distribution
+Rocket Now (iOS)
 soundcore/id1331876603
 Starbucks China iOS
 Starbucks Japan iOS

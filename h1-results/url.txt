@@ -486,6 +486,7 @@ code.playcanvas.com
 code.yoti.com
 codeofconduct.visa.com
 codex.wordpress.org,codex.bbpress.org,codex.buddypress.org
+coinmate.io
 collections.portswigger.net
 comets-dev.wnba.com
 comets-qa.wnba.com
@@ -572,6 +573,9 @@ create.snapchat.com
 creatormarketplace.tiktok.com
 cruises.priceline.com
 cs.money
+csg-d.rocketnow.co.jp
+csg-m.rocketnow.co.jp
+csg.rocketnow.co.jp
 csmessenger.coupang.com
 ct-frontend.corporatetools.com
 ct-reports.corporatetools.com
@@ -580,6 +584,7 @@ ctr.a.exodus.io
 cursor.com
 cursor.sh
 customer-sessions.arkoselabs.com
+customer-web.rocketnow.co.jp
 customerevents.netflix.com
 customers.gitlab.com
 cweb-ott-aws-qa.nba.com
@@ -976,6 +981,7 @@ https://c.realme.com/id/
 https://c.realme.com/in/
 https://c.realme.com/ru/
 https://cloud.oppo.com/
+https://coinmate.io/api
 https://communities.epicgames.com
 https://community.oppo.com/
 https://communityin.oppo.com/
@@ -1052,7 +1058,6 @@ https://gatewaydsapprd.marriott.com/v2/
 https://gcsm.oppoit.com/
 https://geocode-beta.bykea.net
 https://github.com/circlefin/stellar-cctp
-https://github.com/matomo-org/docker
 https://iphone-xml.booking.com/json/
 https://judge.me/reviews
 https://kyc.ripio.com/
@@ -1284,6 +1289,7 @@ livenation.me
 ljc-test.coupang.com
 ljc-test.tw.coupang.com
 ljc.coupang.com
+ljc.jp.coupang.com
 ljc.tw.coupang.com
 loanbuilder.com
 lockervision.nba.com
@@ -1351,8 +1357,8 @@ marketing.fareharbor.com
 marketplace.tw.coupangcorp.com
 marquee.gs.com
 marrtool.com
-matomo.cloud
 matrix.redditspace.com
+mauth.rocketnow.co.jp
 mauth.tw.coupang.com
 mc.coupang.com
 mc.sendgrid.com
@@ -1388,6 +1394,7 @@ meetmarriottbonvoy.marriott.com
 meliplay.com.ar
 meliplay.com.pe
 meliplay.com.uy
+member.rocketnow.co.jp
 member.tw.coupang.com
 memphis-dev.gleague.nba.com
 memphis-qa.gleague.nba.com
@@ -1584,6 +1591,7 @@ pay.8x8.com
 pay.coupang.com
 pay.exodus.io
 pay.ibex.exchange
+pay.rocketnow.co.jp
 pay.tokopediax.com
 pay.tw.coupang.com
 pay.wallet.tg
@@ -1775,6 +1783,7 @@ ripcity.gleague.nba.com
 rise-api.stg.inspectorio.com
 rise.stg.inspectorio.com
 rma.ui.com
+rnhelpcenter.rocketnow.co.jp
 rocketpay.coupang.com
 rockstarnorth.com
 roominglist.hyatt.com
@@ -2370,10 +2379,12 @@ www.priceline.com
 www.quip.com
 www.redoxengine.com
 www.registeredagentsinc.com
+www.rocketnow.co.jp
 www.rockstargames.com
 www.royalarena.dk
 www.s-pankki.fi
 www.sa.dyson.com
+www.scriptdrop.co
 www.semrush.com
 www.six-group.com
 www.soundon.global
@@ -2497,12 +2508,6 @@ your-assigned-subdomain.files.com
 your-assigned-subdomain.hosted-by-files.com
 your-store.myshopify.com
 yourcompany.udemy.com
-yourdomain.freshcaller.com
-yourdomain.freshchat.com
-yourdomain.freshdesk.com
-yourdomain.freshrelease.com
-yourdomain.freshservice.com
-yourdomain.myfreshworks.com
 zelleservice.my.salesforce.com
 zelleservice.my.site.com
 zooplus.net
