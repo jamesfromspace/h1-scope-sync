@@ -214,7 +214,6 @@
 *.gs.com
 *.gs.de
 *.gsam.com
-*.gspublishing.com
 *.gsselect.com
 *.happening.dev
 *.harmonixmusic.com
@@ -388,11 +387,6 @@
 *.recko.io
 *.reckoproduction.com
 *.reckostaging.com
-*.reddit.com
-*.redditblog.com
-*.reddithelp.com
-*.redditinc.com
-*.redditmedia.com
 *.redecor.com
 *.rentalcars.com
 *.reposify.com
@@ -449,10 +443,8 @@
 *.skypoker.com
 *.skyvegas.com
 *.slotomania.com
-*.snooguts.net
 *.sonyentertainmentnetwork.com
 *.soundon.global
-*.spiketrap.io
 *.sportinglife.com
 *.spotify.com
 *.spotify.net

@@ -17,7 +17,6 @@ AMP Real URL
 Anchor
 Android & iOS App for Instacart Shoppers
 Android & iOS App for REI Customers
-Android App
 Any host/web property verified to be owned by Twilio et al.
 Any other Epic games owned asset not listed in the out of scope section
 Any public (Internet-facing) infrastructure owned and operated by Palantir.
@@ -165,7 +164,6 @@ Hyperdrive
 Images
 Infrastructure & Internal Apps/Services
 Intellectual Property on Public Domains
-iOS App
 Jira
 Jira Projects
 join.whoop.com
