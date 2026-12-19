@@ -55,7 +55,6 @@
 *.artifactory.marriott.com
 *.artstation.com
 *.atairbnb.com
-*.atlantichealthvirtualcare.org
 *.atspotify.com
 *.audible.(TLD)
 *.audicagame.com
@@ -114,7 +113,6 @@
 *.cp.dyson.com
 *.crowdstrike.com
 *.crypto.com
-*.csconnect.org
 *.cubicmotion.com
 *.dancecentral.com
 *.dcfgateway.marriott.com
@@ -218,14 +216,12 @@
 *.happening.dev
 *.harmonixmusic.com
 *.hey.com
-*.hhc247.org
 *.highwebmedia.com
 *.hilton.com
 *.hilton.com.cn
 *.hilton.io
 *.hiltonbusinessonline.com
 *.hiltonlocalbiz.com
-*.hmh247.org
 *.hmxservices.com
 *.hmxwebservices.com
 *.honestdollar.com
@@ -260,7 +256,7 @@
 *.klarnacdn.net
 *.krisp.ai
 *.lemonsqueezy.com
-*.link.co
+*.link.com
 *.logstash.net
 *.logstash.wtf
 *.luxuryretreats.com
@@ -289,7 +285,6 @@
 *.mercadopago.com.pe
 *.mercadopago.com.uy
 *.metronome.com
-*.mgbcareconnect.org
 *.mgmt.fndlsb.net
 *.mgs.marriott.com
 *.mi.cn
@@ -332,8 +327,6 @@
 *.nflxso.net
 *.nflxvideo.net
 *.nnip.com
-*.northwellprimarycarenow.com
-*.novanthealthvirtualprimarycare.org
 *.oklink.com
 *.oktukids.com
 *.okx.com
@@ -355,7 +348,6 @@
 *.paypal.com
 *.paypalcorp.com
 *.pci.shopifyinc.com
-*.pennmedicine.connect-visit.com
 *.pipopay.com
 *.platacard.mx
 *.platformservices.io
@@ -370,7 +362,6 @@
 *.preemptsecurity.com
 *.prelert.com
 *.pricerunner.com
-*.primarycareondemand.mayoclinic.org
 *.prod.cloud.netflix.com
 *.prod.dradis.netflix.com
 *.prod.ftl.netflix.com
@@ -497,7 +488,6 @@
 *.uisp.com
 *.unrealengine.com
 *.unrealtournament.com
-*.uvahealthpcod.org
 *.varonis.com
 *.varonis.io
 *.vayama.com

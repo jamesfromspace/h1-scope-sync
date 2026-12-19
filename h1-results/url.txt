@@ -198,10 +198,12 @@ app.interseller.io
 app.koho.ca
 app.krisp.ai
 app.larksuite.com
+app.link.com
 app.livenation.com
 app.moderntreasury.com
 app.mona.co
 app.moonpay.com
+app.onelink.com
 app.paybox.sh
 app.pullrequest.com
 app.rewire.to
@@ -567,6 +569,7 @@ create.fortnite.com
 create.snapchat.com
 creatormarketplace.tiktok.com
 cruises.priceline.com
+crypto.link.com
 cs.money
 csg-d.rocketnow.co.jp
 csg-m.rocketnow.co.jp
@@ -1015,6 +1018,7 @@ https://ebctest.cybersource.com/merchant-mgmt/
 https://ebctest.cybersource.com/merchantvelocity
 https://ebctest.cybersource.com/mms
 https://ebctest.cybersource.com/notification-subscriptions
+https://ebctest.cybersource.com/oauth
 https://ebctest.cybersource.com/oms
 https://ebctest.cybersource.com/partner
 https://ebctest.cybersource.com/payerauthentication
@@ -1266,6 +1270,7 @@ liberty.wnba.com
 licensemgmt.varonis.com
 lineemup-dev.wnba.com
 lineemup.wnba.com
+link.com
 link.tw.coupang.com
 links.geneva-staging.chat
 links.geneva-staging.com
@@ -1572,7 +1577,6 @@ passport.larksuite.com
 passwordchallenge.marriott.com
 pastela.app
 pata.wnba.com
-patientgpt.pennmedicine.k-test.connect-visit.com
 pay-admin.exodus.io
 pay.8x8.com
 pay.coupang.com
@@ -1600,7 +1604,6 @@ pc-gw-scf.sa.apse1.aws.indriverapp.com
 pdfroster-dev.nba.com
 pdfroster-qa.nba.com
 pdfroster.nba.com
-pennmedicine.k-test.connect-visit.com
 people.plata.team
 peopleanalyticsportal.nba.com
 pf-gw-cf.euce1.indriverapp.com

@@ -66,7 +66,6 @@ com.bitstrips.imoji
 com.blinkit.bistro
 com.boozt
 com.booztlet
-com.brave.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -267,7 +266,6 @@ net.wooga.tropicats_tropical_cats_puzzle_paradise
 Netflix Mobile Application for Android
 notion.id
 om.vodafone.mva
-org.hartfordhealthcare.hhc247
 org.toshi
 ovo.id
 play.google.com/store/apps/details?id=com.crowdstrike.falconmobile
