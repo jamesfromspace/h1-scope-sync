@@ -251,9 +251,6 @@
 *.khealth-test.com
 *.kibana.wtf
 *.kiwi.com
-*.klarna.com
-*.klarna.net
-*.klarnacdn.net
 *.krisp.ai
 *.lemonsqueezy.com
 *.link.com
@@ -361,7 +358,6 @@
 *.preempt.com
 *.preemptsecurity.com
 *.prelert.com
-*.pricerunner.com
 *.prod.cloud.netflix.com
 *.prod.dradis.netflix.com
 *.prod.ftl.netflix.com

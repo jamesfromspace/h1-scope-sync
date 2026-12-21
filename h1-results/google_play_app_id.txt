@@ -256,7 +256,6 @@ in.amazon.mShop.android.shopping
 io.coda.codaapp
 io.coinmate.app.android
 io.walt.app
-Klarna Android App (com.myklarnamobile)
 lol.onevone
 net.bitstamp.app
 net.supertreat.solitaire
