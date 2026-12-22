@@ -26,7 +26,6 @@
 1343620481
 1351179184
 1413287364
-1413721906
 1438744533
 1448884851
 1452166623
@@ -38,11 +37,9 @@
 1477299281
 1478350915
 1481198245
-1485539253
 1491791513
 1494755014
 1498197033
-1506229470
 1508620125
 1510325826
 1528364633
@@ -96,7 +93,6 @@
 586634331
 594802437
 597940518
-599664106
 603097018
 621574163
 632344648
@@ -118,7 +114,6 @@
 657777015
 6670203019
 6670536058
-6740879082
 674258465
 719525810
 740514933
@@ -158,6 +153,7 @@ com.basecamp.bc3-ios
 com.bitstrips.imoji
 com.boozt.app
 com.boozt.booztlet
+com.brave.ios.browser
 com.clay.ios
 com.creditkarma.mobile
 com.creditkarma.mobile.international
@@ -242,6 +238,7 @@ iOS Playstation App
 Netflix Mobile Application for iOS
 org.toshi.distribution
 Rocket Now (iOS)
+Rocket Pay (iOS)
 soundcore/id1331876603
 Starbucks China iOS
 Starbucks Japan iOS

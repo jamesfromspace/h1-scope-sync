@@ -166,7 +166,6 @@
 *.exodus.io
 *.fallguys.com
 *.fanbox.cc
-*.fanduel.com
 *.fareharbor.com
 *.fareharbor.engineering
 *.fetlife.com
@@ -282,7 +281,6 @@
 *.mercadopago.com.pe
 *.mercadopago.com.uy
 *.metronome.com
-*.mgmt.fndlsb.net
 *.mgs.marriott.com
 *.mi.cn
 *.mi.com
@@ -354,7 +352,6 @@
 *.playwsop.com
 *.ppb.com
 *.ppbdev.com
-*.prd.fndlsb.net
 *.preempt.com
 *.preemptsecurity.com
 *.prelert.com
@@ -473,12 +470,10 @@
 *.tstaging.com
 *.tstaging.tools
 *.tumblr.com
-*.tvg.com
 *.twimg.com
 *.twinmotion.com
 *.twitter.com
 *.tyo-masters.co.jp
-*.uberinternal.com
 *.ubnt.com
 *.ui.com
 *.uisp.com
@@ -540,7 +535,6 @@
 *.zomans.com
 *.zomato.com
 *gateway-apc.marriott.com
-*inf.fndlsb.net
 *ripiotrade.co
 *vc.logitech.com
 api*.hubapi.com

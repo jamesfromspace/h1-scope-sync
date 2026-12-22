@@ -66,6 +66,7 @@ com.bitstrips.imoji
 com.blinkit.bistro
 com.boozt
 com.booztlet
+com.brave.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -86,10 +87,6 @@ com.eero.android
 com.einnovation.temu
 com.evernote
 com.exness.android.pa
-com.fanduel.android.self
-com.fanduel.casino
-com.fanduel.racing
-com.fanduel.sportsbook
 com.foxnextgames.m3
 com.frontapp.mobile
 com.goodrx
@@ -273,6 +270,7 @@ ridewithvia.par.piercetransit
 ro.superbet.games
 ro.superbet.sport
 Rocket Now (Android)
+Rocket Pay (Android)
 Starbucks China Android
 Starbucks Japan Android
 SUPERAPP (AOS)

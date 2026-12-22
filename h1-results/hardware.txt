@@ -1,6 +1,3 @@
-A16k
-A76
-A96
 airFiber
 airMAX
 AmpliFi
@@ -20,7 +17,28 @@ EdgeMAX
 eero Devices
 Enterprise Audio/Video
 eufyMake E1
-F 21 Pro
+F29 5G
+F29 Pro 5G
+F31 5G
+F31 Pro 5G
+F31 Pro+ 5G
+F33 5G
+F33 Pro 5G
+F35 5G
+F35 Pro 5G
+Find N2 Flip
+Find N3
+Find N3 Flip
+Find N5
+Find N6
+Find X10
+Find X10 Pro Max
+Find X8
+Find X8 Pro
+Find X9
+Find X9 Pro
+Find X9 Ultra
+Find X9s
 FindN2
 FindN2Flip
 FindN3
@@ -36,11 +54,6 @@ https://us.eufy.com/products/t8410121
 https://us.eufy.com/products/t88511d1
 https://us.eufy.com/products/t88711w1
 Indoor Cam
-K10
-K105G
-K9
-K9Pro
-K9s
 Kindle E-Reader
 Liberty 5 Pro Max D1204
 Logitech Mice & Keyboards
@@ -64,38 +77,112 @@ Nintendo Switch 2 System Processes
 Nintendo Switch 2 System Processes allowing piracy
 Nintendo Switch applications for which Nintendo is the publisher worldwide
 Nintendo Switch System
+OnePlus 11
+OnePlus 12
+OnePlus 12R
+OnePlus 13
+OnePlus 13R
+OnePlus 13s
+OnePlus 15
+OnePlus 15R
+OnePlus N6
+OnePlus N6 Lite
+OnePlus N6x
+OnePlus Nord 4
+OnePlus Nord 5
+OnePlus Nord 6
+OnePlus Nord CE5
+OnePlus Nord CE6
+OnePlus Nord CE6 Lite
+OnePlus Open
 Peephole Cam
 PlayStation 4
 PlayStation 5
 Point Smart
 Porsche-B
 Presentation Remotes
+realme 14 5G
+realme 14 Pro 5G
+realme 14 Pro+ 5G
+realme 14T 5G
+realme 14x 5G
 realme 15 5G
 realme 15 Pro 5G
 realme 15T
+realme 15T 5G
+realme 15x 5G
+realme 16 5G
+realme 16 Lite 5G
+realme 16 Pro 5G
+realme 16 Pro+ 5G
+realme 16T 5G
+realme 16x 5G
 realme C71
 realme C75 5G
+realme GT 6
+realme GT 6T
+realme GT 7
+realme GT 7 Pro
+realme GT 7T
+realme GT 8 Pro
 realme GT6
 realme GT6T
 realme GT7
 realme GT7Pro
 realme GT7T
+realme NARZO 100x 5G
+realme NARZO 80 Lite
+realme NARZO 80 Lite 5G
+realme NARZO 80 Pro 5G
+realme NARZO 80x 5G
+realme NARZO 90 5G
+realme NARZO 90x 5G
+realme NARZO Power 5G
 realme Note 70
+realme Note 70s
+realme Note 70T
+realme Note 80
+realme Note 80s
 realme P1 speed
+realme P3 5G
+realme P3 Lite
 realme P3 Lite 5G
+realme P3 Pro 5G
+realme P3 Ultra 5G
+realme P3x 5G
 realme P4 5G
+realme P4 Lite
+realme P4 Power 5G
 realme P4 Pro 5G
-Reno 9 5G
-Reno105G
-Reno10Pro+5G
-Reno10Pro5G
-Reno115G
-Reno11Pro5G
-Reno12
+realme P4R 5G
+realme P4s 5G
+realme P4x 5G
+Reno12 5G
+Reno12 Pro 5G
 Reno12Pro
-Reno8Pro5G
-Reno9Pro+5G
-Reno9Pro5G
+Reno13 5G
+Reno13 A
+Reno13 F
+Reno13 F 5G
+Reno13 FS 5G
+Reno13 Pro 5G
+Reno14 5G
+Reno14 F 5G
+Reno14 FS 5G
+Reno14 Pro 5G
+Reno15 5G
+Reno15 A
+Reno15 F 5G
+Reno15 FS 5G
+Reno15 Pro 5G
+Reno15 Pro Max 5G
+Reno15 Pro Mini 5G
+Reno15c 5G
+Reno16 5G
+Reno16 F 5G
+Reno16 FS 5G
+Reno16 Pro 5G
+Reno16c 5G
 Ring Alarm
 Ring Smart Lighting Bridge
 Solarbank 2 E1600 Pro

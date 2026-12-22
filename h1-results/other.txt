@@ -1,4 +1,3 @@
-*ubereats.com
 1.1.1.1 Resolver
 1474700 (Steam app id)
 3CX Live chat WordPress plugin
@@ -35,6 +34,7 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
+Brave websites
 Browser Isolation
 Burp Suite DAST
 C100447517
@@ -103,7 +103,6 @@ EpicGamesLauncher v2
 EpicOnlineServices
 eufyMake Studio(2D UV)
 Evergreen
-FanDuel Customer Support Sites
 Faucets
 Figma Atlassian App
 Figma Desktop App
@@ -236,7 +235,6 @@ Primary Assets
 Privilege Escalation
 Product API
 Public API
-Recon Data
 Recruitment services
 Relational Migrator
 s3://faraday-secret
