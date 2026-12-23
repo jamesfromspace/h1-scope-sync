@@ -1530,6 +1530,8 @@ one.airbnb.com
 one.dash.cloudflare.com
 online.s-pankki.fi
 ontario.gleague.nba.com
+onum-labs.com
+onum.com
 open.airbnb.com
 open.larksuite.com
 openapi.starbucks.com
@@ -1761,6 +1763,7 @@ rise-api.stg.inspectorio.com
 rise.stg.inspectorio.com
 rma.ui.com
 rnhelpcenter.rocketnow.co.jp
+rocket.coupangpay.com
 rocketpay.coupang.com
 rockstarnorth.com
 roominglist.hyatt.com
@@ -1889,6 +1892,7 @@ sparks-qa2.wnba.com
 sparks.wnba.com
 spectacles.com
 splunk-phantom-nlb.marriott.com
+spnv-app-gateway.coupangpay.com
 ssn-lb-cf.africa.afso1.aws.indriverapp.com
 ssn-lb-scf.sa.apse1.aws.indriverapp.com
 sso.8x8.com
