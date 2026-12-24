@@ -159,7 +159,6 @@ api.remitly.io
 api.robinhood.com
 api.row.pro
 api.ryadom.kz
-api.slack.com
 api.smtp2go.com
 api.sorare.com
 api.spotify.com
@@ -208,7 +207,6 @@ app.rewire.to
 app.ripio.com
 app.segment.com
 app.sendgrid.com
-app.slack.com
 app.smtp2go.com
 app.snapchat.com
 app.starbucks.com
@@ -717,7 +715,6 @@ ebsext.oft.hyatt.com
 ec2-redirect-west.nba.com
 ec2redirect-west.nba.com
 ecommerce.hostinger.com
-edgeapi.slack.com
 editionhotels.com
 education.github.com
 effecthouse.tiktok.com
@@ -1859,12 +1856,6 @@ sky-dev.wnba.com
 sky-qa.wnba.com
 sky-qa2.wnba.com
 sky.wnba.com
-slack-imgs.com
-slack-redir.net
-slack-status.com
-slack.com
-slackatwork.com
-slackb.com
 smarttrader.deriv.com
 smetrics.marriott.com
 smtp.sendgrid.net
@@ -1883,7 +1874,6 @@ sorare.com
 southbay-dev.gleague.nba.com
 southbay-qa.gleague.nba.com
 southbay.gleague.nba.com
-spaces.pm
 spacexsi.com
 spark.fareharbor.com
 sparks-dev.wnba.com
@@ -2353,7 +2343,6 @@ www.practicalbusinessskills.org
 www.practicalmoneyskills.com
 www.practicalmoneyskills.org
 www.priceline.com
-www.quip.com
 www.redoxengine.com
 www.registeredagentsinc.com
 www.rocketnow.co.jp

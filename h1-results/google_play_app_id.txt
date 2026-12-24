@@ -3,7 +3,6 @@ ai.x.grok.bot
 air.com.buffalo_studios.newflashbingo
 air.com.playtika.cvs
 air.com.playtika.slotomania
-amazon.speech.sim
 Android Box Mobile App
 Android Playstation App
 ca.koho
@@ -20,17 +19,12 @@ com.amazon.amazonvideo.livingroom
 com.amazon.astro
 com.amazon.avod.thirdpartyclient
 com.amazon.clouddrive.photos
-com.amazon.dee.alexaonwearos
 com.amazon.dee.app
 com.amazon.enterprise.access.android
 com.amazon.firetv.recast.blaster.aosp
 com.amazon.flex.rabbit
 com.amazon.helix.prod
-com.amazon.ihm.candycane
-com.amazon.imdb.tv.mobile.app
 com.amazon.kindle
-com.amazon.kisan.app
-com.amazon.minitv.android.app
 com.amazon.mp3
 com.amazon.mp3.automotiveOS
 com.amazon.mShop.android.business.shopping
@@ -44,12 +38,9 @@ com.amazon.sft.rangoli.seller.app
 com.amazon.shopperpanel.android.mobile.app
 com.amazon.storm.lightning.client.aosp
 com.amazon.swa.mobileapp
-com.amazon.tahoe.freetime
 com.amazon.tahoe.grownups
 com.amazon.tails
 com.amazon.technician.android
-com.amazon.vendormobile.android
-com.amazon.vendormobile.india.android
 com.amazon.warhol.android
 com.amazon.ziggy.android
 com.anker.charging
@@ -112,7 +103,6 @@ com.hilton.android.hhonors
 com.hotornot.app
 com.Hyatt
 com.hypr.one
-com.imdbtv.livingroom
 com.immediasemi.android.blink
 com.instacart.client
 com.jellybtn.boardkings
@@ -120,7 +110,6 @@ com.jellybtn.cashkingmobile
 com.kayak.android
 com.konylabs.capitalone
 com.linkedin.android
-com.localqueen
 com.logitech.circle
 com.logitech.logue
 com.logitech.ueboom
@@ -167,7 +156,6 @@ com.scopely.startrek
 com.Seriously.BestFiends
 com.Seriously.Phoenix
 com.skypicker.main
-com.Slack
 com.snapchat.android
 com.spotify.kids
 com.spotify.music

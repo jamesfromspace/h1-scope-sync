@@ -40,7 +40,6 @@ hey-mail
 HEY.app
 https://download.krisp.ai/mac
 https://download.krisp.ai/win
-https://salesforce.quip.com/blog/desktop
 HYPR Workforce Access.app
 HyprUnlock.exe
 Lens Studio

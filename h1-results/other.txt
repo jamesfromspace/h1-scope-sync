@@ -230,6 +230,7 @@ Other Semrush Related Asset
 Other Spotify websites
 Other Urban Company properties and passive findings on non-production hosts
 PayPal SDK
+Ping Identity Docker Images
 Podsights
 Primary Assets
 Privilege Escalation
@@ -245,7 +246,6 @@ Shop Minis
 Shopify Developed Apps
 Shopify Mobile Applications
 Sidekick
-Slack Desktop Application
 Smart Contract: Solana - EQYRmLmkE7G7a2WQyojwrXg4SeguypCdnbm3ecncizsd
 Smart Contract: Solana mainnet - xoUSDq85Rjsb6SbUwJyreFgeWQvxdkT7R3c3g7s6p5Y
 Software Supply Chain

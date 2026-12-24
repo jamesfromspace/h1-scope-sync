@@ -363,7 +363,6 @@
 *.psynet.gg
 *.psyonix.com
 *.qaglobal-liquidity.gs.com
-*.quip.com
 *.quixel.com
 *.quora.com
 *.ra.roblox.com

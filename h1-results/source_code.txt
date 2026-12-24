@@ -96,7 +96,6 @@ https://github.com/plaid/plaid-ruby
 https://github.com/plaid/react-native-plaid-link-sdk
 https://github.com/plaid/react-plaid-link
 https://github.com/Shopify/*
-https://github.com/slackhq/nebula
 https://github.com/smartcontractkit/chainlink
 https://github.com/smartcontractkit/external-adapters-js/
 https://github.com/sveltejs/kit
