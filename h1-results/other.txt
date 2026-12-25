@@ -34,7 +34,6 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
-Brave websites
 Browser Isolation
 Burp Suite DAST
 C100447517
@@ -121,7 +120,6 @@ GHE
 GitHub CSP
 GitHub Enterprise Cloud
 GitHub Enterprise Cloud with Data Residency (GHEC-DR)
-Github findings
 GitHub for mobile
 GitHub Pages
 GitHub Production Credentials
@@ -221,7 +219,6 @@ Other Acronis Domains
 Other APK Assets
 Other Asset (Campaigns)
 Other Assets
-Other Dyson Assets
 Other Hardware Assets
 Other HubSpot-owned (sub)domains not listed as Out of Scope
 Other non-production infrastructure

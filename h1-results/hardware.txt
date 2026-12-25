@@ -11,7 +11,6 @@ Chime
 Circle Cameras
 Cloudkey
 CounterAct 9.x
-Dyson Connected Products (IoT Hardware)
 Echo Family Devices
 EdgeMAX
 eero Devices

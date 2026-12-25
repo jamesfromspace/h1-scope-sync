@@ -129,7 +129,6 @@
 982922982
 983980808
 988788863
-993135524
 ai.x.GrokApp
 Anker
 anker-nebula/id1319092174
@@ -147,7 +146,6 @@ com.basecamp.bc3-ios
 com.bitstrips.imoji
 com.boozt.app
 com.boozt.booztlet
-com.brave.ios.browser
 com.clay.ios
 com.creditkarma.mobile
 com.creditkarma.mobile.international

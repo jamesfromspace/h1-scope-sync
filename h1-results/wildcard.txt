@@ -110,7 +110,6 @@
 *.coinbase.com
 *.consumer.worldcoin.org
 *.corporatetools.com
-*.cp.dyson.com
 *.crowdstrike.com
 *.crypto.com
 *.cubicmotion.com

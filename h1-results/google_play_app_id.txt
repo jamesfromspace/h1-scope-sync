@@ -57,7 +57,6 @@ com.bitstrips.imoji
 com.blinkit.bistro
 com.boozt
 com.booztlet
-com.brave.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -73,7 +72,6 @@ com.creditkarma.mobile.international
 com.dd.doordash
 com.deribit
 com.dolap.android
-com.dyson.mobile.android
 com.eero.android
 com.einnovation.temu
 com.evernote

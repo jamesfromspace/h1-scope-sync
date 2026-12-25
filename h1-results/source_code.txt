@@ -3,7 +3,6 @@ Android SDK
 bbPress Core
 BuddyPress Core
 Core Backstage source code
-github.com
 github.com/anthropics
 github.com/binary-com
 github.com/kubernetes-csi
@@ -12,7 +11,6 @@ Gutenberg
 https://github.com/backstage/backstage
 https://github.com/base/*
 https://github.com/better-auth/better-auth
-https://github.com/brave/*, https://github.com/brave-intl/*
 https://github.com/Chia-Network/chia-blockchain
 https://github.com/Chia-Network/chia-blockchain-gui
 https://github.com/Chia-Network/chia_rs
