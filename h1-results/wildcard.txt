@@ -73,7 +73,6 @@
 *.betviewapi.com
 *.bingoblitz.com
 *.bionic.ai
-*.bitmex.com
 *.boardkingsgame.com
 *.booking.com
 *.boozt.com
@@ -167,7 +166,6 @@
 *.fanbox.cc
 *.fareharbor.com
 *.fareharbor.engineering
-*.fetlife.com
 *.flickr.com
 *.floqast.app
 *.flowsecurity.app
@@ -249,7 +247,6 @@
 *.khealth-test.com
 *.kibana.wtf
 *.kiwi.com
-*.krisp.ai
 *.lemonsqueezy.com
 *.link.com
 *.logstash.net
@@ -358,7 +355,6 @@
 *.prod.dradis.netflix.com
 *.prod.ftl.netflix.com
 *.prod.innovexperiments.com
-*.prowly.com
 *.psynet.gg
 *.psyonix.com
 *.qaglobal-liquidity.gs.com

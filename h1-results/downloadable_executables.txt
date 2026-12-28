@@ -37,8 +37,6 @@ Grok Build Desktop
 grok-build-cli
 hey-mail
 HEY.app
-https://download.krisp.ai/mac
-https://download.krisp.ai/win
 HYPR Workforce Access.app
 HyprUnlock.exe
 Lens Studio

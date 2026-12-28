@@ -23,7 +23,6 @@ accommodations.booking.com
 account.acronis.com
 account.booking.com
 account.box.com
-account.krisp.ai
 account.ui.com
 accountinfodirect-snd.earlywarning.com
 accountinfodirect.earlywarning.com
@@ -79,7 +78,6 @@ amazonpayinsurance.in
 amp-nba-dev.nba.com
 amp-nba-stage.nba.com
 amp-nba.nba.com
-analytics.krisp.ai
 anduril.com
 anfcorp.com
 anthropic.atlassian.com
@@ -120,7 +118,6 @@ api.grofers.com
 api.hackerone.com
 api.humantoken.unico.app
 api.instacart.com
-api.krisp.ai
 api.larksuite.com
 api.linkedin.com
 api.loanbuilder.com
@@ -175,7 +172,6 @@ app.geneva-staging.com
 app.greenhouse.io
 app.interseller.io
 app.koho.ca
-app.krisp.ai
 app.larksuite.com
 app.link.com
 app.livenation.com
@@ -743,8 +739,6 @@ fe-gw-scf.sa.apse1.aws.indriverapp.com
 feed-web.coupang.com
 feed-web.tw.coupang.com
 feeschedule.visaonline.com
-fetlife.com
-fetlifemail.com
 fever-dev.wnba.com
 fever-qa.wnba.com
 fever-qa2.wnba.com
@@ -910,8 +904,6 @@ http://super.xyz
 http://t.me/wallet
 http://t.me/walt
 http://testnet.bybit.eu
-http://urc-auth-uefn.live.ucs.on.epicgames.com/
-http://urc-uefn.live.ucs.on.epicgames.com
 http://verified.clearme.com/dashboard
 http://vimeo.com/api
 http://vimeo.com/create
@@ -1218,7 +1210,6 @@ kayak.ai
 kidswebservices.com
 kit.snapchat.com
 knox.beta.blendlabs.com
-krisp.ai
 kronor.io
 kubernetes-csi.github.io
 kubernetes.io
@@ -1979,7 +1970,6 @@ test.payworks.io
 testapi.redoxengine.com
 testapp.redoxengine.com
 testbank.xs2a.com
-testnet.bitmex.com
 texas-dev.gleague.nba.com
 texas-qa.gleague.nba.com
 texas.gleague.nba.com
@@ -2186,7 +2176,6 @@ www.arkoselabs.com
 www.astrogaming.com
 www.authorize.net
 www.beachbound.com
-www.bitmex.com
 www.bitmoji.com
 www.bitstamp.net
 www.bitstrips.com

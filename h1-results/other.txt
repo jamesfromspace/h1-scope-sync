@@ -11,7 +11,6 @@ Account restrictions and control bypasses - campaign
 Acronis Cyber Infrastructure
 AI Gateway
 All Assets (other than Blinkit)
-All Other BitMEX Assets
 AMP Real URL
 Anchor
 Android & iOS App for Instacart Shoppers
@@ -214,7 +213,6 @@ Open Source - Spectator
 Open Source - Zuul
 Open source tools from Cloudflare
 Organizations
-Other
 Other Acronis Domains
 Other APK Assets
 Other Asset (Campaigns)
