@@ -1327,6 +1327,7 @@ mcdalerts-perf.nba.com
 mcdalerts-qa.nba.com
 mcdalerts-uat.nba.com
 mcdalerts.nba.com
+mcp.basecamp.com
 mcp.faraday.ai
 mcp.northwestregisteredagent.com
 mcp.staging.airtable.com
