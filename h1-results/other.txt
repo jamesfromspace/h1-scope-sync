@@ -83,7 +83,6 @@ Crowdsignal
 CrowdStrike public infrastructure
 Crypto
 Crypto infrastructure for cold and hot wallets
-Customer Connected Domain
 Customer Portal
 Data Loss Prevention (DLP)
 Data Protection Program
@@ -154,7 +153,6 @@ https://www.npmjs.com/package/@privy-io/cross-app-provider
 https://www.npmjs.com/package/@privy-io/expo
 https://www.npmjs.com/package/@privy-io/js-sdk-core
 https://www.npmjs.com/package/@privy-io/wagmi
-HubSpot Sales Office 365 add-in
 Hyperdrive
 Images
 Infrastructure & Internal Apps/Services
@@ -218,7 +216,6 @@ Other APK Assets
 Other Asset (Campaigns)
 Other Assets
 Other Hardware Assets
-Other HubSpot-owned (sub)domains not listed as Out of Scope
 Other non-production infrastructure
 Other related e-commerce services
 Other Semrush Related Asset

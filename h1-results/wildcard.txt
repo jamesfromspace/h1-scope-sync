@@ -225,10 +225,6 @@
 *.hoteltonight-test.com
 *.hoteltonight.com
 *.houseoffun.com
-*.hs-sites(-eu1)?.com
-*.hubspotemail.net
-*.hubspotpagebuilder.com
-*.hubspotpagebuilder.eu
 *.humio.com
 *.hypermint.com
 *.hyperpure.com
@@ -531,10 +527,7 @@
 *gateway-apc.marriott.com
 *ripiotrade.co
 *vc.logitech.com
-api*.hubapi.com
-api*.hubspot.com
 api*.netflix.com
-app*.hubspot.com
 dev.epicgames.com/*
 developer*.earlywarning.com
 http://*.grofer.io

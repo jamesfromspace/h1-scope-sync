@@ -405,7 +405,6 @@ chat.corporatetools.com
 chat.eu-east-1.indriverapp.com
 chat.x.com
 chatdate.app
-chatspot.ai
 chaturbate.com
 checkout.coupang.com
 checkout.playstation.com
@@ -1096,7 +1095,6 @@ https://zhongbao-ear.heytap.com/
 https://zhongbao.heytap.com/
 hub.vroid.com
 hub.yoti.com
-hubspot.net
 huddle.nba.com
 humantoken.unico.app
 hungrygowhere.com
